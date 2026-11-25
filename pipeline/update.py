@@ -129,7 +129,8 @@ def main():
             gm = oa.Meter(max(0.0, budget - meter.spent - reserve))
             gm.remaining = meter.remaining
             if "slices" not in st:
-                if not gm.can_spend(0.05):
+                # planning = ~40 count queries at $0.001 each
+                if gm.budget < 0.05 or (gm.remaining is not None and gm.remaining < 0.05):
                     return 0, 0
                 st["slices"] = [{"from": x, "to": y, "n": c, "next": 1, "done": c == 0}
                                 for x, y, c in oa.plan_slices(oa.SEARCH_FILTER, gm, 0.001,

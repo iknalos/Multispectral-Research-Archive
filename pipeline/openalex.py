@@ -49,7 +49,7 @@ class Meter:
     def can_spend(self, cost):
         if self.spent + cost > self.budget:
             return False
-        if self.remaining is not None and self.remaining < cost * 2:
+        if self.remaining is not None and self.remaining < cost + 0.0005:
             return False
         return True
 
