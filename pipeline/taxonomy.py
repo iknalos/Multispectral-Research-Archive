@@ -6,6 +6,8 @@ not enough on its own unless the pattern is very specific (min 1).
 """
 import re
 
+import reference
+
 GROUPS = [
     ("agri", "Agriculture & food"),
     ("earth", "Earth & environment"),
@@ -433,7 +435,10 @@ def classify(title, abstract, keywords=()):
                 best = (sc, sent.strip())
         if best[0] >= 4:
             ev = best[1][:420]
-    return {"A": area_slugs[:6], "pl": platforms, "k": kind, "nm": nm_u, "sr": sorted(regions), "cam": inst, "ev": ev}
+    # white reference: "f" reference-free, "i" light handled automatically, "u" uses one (see reference.py)
+    rf, _, rfs = reference.ref_status(title, abstract, kind)
+    return {"A": area_slugs[:6], "pl": platforms, "k": kind, "nm": nm_u, "sr": sorted(regions), "cam": inst, "ev": ev,
+            "rf": rf, "rfs": rfs[:400] if rfs else None}
 
 
 def is_spectral(title, abstract, keywords=(), kw_scores=()):

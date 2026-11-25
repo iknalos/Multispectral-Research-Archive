@@ -14,6 +14,23 @@ const PL = { s: 'Satellite', a: 'Airborne', u: 'Drone', c: 'Close-range', m: 'Mi
 const KIND = { m: 'Multispectral', h: 'Hyperspectral', t: 'RGB-thermal' };
 const SR = { u: 'UV', v: 'VIS', n: 'NIR', s: 'SWIR', t: 'Thermal' };
 const STATUS = { todo: 'To test', doing: 'Testing', done: 'Tested', no: 'Not possible' };
+// white reference, read from the abstract: f = reference-free, i = light handled automatically, u = uses a reference
+const REF = { f: 'Reference-free', i: 'Light handled automatically', u: 'Uses a reference' };
+const REF_TIP = {
+  f: 'Nothing to set up by hand: the abstract says the data were used raw or uncalibrated, or that no white/dark reference, panel or calibration was needed. An onboard light sensor is allowed.',
+  i: 'No reference stated. The light is handled by software (illumination-invariant features, light estimated from the image) or by an onboard light sensor such as a DLS.',
+  u: 'The abstract says it used something you have to capture: white, grey or dark reference, panel, Spectralon, PTFE, paraffin, flat-field, empirical-line targets, an ambient-light frame or a separate sunlight measurement',
+};
+const REF_FILTER = { f: 'Reference-free only', fi: 'Reference-free + light handled automatically', nu: 'Hide papers that use a reference', u: 'Only papers that use a reference' };
+function refMatch(r, want) {
+  const v = r.rf || '';
+  if (!want) return true;
+  if (want === 'f') return v === 'f';
+  if (want === 'fi') return v === 'f' || v === 'i';
+  if (want === 'nu') return v !== 'u';
+  if (want === 'u') return v === 'u';
+  return true;
+}
 let countryName = c => c;
 try { const dn = new Intl.DisplayNames(['en'], { type: 'region' }); countryName = c => { try { return dn.of(c) || c; } catch (e) { return c; } }; } catch (e) { }
 
@@ -104,6 +121,7 @@ function paperHTML(r, o = {}) {
   else if (r.sr) tags.push(`<span class="badge acc">${[...r.sr].map(c => SR[c]).join(' + ')}</span>`);
   if (r.cam) for (const k of r.cam.slice(0, 3)) if (INST[k]) tags.push(`<a class="badge" href="#/inst/${k}">${esc(INST[k].name)}</a>`);
   if (r.e) tags.push('<span class="badge vio">RGB comparison</span>');
+  if (r.rf) tags.push(`<span class="badge ref-${r.rf}" title="${esc(REF_TIP[r.rf])}">${REF[r.rf]}</span>`);
   if (r.pre) tags.push('<span class="badge">Preprint</span>');
   if (r.rev) tags.push('<span class="badge">Review</span>');
   if (o.areas && r.A) for (const i of r.A.slice(0, 3)) tags.push(`<a class="badge" href="#/area/${area(i).slug}">${esc(area(i).name)}</a>`);
@@ -116,6 +134,7 @@ function paperHTML(r, o = {}) {
     ${by ? `<div class="by">${by}</div>` : ''}
     ${tags.length ? `<div class="tags">${tags.join('')}</div>` : ''}
     ${o.ev && r.ev ? `<div class="ev">“${esc(r.ev)}”</div>` : ''}
+    ${r.rs && (r.rf === 'f' || o.refq) ? `<div class="ev rf rf-${r.rf}"><b>${REF[r.rf]}:</b> “${esc(r.rs)}”</div>` : ''}
     ${o.snip && r.s ? `<div class="snip">${esc(r.s)}${r.s.length >= 300 ? '…' : ''}</div>` : ''}
     <div class="acts">
       ${r.o || r.s ? '<button class="btn" data-act="abs">Abstract</button>' : ''}
@@ -174,7 +193,10 @@ function matchQuery(text, pq) {
 
 /* ---------------- filterable list (used by area, camera, search, evidence) ---------------- */
 function listView(el, rows, opt = {}) {
-  const st = Object.assign({ q: '', fld: 'all', y0: 0, y1: 0, pl: new Set(), k: '', cc: '', pdf: false, rgb: false, fit: false, sort: opt.sort || 'new', area: '', shown: 60 }, opt.state || {});
+  const st = Object.assign({ q: '', fld: 'all', y0: 0, y1: 0, pl: new Set(), k: '', cc: '', pdf: false, rgb: false, fit: false, ref: '', sort: opt.sort || 'new', area: '', shown: 60 }, opt.state || {});
+  if (!REF_FILTER[st.ref]) st.ref = '';
+  const refCount = { f: 0, i: 0, u: 0 }; for (const r of rows) if (r.rf) refCount[r.rf]++;
+  const refN = { f: refCount.f, fi: refCount.f + refCount.i, nu: rows.length - refCount.u, u: refCount.u };
   for (const r of rows) ROWS.set(r.i, r);
   const cam = camRange();
   const now = new Date().getFullYear();
@@ -205,13 +227,15 @@ function listView(el, rows, opt = {}) {
           <label class="fl">to <select class="f-y1"><option value="">any year</option>${yOpts(st.y1)}</select></label>
           ${ccOpts ? `<label class="fl">Country <select class="f-cc"><option value="">Any country</option>${ccOpts}</select></label>` : ''}
           <label class="fl">Type <select class="f-k"><option value="">Multi + hyperspectral</option><option value="m">Multispectral</option><option value="h">Hyperspectral</option><option value="t">RGB-thermal</option></select></label>
+          <label class="fl" title="Read from the abstract. Reference-free: data used raw or uncalibrated, no white/dark reference, panel or separate sunlight measurement (onboard sensors are fine).">White reference <select class="f-ref"><option value="">Any</option>${Object.entries(REF_FILTER).map(([v, n]) => `<option value="${v}">${n} (${fmt(refN[v])})</option>`).join('')}</select></label>
         </div>
         <div class="frow">
           <div class="seg f-pl" title="Platform">${Object.entries(PL).map(([c, n]) => `<button type="button" data-v="${c}">${n}</button>`).join('')}</div>
           <label class="tog"><input type="checkbox" class="f-fit"> Fits my camera</label>
           <label class="tog"><input type="checkbox" class="f-rgb"> RGB comparison</label>
-          <label class="tog"><input type="checkbox" class="f-pdf"> Free PDF</label>
+          ${opt.noPdf ? '' : '<label class="tog"><input type="checkbox" class="f-pdf"> Free PDF</label>'}
         </div>
+        <div class="hint">White reference is read from the abstract only: “Reference-free” means the abstract says the data were used raw or uncalibrated, or that no white or dark reference, panel or separate sunlight measurement was needed (an onboard light sensor is fine). Most abstracts do not say, so check the paper.</div>
         <div class="hint">Search tips: every word must match · <code>"early detection"</code> exact phrase · <code>-satellite</code> leave a word out · <code>apple OR pear</code> either word</div>
       </div>
     </div>
@@ -221,8 +245,9 @@ function listView(el, rows, opt = {}) {
   if (st.k) $('.f-k', el).value = st.k;
   if (st.fit) $('.f-fit', el).checked = true;
   if (st.rgb) $('.f-rgb', el).checked = true;
+  $('.f-ref', el).value = st.ref;
   const openAdv = o => { adv.classList.toggle('open', o); advBtn.setAttribute('aria-expanded', o); advBtn.classList.toggle('on', o); store.set('adv', o); };
-  openAdv(!!store.get('adv', false) || !!(st.y0 || st.cc || st.k || st.pl.size || st.fit || st.rgb || st.pdf));
+  openAdv(!!store.get('adv', false) || !!(st.y0 || st.cc || st.k || st.pl.size || st.fit || st.rgb || st.pdf || st.ref));
   advBtn.onclick = () => openAdv(!adv.classList.contains('open'));
   for (const r of rows) if (r._s === undefined) { r._t = (r.t || '').toLowerCase(); r._a = (r.a || '').toLowerCase(); r._v = (r.v || '').toLowerCase(); r._s = r._t + ' ' + r._a + ' ' + r._v; }
   function filtered() {
@@ -238,6 +263,7 @@ function listView(el, rows, opt = {}) {
       if (st.cc && !(r.cc && r.cc.split(',').includes(st.cc))) return false;
       if (st.pdf && !r.p) return false;
       if (st.rgb && !r.e) return false;
+      if (st.ref && !refMatch(r, st.ref)) return false;
       if (st.area !== '' && !(r.A || []).includes(+st.area)) return false;
       if (st.fit) { const f = fit(r); if (!(f === 'yes' || f === 'part')) return false; }
       return true;
@@ -262,10 +288,11 @@ function listView(el, rows, opt = {}) {
     }
     const yearTxt = st.y0 && st.y1 ? (st.y0 === st.y1 ? `${st.y0}` : `${st.y0}–${st.y1}`) : st.y0 ? `from ${st.y0}` : st.y1 ? `to ${st.y1}` : '';
     const fldTxt = { t: ' in titles', a: ' in authors', v: ' in journals' }[st.fld] || '';
-    const filt = [st.q && `“${st.q}”${fldTxt}`, st.area !== '' && area(st.area).name, yearTxt, st.cc && countryName(st.cc), st.pl.size && [...st.pl].map(c => PL[c]).join('/'), st.k && KIND[st.k], st.fit && 'fits my camera', st.rgb && 'RGB comparison', st.pdf && 'free PDF'].filter(Boolean);
+    const filt = [st.q && `“${st.q}”${fldTxt}`, st.area !== '' && area(st.area).name, yearTxt, st.cc && countryName(st.cc), st.pl.size && [...st.pl].map(c => PL[c]).join('/'), st.k && KIND[st.k], st.fit && 'fits my camera', st.rgb && 'RGB comparison', st.ref && REF_FILTER[st.ref].toLowerCase(), st.pdf && 'free PDF'].filter(Boolean);
     $('.count-line', el).innerHTML = `<b>${fmt(out.length)}</b> of ${fmt(rows.length)} papers${filt.length ? ' · ' + esc(filt.join(' · ')) + ' · <a href="#" class="f-clear">clear all</a>' : ''}`;
     const fc = $('.f-clear', el); if (fc) fc.onclick = e => { e.preventDefault(); listView(el, rows, Object.assign({}, opt, { state: { sort: st.sort } })); };
-    $('.list', el).innerHTML = out.length ? out.slice(0, st.shown).map(r => paperHTML(r, opt)).join('') : '<div class="empty">No papers match. Try fewer words, another field, or clear the filters.</div>';
+    const po = Object.assign({}, opt, { refq: !!st.ref });
+    $('.list', el).innerHTML = out.length ? out.slice(0, st.shown).map(r => paperHTML(r, po)).join('') : '<div class="empty">No papers match. Try fewer words, another field, or clear the filters.</div>';
     $('.more', el).innerHTML = out.length > st.shown ? `<button class="btn primary">Show ${fmt(Math.min(100, out.length - st.shown))} more</button>` : '';
     const mb = $('.more button', el); if (mb) mb.onclick = () => { st.shown += 100; render(false); };
   }
@@ -288,7 +315,8 @@ function listView(el, rows, opt = {}) {
   };
   if (!cam) fitBox.parentElement.title = 'Set your camera wavelength range on the My test list page first';
   $('.f-rgb', el).onchange = e => { st.rgb = e.target.checked; e.target.parentElement.classList.toggle('on', st.rgb); render(true); };
-  $('.f-pdf', el).onchange = e => { st.pdf = e.target.checked; e.target.parentElement.classList.toggle('on', st.pdf); render(true); };
+  const pdfBox = $('.f-pdf', el); if (pdfBox) pdfBox.onchange = e => { st.pdf = e.target.checked; e.target.parentElement.classList.toggle('on', st.pdf); render(true); };
+  $('.f-ref', el).onchange = e => { st.ref = e.target.value; render(true); };
   sortSel.onchange = e => { st.sort = e.target.value; render(true); };
   const as = $('.f-area', el); if (as) { as.value = st.area; as.onchange = e => { st.area = e.target.value; render(true); }; }
   render(true);
@@ -330,6 +358,7 @@ async function home() {
         <a class="stat" href="#/labs"><b>${fmt(M.labs)}</b><span>curated labs · ${fmt(M.institutions)} active institutions</span></a>
       </div>
     </section>
+    ${M.ref ? `<a class="card refcard" href="#/reference"><span><b>${fmt(M.ref.f)} reference-free studies</b> worked straight from the camera data: no white or dark reference, panel or separate sunlight measurement to capture. ${fmt(M.ref.i)} more handle the light automatically.</span><span class="go">See them →</span></a>` : ''}
     <div class="section-h"><h2>New this week</h2><a href="#/new">All new papers →</a></div>
     <div class="list">${pick.length ? pick.map(r => paperHTML(r, { areas: true })).join('') : '<div class="empty">No new papers yet today.</div>'}</div>
     <div class="section-h"><h2>Application areas</h2><span class="muted">Papers per year since 2005 · click an area for the full list</span></div>
@@ -368,6 +397,7 @@ async function areaPage([slug]) {
     <h1>${esc(a.name)}</h1><p>${esc(a.desc)}</p>
     <div class="kpis"><span class="kpi"><b>${fmt(a.n)}</b> papers</span><span class="kpi"><b>${fmt(a.new30)}</b> new this month</span>
     <span class="kpi"><b>${fmt(a.close)}</b> close-range / lab</span><span class="kpi"><b>${fmt(a.rgb)}</b> compare with RGB</span>
+    ${a.rff || a.rfi ? `<span class="kpi"><b>${fmt(a.rff || 0)}</b> reference-free · <b>${fmt(a.rfi || 0)}</b> light handled automatically</span>` : ''}
     ${a.cams.length ? `<span class="kpi">Cameras: ${a.cams.map(([k, n]) => INST[k] ? `<a href="#/inst/${k}">${esc(INST[k].name)}</a> (${n})` : '').join(', ')}</span>` : ''}</div></div>
     <div id="lv"><div class="loading">Loading ${fmt(a.n)} papers…</div></div>`;
   const rows = await getJSON(`area/${slug}.json`);
@@ -384,20 +414,21 @@ async function newsPage(_, params) {
       <form class="sbox" id="nsf" role="search"><input type="search" id="nq" placeholder="Search new papers, e.g. disease OR infection" aria-label="Search new papers"><button type="submit" class="btn primary sbtn">Search</button></form>
       <div class="seg" id="nd"><button data-v="1">Today</button><button data-v="7">7 days</button><button data-v="30">30 days</button></div>
       <select id="na"><option value="">All areas</option>${Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([i, n]) => `<option value="${i}">${esc(area(i).name)} (${n})</option>`).join('')}</select>
+      <select id="nr" aria-label="White reference"><option value="">White reference: any</option>${Object.entries(REF_FILTER).map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select>
       <label class="tog"><input type="checkbox" id="nf"> Fits my camera</label>
       <label class="tog"><input type="checkbox" id="nc"> Close-range only</label>
     </div><div id="nl"></div>`;
-  let close = false, nq = '';
+  let close = false, nq = '', nr = REF_FILTER[params.get('ref')] ? params.get('ref') : '';
   for (const r of recent) r._n = [r.t, r.a, r.v, r.s].join(' ').toLowerCase();
   function draw() {
     $$('#nd button').forEach(b => b.classList.toggle('on', +b.dataset.v === days));
     const from = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
     const pq = parseQuery(nq);
-    const rows = recent.filter(r => (r.nd || '') >= from && (ar === '' || (r.A || []).includes(+ar)) && (!close || /[cmp]/.test(r.pl || '')) && (!onlyFit || ['yes', 'part'].includes(fit(r))) && matchQuery(r._n, pq));
+    const rows = recent.filter(r => (r.nd || '') >= from && (ar === '' || (r.A || []).includes(+ar)) && (!close || /[cmp]/.test(r.pl || '')) && (!onlyFit || ['yes', 'part'].includes(fit(r))) && refMatch(r, nr) && matchQuery(r._n, pq));
     let html = `<div class="count-line"><b>${fmt(rows.length)}</b> papers</div>`, last = '';
     for (const r of rows) {
       if (r.nd !== last) { last = r.nd; html += `<div class="group-h">${new Date(r.nd + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })}</div>`; }
-      html += paperHTML(r, { areas: true, snip: true });
+      html += paperHTML(r, { areas: true, snip: true, refq: !!nr });
     }
     $('#nl').innerHTML = rows.length ? `<div class="list">${html}</div>` : '<div class="empty">Nothing in this window yet.</div>';
   }
@@ -405,6 +436,7 @@ async function newsPage(_, params) {
   $('#na').value = ar; $('#na').onchange = e => { ar = e.target.value; draw(); };
   $('#nf').onchange = e => { if (!camRange()) { e.target.checked = false; toast('Set your camera range first'); location.hash = '#/tests'; return; } onlyFit = e.target.checked; draw(); };
   $('#nc').onchange = e => { close = e.target.checked; draw(); };
+  $('#nr').value = nr; $('#nr').onchange = e => { nr = e.target.value; draw(); };
   let tn; $('#nq').oninput = e => { clearTimeout(tn); tn = setTimeout(() => { nq = e.target.value.trim(); draw(); }, 300); };
   $('#nsf').onsubmit = e => { e.preventDefault(); nq = $('#nq').value.trim(); draw(); };
   draw();
@@ -584,16 +616,30 @@ async function instList([key]) {
   listView($('#lv'), rows, { areas: true, areaSelect: true, ev: true });
 }
 
+async function referencePage(_, params) {
+  const R = M.ref || { f: 0, i: 0, u: 0 };
+  app().innerHTML = `<div class="page-h"><h1>Reference-free spectral imaging</h1>
+    <p>Studies where nobody had to go and capture a reference: no white, grey or dark reference, calibration panel, Spectralon, PTFE, paraffin, separate sunlight measurement or ambient-light frame. Onboard sensors that work by themselves (a drone's DLS or sunshine sensor) are fine. The tag is read from each abstract, and the sentence it was picked on is shown under the paper so you can judge it.</p>
+    <div class="kpis"><span class="kpi"><b>${fmt(R.f)}</b> reference-free</span><span class="kpi"><b>${fmt(R.i)}</b> light handled automatically (no reference stated)</span><span class="kpi"><b>${fmt(R.u)}</b> say they use a reference</span><span class="kpi">the other ${fmt(M.total - R.f - R.i - R.u)} abstracts do not say</span></div></div>
+    <div class="note"><b>What counts.</b> <b>Reference-free:</b> the abstract says the data were used raw or uncalibrated, or that no reference or radiometric calibration was needed; an onboard light sensor is allowed. Papers that test with and without a reference are kept, because they report the reference-free result.
+      <b>Light handled automatically:</b> illumination-invariant features, the light estimated from the image itself, an onboard light sensor, or a method built to replace the reference, with no reference mentioned. <b>Uses a reference:</b> white, grey or dark reference, panel, tarp, Spectralon, PTFE, paraffin, flat-field, empirical-line targets, an ambient-light frame to subtract, or sunlight measured separately (for example with a ground spectrometer).
+      Most papers only describe calibration in their methods section, so a paper that is not tagged may still have used a reference. The list grows as new papers arrive each day.</div>
+    <div id="lv"><div class="loading">Loading…</div></div>`;
+  const rows = await getJSON('reference.json');
+  listView($('#lv'), rows, { state: { ref: REF_FILTER[params.get('ref')] ? params.get('ref') : 'f', sort: 'new' }, areas: true, areaSelect: true, bars: false, placeholder: 'Search these papers' });
+}
+
 let titles = null;
 async function searchPage(_, params) {
   const q = (params.get('q') || '').trim();
   $('#gq').value = q;
-  app().innerHTML = `<div class="page-h"><h1>Search the archive</h1><p>Search the titles, authors and journals of all ${fmt(M.total)} papers, then narrow down with More filters: area, years, country, platform, type and camera fit.</p></div><div id="lv"><div class="loading">Loading the title index (one-time download)…</div></div>`;
+  const ref = params.get('ref') || '';
+  app().innerHTML = `<div class="page-h"><h1>Search the archive</h1><p>Search the titles, authors and journals of all ${fmt(M.total)} papers, then narrow down with More filters: area, years, country, platform, type, white reference and camera fit.</p></div><div id="lv"><div class="loading">Loading the title index (one-time download)…</div></div>`;
   if (!titles) {
     const raw = await getJSON('titles.json');
-    titles = raw.map(([i, t, d, A, u, v, c, a, pl, k, cc, e, o, p]) => ({ i, t, d, A, u, v, c, a, pl, k, cc, e, o, p }));
+    titles = raw.map(([i, t, d, A, u, v, c, a, pl, k, cc, e, o, rf, rs]) => ({ i, t, d, A, u, v, c, a, pl, k, cc, e, o, rf, rs }));
   }
-  listView($('#lv'), titles, { state: { q, fld: params.get('in') || 'all' }, areas: true, areaSelect: true, bars: true, placeholder: 'Search all papers' });
+  listView($('#lv'), titles, { state: { q, fld: params.get('in') || 'all', ref }, areas: true, areaSelect: true, bars: true, noPdf: true, placeholder: 'Search all papers' });
 }
 
 function testsPage() {
@@ -654,6 +700,7 @@ function aboutPage() {
     <li><b>Platform</b> (satellite, airborne, drone, close-range, microscope, smartphone), <b>type</b> (multispectral, hyperspectral, RGB-thermal) and <b>wavelengths</b> are read from the abstract. “RGB-thermal” marks papers that call visible plus thermal cameras “multispectral”, which is common in pedestrian detection.</li>
     <li><b>RGB comparison</b>: the abstract has a sentence comparing an RGB or colour camera with the spectral result. The sentence is shown so you can judge it.</li>
     <li><b>Cameras</b>: matched by name (MicaSense, Specim, Headwall, Cubert, XIMEA, imec, Silios and so on).</li>
+    <li><b>White reference</b>: <i>Reference-free</i> when the abstract says the data were used raw or uncalibrated, or that no white or dark reference, panel, Spectralon, PTFE, paraffin or radiometric calibration was needed (an onboard light sensor is allowed). <i>Light handled automatically</i> for illumination-invariant methods, light estimated from the image, onboard light sensors, or methods built to replace the reference. <i>Uses a reference</i> when it names a white, grey or dark reference, panel, tarp, flat-field, empirical-line targets, an ambient-light frame or a separate sunlight measurement. Only the abstract is read, so most papers are “not stated”, and the deciding sentence is shown so you can check it.</li>
     <li>This is automatic, so expect some wrong tags. Always read the paper before relying on it.</li></ul>
     <h2>Last update</h2>
     <p>${esc(M.updated.replace('T', ' ').replace('Z', ' UTC'))}. ${fmt(M.total)} papers.${h._gapfill_progress != null ? ` Full-text pass ${Math.round(h._gapfill_progress * 100)}% done.` : ''}</p>
@@ -664,7 +711,7 @@ function aboutPage() {
 function notFound() { app().innerHTML = '<div class="empty">Page not found. <a href="#/">Back to overview</a></div>'; }
 
 /* ---------------- router ---------------- */
-const routes = { '': home, areas: areasPage, area: areaPage, new: newsPage, evidence: evidencePage, labs: labsPage, instruments: instPage, inst: instList, tests: testsPage, search: searchPage, about: aboutPage };
+const routes = { '': home, areas: areasPage, area: areaPage, new: newsPage, evidence: evidencePage, reference: referencePage, labs: labsPage, instruments: instPage, inst: instList, tests: testsPage, search: searchPage, about: aboutPage };
 const navKey = { '': 'home', area: 'areas', inst: 'instruments' };
 async function route() {
   const h = location.hash.replace(/^#\/?/, '');

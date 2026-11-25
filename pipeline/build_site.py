@@ -71,6 +71,10 @@ def row(r, snippet=False):
         o["pre"] = 1
     if r.get("ty") == "review":
         o["rev"] = 1
+    if r.get("rf"):  # white reference: f = reference-free, i = light handled automatically, u = uses one
+        o["rf"] = r["rf"]
+        if r.get("rfs"):
+            o["rs"] = r["rfs"]
     if snippet and r.get("s"):
         o["s"] = r["s"]
     return o
@@ -139,6 +143,8 @@ def build(db, health=None, launch="2026-11-25", geo=None):
             "y": {str(y): n for y, n in sorted(years.items()) if y >= 1990},
             "close": sum(1 for r in rows if set(r.get("pl", [])) & {"close", "micro", "phone"}),
             "rgb": sum(1 for r in rows if r.get("ev")),
+            "rff": sum(1 for r in rows if r.get("rf") == "f"),
+            "rfi": sum(1 for r in rows if r.get("rf") == "i"),
             "cams": cams.most_common(5),
         })
         dump(os.path.join(OUT, "area", f"{slug}.json"), [row(r) for r in rows])
@@ -153,12 +159,19 @@ def build(db, health=None, launch="2026-11-25", geo=None):
     dump(os.path.join(OUT, "recent.json"), rec_rows)
 
     # ---- global search index
-    # [id, title, date, areas, url, venue, cites, authors, platform, kind, countries, rgb-flag, openalex-id]
+    # [id, title, date, areas, url, venue, cites, authors, platform, kind, countries, rgb-flag, openalex-id,
+    #  white-reference code, white-reference sentence]
     def trow(r):
         o = row(r)
-        return [o["i"], o["t"], o["d"][:7], o.get("A", []), o["u"], o["v"], o["c"], o["a"], o.get("pl", ""),
-                o.get("k", ""), o.get("cc", ""), o.get("e", 0), o.get("o", "")]
+        t = [o["i"], o["t"], o["d"][:7], o.get("A", []), o["u"], o["v"], o["c"], o["a"], o.get("pl", ""),
+             o.get("k", ""), o.get("cc", ""), o.get("e", 0), o.get("o", "")]
+        if o.get("rf"):
+            t += [o["rf"], o.get("rs", "")]
+        return t
     dump(os.path.join(OUT, "titles.json"), [trow(r) for r in recs])
+
+    # ---- white reference (reference-free / light handled automatically / uses a reference), with the deciding sentence
+    dump(os.path.join(OUT, "reference.json"), [row(r) for r in recs if r.get("rf")])
 
     # ---- RGB vs spectral evidence (auto)
     ev_rows = []
@@ -300,6 +313,7 @@ def build(db, health=None, launch="2026-11-25", geo=None):
         "total": len(recs), "new7": sum(1 for v in news.values() if v >= d7), "new30": len(news),
         "close": sum(1 for r in recs if set(r.get("pl", [])) & {"close", "micro", "phone"}),
         "rgb": len(ev_rows), "groups": taxonomy.GROUPS, "areas": areas_meta,
+        "ref": {c: sum(1 for r in recs if r.get("rf") == c) for c in "fiu"},
         "instruments": inst_meta, "sources": dict(src_cnt),
         "years": {str(y): n for y, n in sorted(collections.Counter(r.get("y") for r in recs if r.get("y")).items()) if y >= 1990},
         "labs": len(curated), "institutions": len(inst_cnt), "health": health or {},

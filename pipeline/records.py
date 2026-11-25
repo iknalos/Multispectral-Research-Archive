@@ -196,6 +196,10 @@ class DB:
         if rec.get("ev") and not old.get("ev"):
             old["ev"] = rec["ev"]
             changed = True
+        # white-reference status: a statement from the fuller abstract wins
+        if rec.get("rf") and (not old.get("rf") or (prefer_new and rec["rf"] != old["rf"])):
+            old["rf"], old["rfs"] = rec["rf"], rec.get("rfs")
+            changed = True
         if rec.get("s") and len(rec["s"]) > len(old.get("s", "")):
             old["s"] = rec["s"]
             changed = True
