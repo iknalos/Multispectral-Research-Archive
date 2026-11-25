@@ -1,0 +1,4502 @@
+{
+ "I1294671590": {
+  "name": "Centre National de la Recherche Scientifique",
+  "cc": "FR",
+  "type": "government",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.cnrs.fr"
+ },
+ "I19820366": {
+  "name": "Chinese Academy of Sciences",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.cas.cn"
+ },
+ "I74801974": {
+  "name": "The University of Tokyo",
+  "cc": "JP",
+  "type": "education",
+  "city": "Tokyo",
+  "lat": 35.6895,
+  "lng": 139.69171,
+  "home": "https://www.u-tokyo.ac.jp"
+ },
+ "I241749": {
+  "name": "University of Cambridge",
+  "cc": "GB",
+  "type": "education",
+  "city": "Cambridge",
+  "lat": 52.2,
+  "lng": 0.11667,
+  "home": "https://www.cam.ac.uk"
+ },
+ "I76130692": {
+  "name": "Zhejiang University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hangzhou",
+  "lat": 30.29365,
+  "lng": 120.16142,
+  "home": "https://www.zju.edu.cn"
+ },
+ "I183067930": {
+  "name": "Shanghai Jiao Tong University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.22222,
+  "lng": 121.45806,
+  "home": "https://www.sjtu.edu.cn"
+ },
+ "I4210165038": {
+  "name": "University of Chinese Academy of Sciences",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.ucas.ac.cn"
+ },
+ "I135310074": {
+  "name": "University of Wisconsin–Madison",
+  "cc": "US",
+  "type": "education",
+  "city": "Madison",
+  "lat": 43.07305,
+  "lng": -89.40123,
+  "home": "https://www.wisc.edu/"
+ },
+ "I99065089": {
+  "name": "Tsinghua University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.tsinghua.edu.cn"
+ },
+ "I33213144": {
+  "name": "University of Florida",
+  "cc": "US",
+  "type": "education",
+  "city": "Gainesville",
+  "lat": 29.65163,
+  "lng": -82.32483,
+  "home": "https://www.ufl.edu"
+ },
+ "I20231570": {
+  "name": "Peking University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.pku.edu.cn"
+ },
+ "I219193219": {
+  "name": "Purdue University West Lafayette",
+  "cc": "US",
+  "type": "education",
+  "city": "West Lafayette",
+  "lat": 40.42587,
+  "lng": -86.90807,
+  "home": "http://www.purdue.edu/"
+ },
+ "I134820265": {
+  "name": "Consejo Superior de Investigaciones Científicas",
+  "cc": "ES",
+  "type": "government",
+  "city": "Madrid",
+  "lat": 40.4165,
+  "lng": -3.70256,
+  "home": "https://www.csic.es/"
+ },
+ "I62916508": {
+  "name": "Technical University of Munich",
+  "cc": "DE",
+  "type": "education",
+  "city": "Munich",
+  "lat": 48.13743,
+  "lng": 11.57549,
+  "home": "https://www.tum.de"
+ },
+ "I861853513": {
+  "name": "Sapienza University of Rome",
+  "cc": "IT",
+  "type": "education",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "https://www.uniroma1.it"
+ },
+ "I879563668": {
+  "name": "Universidade Estadual Paulista (Unesp)",
+  "cc": "BR",
+  "type": "education",
+  "city": "São Paulo",
+  "lat": -23.5475,
+  "lng": -46.63611,
+  "home": "https://www2.unesp.br"
+ },
+ "I24185976": {
+  "name": "Sichuan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chengdu",
+  "lat": 30.66667,
+  "lng": 104.06667,
+  "home": "https://scu.edu.cn"
+ },
+ "I157773358": {
+  "name": "Sun Yat-sen University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "https://www.sysu.edu.cn"
+ },
+ "I4210088668": {
+  "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+  "cc": "FR",
+  "type": "government",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.inrae.fr/"
+ },
+ "I204983213": {
+  "name": "Harbin Institute of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Harbin",
+  "lat": 45.75,
+  "lng": 126.6500015258789,
+  "home": "https://www.hit.edu.cn"
+ },
+ "I87445476": {
+  "name": "Xi'an Jiaotong University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.25833,
+  "lng": 108.92861,
+  "home": "https://www.xjtu.edu.cn"
+ },
+ "I139660479": {
+  "name": "Central South University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changsha",
+  "lat": 28.19874,
+  "lng": 112.97087,
+  "home": "https://www.csu.edu.cn"
+ },
+ "I154099455": {
+  "name": "Shandong University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Jinan",
+  "lat": 36.66833,
+  "lng": 116.99722,
+  "home": "https://www.sdu.edu.cn"
+ },
+ "I138689650": {
+  "name": "University of Padua",
+  "cc": "IT",
+  "type": "education",
+  "city": "Padua",
+  "lat": 45.40797,
+  "lng": 11.88586,
+  "home": "https://www.unipd.it"
+ },
+ "I126520041": {
+  "name": "University of Science and Technology of China",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hefei",
+  "lat": 31.86389,
+  "lng": 117.28083,
+  "home": "https://ustc.edu.cn"
+ },
+ "I32597200": {
+  "name": "Ghent University",
+  "cc": "BE",
+  "type": "education",
+  "city": "Ghent",
+  "lat": 51.05,
+  "lng": 3.71667,
+  "home": "https://www.ugent.be"
+ },
+ "I116953780": {
+  "name": "Tongji University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "https://www.tongji.edu.cn"
+ },
+ "I881766915": {
+  "name": "Nanjing University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "http://www.nju.edu.cn/english/"
+ },
+ "I76569877": {
+  "name": "Southeast University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "https://www.seu.edu.cn"
+ },
+ "I37461747": {
+  "name": "Wuhan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.58333,
+  "lng": 114.26667,
+  "home": "https://www.whu.edu.cn"
+ },
+ "I4210155236": {
+  "name": "National Research Council",
+  "cc": "IT",
+  "type": "nonprofit",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "https://www.cnr.it"
+ },
+ "I194450716": {
+  "name": "Jilin University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changchun",
+  "lat": 43.88,
+  "lng": 125.32278,
+  "home": "https://www.jlu.edu.cn/"
+ },
+ "I1336096307": {
+  "name": "United States Department of Agriculture",
+  "cc": "US",
+  "type": "government",
+  "city": "Washington",
+  "lat": 38.895111083984375,
+  "lng": -77.03636932373047,
+  "home": "http://www.usda.gov/"
+ },
+ "I162868743": {
+  "name": "Tianjin University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "https://www.tju.edu.cn/"
+ },
+ "I165733156": {
+  "name": "University of Georgia",
+  "cc": "US",
+  "type": "education",
+  "city": "Athens",
+  "lat": 33.96095,
+  "lng": -83.37794,
+  "home": "https://www.uga.edu"
+ },
+ "I1312222531": {
+  "name": "Agricultural Research Service",
+  "cc": "US",
+  "type": "government",
+  "city": "Washington",
+  "lat": 38.895111083984375,
+  "lng": -77.03636932373047,
+  "home": "http://www.ars.usda.gov/main/main.htm"
+ },
+ "I82880672": {
+  "name": "Beihang University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://buaa.edu.cn"
+ },
+ "I90610280": {
+  "name": "South China University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.116670608520508,
+  "lng": 113.25,
+  "home": "http://www.scut.edu.cn"
+ },
+ "I204778367": {
+  "name": "Norwegian University of Science and Technology",
+  "cc": "NO",
+  "type": "education",
+  "city": "Trondheim",
+  "lat": 63.43049,
+  "lng": 10.39506,
+  "home": "https://www.ntnu.edu"
+ },
+ "I150229711": {
+  "name": "University of Electronic Science and Technology of China",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chengdu",
+  "lat": 30.66667,
+  "lng": 104.06667,
+  "home": "https://www.uestc.edu.cn"
+ },
+ "I277688954": {
+  "name": "Université Paris-Saclay",
+  "cc": "FR",
+  "type": "education",
+  "city": "Gif-sur-Yvette",
+  "lat": 48.68333,
+  "lng": 2.13333,
+  "home": "https://www.universite-paris-saclay.fr/"
+ },
+ "I125839683": {
+  "name": "Beijing Institute of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://bit.edu.cn"
+ },
+ "I17145004": {
+  "name": "Northwestern Polytechnical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "https://www.nwpu.edu.cn"
+ },
+ "I158842170": {
+  "name": "Chongqing University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chongqing",
+  "lat": 29.56026,
+  "lng": 106.55771,
+  "home": "https://www.cqu.edu.cn"
+ },
+ "I16097986": {
+  "name": "Universitat de València",
+  "cc": "ES",
+  "type": "education",
+  "city": "Valencia",
+  "lat": 39.47391,
+  "lng": -0.37966,
+  "home": "https://www.uv.es"
+ },
+ "I3124059619": {
+  "name": "China University of Geosciences",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://www.cug.edu.cn/"
+ },
+ "I25254941": {
+  "name": "Beijing Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.bnu.edu.cn"
+ },
+ "I1334627681": {
+  "name": "Jet Propulsion Laboratory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Pasadena",
+  "lat": 34.14778,
+  "lng": -118.14452,
+  "home": "https://www.jpl.nasa.gov"
+ },
+ "I1306266525": {
+  "name": "Goddard Space Flight Center",
+  "cc": "US",
+  "type": "facility",
+  "city": "Greenbelt",
+  "lat": 39.00455,
+  "lng": -76.87553,
+  "home": "https://www.nasa.gov/centers/goddard/home/index.html"
+ },
+ "I180726961": {
+  "name": "Shenzhen University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shenzhen",
+  "lat": 22.54554,
+  "lng": 114.0683,
+  "home": "https://www.szu.edu.cn"
+ },
+ "I92403157": {
+  "name": "University of Science and Technology Beijing",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.ustb.edu.cn"
+ },
+ "I4210138501": {
+  "name": "Chinese Academy of Agricultural Sciences",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.caas.cn/en/"
+ },
+ "I11701301": {
+  "name": "Griffith University",
+  "cc": "AU",
+  "type": "education",
+  "city": "Brisbane",
+  "lat": -27.46794,
+  "lng": 153.02809,
+  "home": "https://www.griffith.edu.au"
+ },
+ "I16609230": {
+  "name": "Hunan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changsha",
+  "lat": 28.19874,
+  "lng": 112.97087,
+  "home": "https://www.hnu.edu.cn"
+ },
+ "I52158045": {
+  "name": "China Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://en.cau.edu.cn/"
+ },
+ "I170215575": {
+  "name": "National University of Defense Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changsha",
+  "lat": 28.19874,
+  "lng": 112.97087,
+  "home": "https://www.nudt.edu.cn/"
+ },
+ "I115592961": {
+  "name": "Jiangsu University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhenjiang",
+  "lat": 32.21086,
+  "lng": 119.45508,
+  "home": "https://www.ujs.edu.cn"
+ },
+ "I149594827": {
+  "name": "Xidian University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "https://www.xidian.edu.cn"
+ },
+ "I36399199": {
+  "name": "Nanjing University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "https://www.njust.edu.cn"
+ },
+ "I4800084": {
+  "name": "Southwest Jiaotong University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chengdu",
+  "lat": 30.66667,
+  "lng": 104.06667,
+  "home": "https://swjtu.edu.cn"
+ },
+ "I66867065": {
+  "name": "East China Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "https://www.ecnu.edu.cn"
+ },
+ "I163340411": {
+  "name": "Hohai University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "https://www.hhu.edu.cn"
+ },
+ "I80947539": {
+  "name": "Fuzhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Fuzhou",
+  "lat": 26.06139,
+  "lng": 119.30611,
+  "home": "https://fzu.edu.cn"
+ },
+ "I119454577": {
+  "name": "Nanjing Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.061668395996094,
+  "lng": 118.77777862548828,
+  "home": "https://www.njau.edu.cn"
+ },
+ "I2898391981": {
+  "name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Cologne",
+  "lat": 50.93333,
+  "lng": 6.95,
+  "home": "https://www.dlr.de"
+ },
+ "I151727225": {
+  "name": "Harbin Engineering University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Harbin",
+  "lat": 45.75,
+  "lng": 126.6500015258789,
+  "home": "http://www.hrbeu.edu.cn"
+ },
+ "I89652312": {
+  "name": "Northwest A&F University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Yangling",
+  "lat": 34.27173,
+  "lng": 108.07891,
+  "home": "https://www.nwsuaf.edu.cn"
+ },
+ "I4210151987": {
+  "name": "Ministry of Agriculture and Rural Affairs",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://english.agri.gov.cn/"
+ },
+ "I109935558": {
+  "name": "Ningbo University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Ningbo",
+  "lat": 29.87819,
+  "lng": 121.54945,
+  "home": "https://www.nbu.edu.cn"
+ },
+ "I10660446": {
+  "name": "Kunming University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Kunming",
+  "lat": 25.03889,
+  "lng": 102.71833,
+  "home": "http://english.kmust.edu.cn/"
+ },
+ "I150807315": {
+  "name": "Guangxi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanning",
+  "lat": 22.816669464111328,
+  "lng": 108.3166732788086,
+  "home": "https://www.gxu.edu.cn"
+ },
+ "I101479585": {
+  "name": "South China Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "https://scau.edu.cn"
+ },
+ "I99041443": {
+  "name": "Mississippi State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Starkville",
+  "lat": 33.45049,
+  "lng": -88.81961,
+  "home": "https://www.msstate.edu"
+ },
+ "I167027274": {
+  "name": "Nanjing Forestry University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "https://www.njfu.edu.cn/"
+ },
+ "I200845125": {
+  "name": "Nanjing University of Information Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "http://www.nuist.edu.cn"
+ },
+ "I4210162190": {
+  "name": "China University of Petroleum, East China",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qingdao",
+  "lat": 36.06488,
+  "lng": 120.38042,
+  "home": "https://upc.edu.cn"
+ },
+ "I41198531": {
+  "name": "Nanjing University of Posts and Telecommunications",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "http://www.njupt.edu.cn/en/"
+ },
+ "I37987034": {
+  "name": "Guangzhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "https://www.gzhu.edu.cn"
+ },
+ "I20942203": {
+  "name": "Hainan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Haikou",
+  "lat": 20.034210205078125,
+  "lng": 110.34651184082031,
+  "home": "https://www.hainanu.edu.cn"
+ },
+ "I31683504": {
+  "name": "Beijing Forestry University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "https://www.bjfu.edu.cn"
+ },
+ "I80606768": {
+  "name": "Universidad de Extremadura",
+  "cc": "ES",
+  "type": "education",
+  "city": "Badajoz",
+  "lat": 38.877891540527344,
+  "lng": -6.97061014175415,
+  "home": "https://www.unex.es"
+ },
+ "I96908189": {
+  "name": "Xinjiang University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Ürümqi",
+  "lat": 43.800960540771484,
+  "lng": 87.60045623779297,
+  "home": "https://www.xju.edu.cn"
+ },
+ "I43313876": {
+  "name": "Dalian Maritime University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Dalian",
+  "lat": 38.9122200012207,
+  "lng": 121.60221862792969,
+  "home": "https://www.dlmu.edu.cn/"
+ },
+ "I211433327": {
+  "name": "Ministry of Natural Resources",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.mnr.gov.cn/"
+ },
+ "I10535382": {
+  "name": "Chongqing University of Posts and Telecommunications",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chongqing",
+  "lat": 29.56026,
+  "lng": 106.55771,
+  "home": "https://www.cqupt.edu.cn"
+ },
+ "I102208913": {
+  "name": "Shihezi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shihezi",
+  "lat": 44.3023,
+  "lng": 86.03694,
+  "home": "https://www.shzu.edu.cn"
+ },
+ "I106645853": {
+  "name": "Changchun University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changchun",
+  "lat": 43.880001068115234,
+  "lng": 125.3227767944336,
+  "home": "https://cust.edu.cn"
+ },
+ "I4750791": {
+  "name": "Henan Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhengzhou",
+  "lat": 34.75778,
+  "lng": 113.64861,
+  "home": "http://www.henau.edu.cn/"
+ },
+ "I36152291": {
+  "name": "Henan University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhengzhou",
+  "lat": 34.75778,
+  "lng": 113.64861,
+  "home": "https://www.haut.edu.cn"
+ },
+ "I1284762954": {
+  "name": "Zhejiang A & F University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Lin’an Shi",
+  "lat": 30.23333,
+  "lng": 119.71667,
+  "home": "https://www.zafu.edu.cn"
+ },
+ "I2801994115": {
+  "name": "European Space Agency",
+  "cc": "FR",
+  "type": "nonprofit",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.esa.int/"
+ },
+ "I120379545": {
+  "name": "Inner Mongolia Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hohhot",
+  "lat": 40.8105583190918,
+  "lng": 111.6522216796875,
+  "home": "https://www.imau.edu.cn"
+ },
+ "I119868032": {
+  "name": "Shanxi Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xiaodian",
+  "lat": 37.73639,
+  "lng": 112.55639,
+  "home": "https://www.sxau.edu.cn/index.htm"
+ },
+ "I4210137199": {
+  "name": "Aerospace Information Research Institute",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://aircas.ac.cn/"
+ },
+ "I4210136859": {
+  "name": "Xi’an University of Posts and Telecommunications",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "https://www.xupt.edu.cn"
+ },
+ "I3018263800": {
+  "name": "Huzhou Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Huzhou",
+  "lat": 30.8703,
+  "lng": 120.0933,
+  "home": "https://www.huznu.edu.cn"
+ },
+ "I125904092": {
+  "name": "Shenyang Aerospace University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shenyang",
+  "lat": 41.79222,
+  "lng": 123.43278,
+  "home": "https://www.sau.edu.cn"
+ },
+ "I4210146959": {
+  "name": "Beijing Academy of Agriculture and Forestry Sciences",
+  "cc": "CN",
+  "type": "other",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.baafs.net.cn"
+ },
+ "I4210118728": {
+  "name": "State Key Laboratory of Information Engineering in Surveying Mapping and Remote Sensing",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "http://www.lmars.whu.edu.cn/en/"
+ },
+ "I61565387": {
+  "name": "Dalian Minzu University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Dalian",
+  "lat": 38.91222,
+  "lng": 121.60222,
+  "home": "https://www.dlnu.edu.cn"
+ },
+ "I136199984": {
+  "name": "Harvard University",
+  "cc": "US",
+  "type": "education",
+  "city": "Cambridge",
+  "lat": 42.3751,
+  "lng": -71.10561,
+  "home": "https://www.harvard.edu"
+ },
+ "I17974374": {
+  "name": "Universidade de São Paulo",
+  "cc": "BR",
+  "type": "education",
+  "city": "São Paulo",
+  "lat": -23.5475,
+  "lng": -46.63611,
+  "home": "https://www5.usp.br"
+ },
+ "I40120149": {
+  "name": "University of Oxford",
+  "cc": "GB",
+  "type": "education",
+  "city": "Oxford",
+  "lat": 51.75222,
+  "lng": -1.25596,
+  "home": "https://www.ox.ac.uk"
+ },
+ "I1313323035": {
+  "name": "Russian Academy of Sciences",
+  "cc": "RU",
+  "type": "government",
+  "city": "Moscow",
+  "lat": 55.75204,
+  "lng": 37.61781,
+  "home": "http://www.ras.ru/"
+ },
+ "I161318765": {
+  "name": "University of California, Los Angeles",
+  "cc": "US",
+  "type": "education",
+  "city": "Los Angeles",
+  "lat": 34.05223,
+  "lng": -118.24368,
+  "home": "https://www.ucla.edu"
+ },
+ "I45129253": {
+  "name": "University College London",
+  "cc": "GB",
+  "type": "education",
+  "city": "London",
+  "lat": 51.50853,
+  "lng": -0.12574,
+  "home": "http://www.ucl.ac.uk/"
+ },
+ "I141945490": {
+  "name": "University of British Columbia",
+  "cc": "CA",
+  "type": "education",
+  "city": "Vancouver",
+  "lat": 49.24966,
+  "lng": -123.11934,
+  "home": "https://www.ubc.ca/"
+ },
+ "I47508984": {
+  "name": "Imperial College London",
+  "cc": "GB",
+  "type": "education",
+  "city": "London",
+  "lat": 51.50853,
+  "lng": -0.12574,
+  "home": "https://www.imperial.ac.uk"
+ },
+ "I205783295": {
+  "name": "Cornell University",
+  "cc": "US",
+  "type": "education",
+  "city": "Ithaca",
+  "lat": 42.44063,
+  "lng": -76.49661,
+  "home": "https://www.cornell.edu"
+ },
+ "I157725225": {
+  "name": "University of Illinois Urbana-Champaign",
+  "cc": "US",
+  "type": "education",
+  "city": "Urbana",
+  "lat": 40.11059,
+  "lng": -88.20727,
+  "home": "https://illinois.edu"
+ },
+ "I28407311": {
+  "name": "University of Manchester",
+  "cc": "GB",
+  "type": "education",
+  "city": "Manchester",
+  "lat": 53.48095,
+  "lng": -2.23743,
+  "home": "https://www.manchester.ac.uk/"
+ },
+ "I138006243": {
+  "name": "University of Arizona",
+  "cc": "US",
+  "type": "education",
+  "city": "Tucson",
+  "lat": 32.22174,
+  "lng": -110.92648,
+  "home": "http://www.arizona.edu/"
+ },
+ "I84218800": {
+  "name": "University of California, Davis",
+  "cc": "US",
+  "type": "education",
+  "city": "Davis",
+  "lat": 38.54491,
+  "lng": -121.74052,
+  "home": "https://www.ucdavis.edu"
+ },
+ "I165932596": {
+  "name": "National University of Singapore",
+  "cc": "SG",
+  "type": "education",
+  "city": "Singapore",
+  "lat": 1.28967,
+  "lng": 103.85007,
+  "home": "https://www.nus.edu.sg/"
+ },
+ "I35440088": {
+  "name": "ETH Zurich",
+  "cc": "CH",
+  "type": "education",
+  "city": "Zurich",
+  "lat": 47.36667,
+  "lng": 8.55,
+  "home": "https://ethz.ch"
+ },
+ "I91045830": {
+  "name": "Texas A&M University",
+  "cc": "US",
+  "type": "education",
+  "city": "College Station",
+  "lat": 30.62798,
+  "lng": -96.33441,
+  "home": "https://www.tamu.edu/"
+ },
+ "I165143802": {
+  "name": "The University of Queensland",
+  "cc": "AU",
+  "type": "education",
+  "city": "Brisbane",
+  "lat": -27.46794,
+  "lng": 153.02809,
+  "home": "https://www.uq.edu.au"
+ },
+ "I24943067": {
+  "name": "Fudan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.22222,
+  "lng": 121.45806,
+  "home": "https://fudan.edu.cn"
+ },
+ "I47720641": {
+  "name": "Huazhong University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.58333,
+  "lng": 114.26667,
+  "home": "http://english.hust.edu.cn/"
+ },
+ "I93860229": {
+  "name": "Politecnico di Milano",
+  "cc": "IT",
+  "type": "education",
+  "city": "Milan",
+  "lat": 45.46427,
+  "lng": 9.18951,
+  "home": "https://polimi.it"
+ },
+ "I122411786": {
+  "name": "California Institute of Technology",
+  "cc": "US",
+  "type": "education",
+  "city": "Pasadena",
+  "lat": 34.14778,
+  "lng": -118.14452,
+  "home": "https://www.caltech.edu"
+ },
+ "I181391015": {
+  "name": "Universidade Estadual de Campinas (UNICAMP)",
+  "cc": "BR",
+  "type": "education",
+  "city": "Campinas",
+  "lat": -22.90556,
+  "lng": -47.06083,
+  "home": "https://www.unicamp.br"
+ },
+ "I204337017": {
+  "name": "Aarhus University",
+  "cc": "DK",
+  "type": "education",
+  "city": "Aarhus",
+  "lat": 56.15674,
+  "lng": 10.21076,
+  "home": "https://www.au.dk"
+ },
+ "I9360294": {
+  "name": "University of Bologna",
+  "cc": "IT",
+  "type": "education",
+  "city": "Bologna",
+  "lat": 44.49381,
+  "lng": 11.33875,
+  "home": "https://www.unibo.it"
+ },
+ "I133731052": {
+  "name": "University of Helsinki",
+  "cc": "FI",
+  "type": "education",
+  "city": "Helsinki",
+  "lat": 60.16952,
+  "lng": 24.93545,
+  "home": "https://www.helsinki.fi/"
+ },
+ "I172675005": {
+  "name": "Nanyang Technological University",
+  "cc": "SG",
+  "type": "education",
+  "city": "Singapore",
+  "lat": 1.28967,
+  "lng": 103.85007,
+  "home": "https://www.ntu.edu.sg"
+ },
+ "I202697423": {
+  "name": "University of Zurich",
+  "cc": "CH",
+  "type": "education",
+  "city": "Zurich",
+  "lat": 47.36667,
+  "lng": 8.55,
+  "home": "https://uzh.ch/de.html"
+ },
+ "I889458895": {
+  "name": "University of Hong Kong",
+  "cc": "HK",
+  "type": "education",
+  "city": "Pok Fu Lam",
+  "lat": 22.26861,
+  "lng": 114.12924,
+  "home": "https://www.hku.hk"
+ },
+ "I39804081": {
+  "name": "Sorbonne Université",
+  "cc": "FR",
+  "type": "education",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.sorbonne-universite.fr"
+ },
+ "I14243506": {
+  "name": "Hong Kong Polytechnic University",
+  "cc": "HK",
+  "type": "education",
+  "city": "Hong Kong",
+  "lat": 22.27832,
+  "lng": 114.17469,
+  "home": "https://www.polyu.edu.hk/"
+ },
+ "I45084792": {
+  "name": "University of Florence",
+  "cc": "IT",
+  "type": "education",
+  "city": "Florence",
+  "lat": 43.77925,
+  "lng": 11.24626,
+  "home": "https://www.unifi.it"
+ },
+ "I1292875679": {
+  "name": "Commonwealth Scientific and Industrial Research Organisation",
+  "cc": "AU",
+  "type": "government",
+  "city": "Canberra",
+  "lat": -35.28346,
+  "lng": 149.12807,
+  "home": "https://www.csiro.au"
+ },
+ "I913481162": {
+  "name": "Wageningen University & Research",
+  "cc": "NL",
+  "type": "education",
+  "city": "Wageningen",
+  "lat": 51.97,
+  "lng": 5.66667,
+  "home": "https://www.wur.nl/"
+ },
+ "I27357992": {
+  "name": "Dalian University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Dalian",
+  "lat": 38.9122200012207,
+  "lng": 121.60221862792969,
+  "home": "https://www.dlut.edu.cn"
+ },
+ "I926574661": {
+  "name": "Leipzig University",
+  "cc": "DE",
+  "type": "education",
+  "city": "Leipzig",
+  "lat": 51.33962,
+  "lng": 12.37129,
+  "home": "https://www.uni-leipzig.de/"
+ },
+ "I38877650": {
+  "name": "Zhengzhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhengzhou",
+  "lat": 34.75778,
+  "lng": 113.64861,
+  "home": "https://www.zzu.edu.cn"
+ },
+ "I191208505": {
+  "name": "Xiamen University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xiamen",
+  "lat": 24.47979,
+  "lng": 118.08187,
+  "home": "https://www.xmu.edu.cn"
+ },
+ "I899635006": {
+  "name": "Université Grenoble Alpes",
+  "cc": "FR",
+  "type": "education",
+  "city": "Saint-Martin-d'Hères",
+  "lat": 45.1787,
+  "lng": 5.76281,
+  "home": "https://www.univ-grenoble-alpes.fr"
+ },
+ "I1286329397": {
+  "name": "United States Geological Survey",
+  "cc": "US",
+  "type": "government",
+  "city": "Reston",
+  "lat": 38.96872,
+  "lng": -77.3411,
+  "home": "https://www.usgs.gov"
+ },
+ "I100930933": {
+  "name": "University College Dublin",
+  "cc": "IE",
+  "type": "education",
+  "city": "Dublin",
+  "lat": 53.33306,
+  "lng": -6.24889,
+  "home": "https://www.ucd.ie"
+ },
+ "I4405258862": {
+  "name": "Université de Toulouse",
+  "cc": "FR",
+  "type": "education",
+  "city": "Toulouse",
+  "lat": 43.60426,
+  "lng": 1.44367,
+  "home": "https://www.univ-tlse3.fr"
+ },
+ "I9842412": {
+  "name": "Nanjing University of Aeronautics and Astronautics",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.061668395996094,
+  "lng": 118.77777862548828,
+  "home": "https://www.nuaa.edu.cn"
+ },
+ "I88060688": {
+  "name": "Universidad Politécnica de Madrid",
+  "cc": "ES",
+  "type": "education",
+  "city": "Madrid",
+  "lat": 40.4165,
+  "lng": -3.70256,
+  "home": "https://www.upm.es"
+ },
+ "I94624287": {
+  "name": "University of Twente",
+  "cc": "NL",
+  "type": "education",
+  "city": "Enschede",
+  "lat": 52.21833,
+  "lng": 6.89583,
+  "home": "https://www.utwente.nl"
+ },
+ "I177477856": {
+  "name": "Politecnico di Torino",
+  "cc": "IT",
+  "type": "education",
+  "city": "Turin",
+  "lat": 45.07049,
+  "lng": 7.68682,
+  "home": "https://www.polito.it"
+ },
+ "I139759216": {
+  "name": "Beijing University of Posts and Telecommunications",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.bupt.edu.cn"
+ },
+ "I111599522": {
+  "name": "Jiangnan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuxi",
+  "lat": 31.56887,
+  "lng": 120.28857,
+  "home": "https://www.jiangnan.edu.cn"
+ },
+ "I25757504": {
+  "name": "China University of Mining and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xuzhou",
+  "lat": 34.20442,
+  "lng": 117.28386,
+  "home": "https://www.cumt.edu.cn"
+ },
+ "I876193797": {
+  "name": "Vellore Institute of Technology University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Vellore",
+  "lat": 12.9184,
+  "lng": 79.13255,
+  "home": "https://vit.ac.in"
+ },
+ "I59028903": {
+  "name": "Ocean University of China",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qingdao",
+  "lat": 36.06488037109375,
+  "lng": 120.38041687011719,
+  "home": "https://www.ouc.edu.cn"
+ },
+ "I78978612": {
+  "name": "Yangzhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Yangzhou",
+  "lat": 32.39722,
+  "lng": 119.43583,
+  "home": "https://yzu.edu.cn"
+ },
+ "I85461943": {
+  "name": "Saveetha University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chennai",
+  "lat": 13.08784,
+  "lng": 80.27847,
+  "home": "https://www.saveetha.com"
+ },
+ "I162827531": {
+  "name": "Indian Institute of Technology Bombay",
+  "cc": "IN",
+  "type": "education",
+  "city": "Mumbai",
+  "lat": 19.07283,
+  "lng": 72.88261,
+  "home": "http://www.iitb.ac.in/"
+ },
+ "I196345858": {
+  "name": "Chungnam National University",
+  "cc": "KR",
+  "type": "education",
+  "city": "Daejeon",
+  "lat": 36.34913,
+  "lng": 127.38493,
+  "home": "https://cnu.ac.kr"
+ },
+ "I55712492": {
+  "name": "Zhejiang University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hangzhou",
+  "lat": 30.293649673461914,
+  "lng": 120.16142272949219,
+  "home": "https://www.zjut.edu.cn"
+ },
+ "I178232147": {
+  "name": "Guizhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guiyang",
+  "lat": 26.58333,
+  "lng": 106.71667,
+  "home": "http://www.gzu.edu.cn/en/"
+ },
+ "I145286018": {
+  "name": "SRM Institute of Science and Technology",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chennai",
+  "lat": 13.08784,
+  "lng": 80.27847,
+  "home": "https://www.srmist.edu.in/"
+ },
+ "I204823248": {
+  "name": "Huazhong Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://www.hzau.edu.cn"
+ },
+ "I148128674": {
+  "name": "University of Shanghai for Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.22222,
+  "lng": 121.45806,
+  "home": "https://www.usst.edu.cn"
+ },
+ "I3125743391": {
+  "name": "China University of Geosciences (Beijing)",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.cugb.edu.cn"
+ },
+ "I143868143": {
+  "name": "Anhui University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hefei",
+  "lat": 31.86389,
+  "lng": 117.28083,
+  "home": "https://www.ahu.edu.cn"
+ },
+ "I25355098": {
+  "name": "Chang'an University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.25833,
+  "lng": 108.92861,
+  "home": "https://chd.edu.cn"
+ },
+ "I204512498": {
+  "name": "University of Macau",
+  "cc": "MO",
+  "type": "education",
+  "city": "Macao",
+  "lat": 22.20056,
+  "lng": 113.54611,
+  "home": "https://www.um.edu.mo"
+ },
+ "I80143920": {
+  "name": "Shandong University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qingdao",
+  "lat": 36.06488037109375,
+  "lng": 120.38041687011719,
+  "home": "https://www.sdust.edu.cn"
+ },
+ "I875825670": {
+  "name": "National Institute for Astrophysics",
+  "cc": "IT",
+  "type": "government",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "http://www.inaf.it/en"
+ },
+ "I81556334": {
+  "name": "Amrita Vishwa Vidyapeetham",
+  "cc": "IN",
+  "type": "education",
+  "city": "Coimbatore",
+  "lat": 11.00555,
+  "lng": 76.96612,
+  "home": "https://www.amrita.edu/"
+ },
+ "I4210152878": {
+  "name": "GFZ Helmholtz Centre for Geosciences",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Potsdam",
+  "lat": 52.39886,
+  "lng": 13.06566,
+  "home": "https://www.gfz.de"
+ },
+ "I179420787": {
+  "name": "Indian Council of Agricultural Research",
+  "cc": "IN",
+  "type": "government",
+  "city": "New Delhi",
+  "lat": 28.62137,
+  "lng": 77.2148,
+  "home": "http://www.icar.org.in/"
+ },
+ "I50760025": {
+  "name": "Hangzhou Dianzi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hangzhou",
+  "lat": 30.29365,
+  "lng": 120.16142,
+  "home": "https://www.hdu.edu.cn"
+ },
+ "I47689461": {
+  "name": "Northeast Forestry University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Harbin",
+  "lat": 45.75,
+  "lng": 126.6500015258789,
+  "home": "https://www.nefu.edu.cn"
+ },
+ "I4210131919": {
+  "name": "Xi'an University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.25833,
+  "lng": 108.92861,
+  "home": "https://www.xaut.edu.cn/"
+ },
+ "I61057504": {
+  "name": "Fujian Agriculture and Forestry University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Fuzhou",
+  "lat": 26.06139,
+  "lng": 119.30611,
+  "home": "http://english.fafu.edu.cn/"
+ },
+ "I57328836": {
+  "name": "North Dakota State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Fargo",
+  "lat": 46.87719,
+  "lng": -96.7898,
+  "home": "https://www.ndsu.edu/"
+ },
+ "I155173764": {
+  "name": "Rochester Institute of Technology",
+  "cc": "US",
+  "type": "education",
+  "city": "Rochester",
+  "lat": 43.15478,
+  "lng": -77.61556,
+  "home": "https://www.rit.edu/"
+ },
+ "I31595395": {
+  "name": "Chengdu University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chengdu",
+  "lat": 30.666669845581055,
+  "lng": 104.0666732788086,
+  "home": "https://cdut.edu.cn"
+ },
+ "I141472210": {
+  "name": "University of Alaska Fairbanks",
+  "cc": "US",
+  "type": "education",
+  "city": "Fairbanks",
+  "lat": 64.83778381347656,
+  "lng": -147.7163848876953,
+  "home": "http://www.uaf.edu/"
+ },
+ "I167383011": {
+  "name": "Henan University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Luoyang",
+  "lat": 34.68360900878906,
+  "lng": 112.45361328125,
+  "home": "https://www.haust.edu.cn"
+ },
+ "I74485261": {
+  "name": "Shandong Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tai’an",
+  "lat": 36.185279846191406,
+  "lng": 117.12000274658203,
+  "home": "http://www.sdau.edu.cn/esdau/ver2011/"
+ },
+ "I75900474": {
+  "name": "Hubei University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.58333,
+  "lng": 114.26667,
+  "home": "https://hubu.edu.cn"
+ },
+ "I141301092": {
+  "name": "China Meteorological Administration",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.cma.gov.cn/en2014/"
+ },
+ "I21642278": {
+  "name": "Ningxia University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Yinchuan",
+  "lat": 38.46806,
+  "lng": 106.27306,
+  "home": "https://www.nxu.edu.cn"
+ },
+ "I108160477": {
+  "name": "Hebei Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Baoding",
+  "lat": 38.87288,
+  "lng": 115.46246,
+  "home": "https://www.hebau.edu.cn"
+ },
+ "I135836153": {
+  "name": "Shenyang Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shenyang",
+  "lat": 41.79222106933594,
+  "lng": 123.43277740478516,
+  "home": "http://en.syau.edu.cn/"
+ },
+ "I74525822": {
+  "name": "Hubei University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.58333,
+  "lng": 114.26667,
+  "home": "https://www.hbut.edu.cn"
+ },
+ "I4210152006": {
+  "name": "Jilin Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changchun",
+  "lat": 43.880001068115234,
+  "lng": 125.3227767944336,
+  "home": "https://www.jlau.edu.cn"
+ },
+ "I134900695": {
+  "name": "Tamil Nadu Agricultural University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Coimbatore",
+  "lat": 11.00555,
+  "lng": 76.96612,
+  "home": "https://tnau.ac.in"
+ },
+ "I16295237": {
+  "name": "Gansu Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Lanzhou",
+  "lat": 36.05701,
+  "lng": 103.83987,
+  "home": "https://www.gsau.edu.cn"
+ },
+ "I13985625": {
+  "name": "East China Jiaotong University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanchang",
+  "lat": 28.68396,
+  "lng": 115.85306,
+  "home": "http://www.ecjtu.jx.cn/"
+ },
+ "I3133055985": {
+  "name": "Westlake University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hangzhou",
+  "lat": 30.293649673461914,
+  "lng": 120.16142272949219,
+  "home": "https://westlake.edu.cn"
+ },
+ "I4210088164": {
+  "name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Changchun",
+  "lat": 43.88,
+  "lng": 125.32278,
+  "home": "http://english.ciomp.cas.cn/"
+ },
+ "I1289461252": {
+  "name": "Indian Space Research Organisation",
+  "cc": "IN",
+  "type": "government",
+  "city": "Bengaluru",
+  "lat": 12.97194,
+  "lng": 77.59369,
+  "home": "http://www.isro.gov.in/"
+ },
+ "I2802624667": {
+  "name": "Hefei Institutes of Physical Science",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Hefei",
+  "lat": 31.86389,
+  "lng": 117.28083,
+  "home": "http://english.hf.cas.cn/"
+ },
+ "I2800556661": {
+  "name": "China Tobacco",
+  "cc": "CN",
+  "type": "government",
+  "city": "Jinrongjie",
+  "lat": 39.91222,
+  "lng": 116.35615,
+  "home": "http://www.tobacco.gov.cn/html/"
+ },
+ "I166427055": {
+  "name": "Xinjiang Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Ürümqi",
+  "lat": 43.80096,
+  "lng": 87.60046,
+  "home": "http://www.xjau.edu.cn/"
+ },
+ "I4210094138": {
+  "name": "University of West Attica",
+  "cc": "GR",
+  "type": "education",
+  "city": "Athens",
+  "lat": 37.98376,
+  "lng": 23.72784,
+  "home": "https://www.uniwa.gr"
+ },
+ "I4210135723": {
+  "name": "Shanghai Institute of Technical Physics",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "http://english.sitp.cas.cn/"
+ },
+ "I4210144662": {
+  "name": "Xi'an Institute of Optics and Precision Mechanics",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Xi'an",
+  "lat": 34.25833,
+  "lng": 108.92861,
+  "home": "https://opt.cas.cn"
+ },
+ "I3129293551": {
+  "name": "Tarim University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Aral",
+  "lat": 40.54184,
+  "lng": 81.26566,
+  "home": "http://www.taru.edu.cn/"
+ },
+ "I2801618472": {
+  "name": "PLA Rocket Force University of Engineering",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "http://www.epgc.net/"
+ },
+ "I4210115556": {
+  "name": "CNR-IMIOT – Consiglio Nazionale delle Ricerche - Istituto di Metodologie Integrate per l’Osservazione della Terra",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Tito",
+  "lat": 40.5837,
+  "lng": 15.67621,
+  "home": "https://imiot.cnr.it"
+ },
+ "I185261750": {
+  "name": "University of Toronto",
+  "cc": "CA",
+  "type": "education",
+  "city": "Toronto",
+  "lat": 43.70643,
+  "lng": -79.39864,
+  "home": "https://www.utoronto.ca"
+ },
+ "I63966007": {
+  "name": "Massachusetts Institute of Technology",
+  "cc": "US",
+  "type": "education",
+  "city": "Cambridge",
+  "lat": 42.3751,
+  "lng": -71.10561,
+  "home": "https://web.mit.edu"
+ },
+ "I87216513": {
+  "name": "Michigan State University",
+  "cc": "US",
+  "type": "education",
+  "city": "East Lansing",
+  "lat": 42.73698,
+  "lng": -84.48387,
+  "home": "https://msu.edu/"
+ },
+ "I165779595": {
+  "name": "The University of Melbourne",
+  "cc": "AU",
+  "type": "education",
+  "city": "Melbourne",
+  "lat": -37.814,
+  "lng": 144.96332,
+  "home": "https://www.unimelb.edu.au"
+ },
+ "I139264467": {
+  "name": "Seoul National University",
+  "cc": "KR",
+  "type": "education",
+  "city": "Seoul",
+  "lat": 37.566,
+  "lng": 126.9784,
+  "home": "https://www.snu.ac.kr"
+ },
+ "I129604602": {
+  "name": "The University of Sydney",
+  "cc": "AU",
+  "type": "education",
+  "city": "Sydney",
+  "lat": -33.86785,
+  "lng": 151.20732,
+  "home": "https://www.sydney.edu.au"
+ },
+ "I99464096": {
+  "name": "KU Leuven",
+  "cc": "BE",
+  "type": "education",
+  "city": "Leuven",
+  "lat": 50.87959,
+  "lng": 4.70093,
+  "home": "https://www.kuleuven.be"
+ },
+ "I66946132": {
+  "name": "University of Maryland, College Park",
+  "cc": "US",
+  "type": "education",
+  "city": "College Park",
+  "lat": 38.98067,
+  "lng": -76.93692,
+  "home": "https://umd.edu"
+ },
+ "I223822909": {
+  "name": "Heidelberg University",
+  "cc": "DE",
+  "type": "education",
+  "city": "Heidelberg",
+  "lat": 49.40768,
+  "lng": 8.69079,
+  "home": "https://www.uni-heidelberg.de"
+ },
+ "I182534213": {
+  "name": "Universidade do Porto",
+  "cc": "PT",
+  "type": "education",
+  "city": "Porto",
+  "lat": 41.1485,
+  "lng": -8.61097,
+  "home": "https://www.up.pt"
+ },
+ "I108290504": {
+  "name": "University of Pisa",
+  "cc": "IT",
+  "type": "education",
+  "city": "Pisa",
+  "lat": 43.70853,
+  "lng": 10.4036,
+  "home": "https://www.unipi.it"
+ },
+ "I55732556": {
+  "name": "Arizona State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Tempe",
+  "lat": 33.41477,
+  "lng": -111.90931,
+  "home": "https://www.asu.edu"
+ },
+ "I135140700": {
+  "name": "University of Bonn",
+  "cc": "DE",
+  "type": "education",
+  "city": "Bonn",
+  "lat": 50.73438,
+  "lng": 7.09549,
+  "home": "https://www.uni-bonn.de"
+ },
+ "I137902535": {
+  "name": "North Carolina State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Raleigh",
+  "lat": 35.7721,
+  "lng": -78.63861,
+  "home": "https://www.ncsu.edu/"
+ },
+ "I98358874": {
+  "name": "Delft University of Technology",
+  "cc": "NL",
+  "type": "education",
+  "city": "Delft",
+  "lat": 52.00667,
+  "lng": 4.35556,
+  "home": "https://www.tudelft.nl"
+ },
+ "I71267560": {
+  "name": "University of Naples Federico II",
+  "cc": "IT",
+  "type": "education",
+  "city": "Naples",
+  "lat": 40.85216,
+  "lng": 14.26811,
+  "home": "https://www.unina.it"
+ },
+ "I102335020": {
+  "name": "Karlsruhe Institute of Technology",
+  "cc": "DE",
+  "type": "education",
+  "city": "Karlsruhe",
+  "lat": 49.00937,
+  "lng": 8.40444,
+  "home": "https://www.kit.edu"
+ },
+ "I177877127": {
+  "name": "The University of Western Australia",
+  "cc": "AU",
+  "type": "education",
+  "city": "Perth",
+  "lat": -31.95224,
+  "lng": 115.8614,
+  "home": "https://www.uwa.edu.au"
+ },
+ "I121820613": {
+  "name": "Louisiana State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Baton Rouge",
+  "lat": 30.44332,
+  "lng": -91.18747,
+  "home": "http://www.lsu.edu/"
+ },
+ "I23946033": {
+  "name": "University of Tehran",
+  "cc": "IR",
+  "type": "education",
+  "city": "Tehran",
+  "lat": 35.69439,
+  "lng": 51.42151,
+  "home": "https://ut.ac.ir"
+ },
+ "I161046081": {
+  "name": "University of Freiburg",
+  "cc": "DE",
+  "type": "education",
+  "city": "Freiburg im Breisgau",
+  "lat": 47.9959,
+  "lng": 7.85222,
+  "home": "https://www.uni-freiburg.de"
+ },
+ "I5681781": {
+  "name": "The University of Adelaide",
+  "cc": "AU",
+  "type": "education",
+  "city": "Adelaide",
+  "lat": -34.92866,
+  "lng": 138.59863,
+  "home": "https://www.adelaide.edu.au"
+ },
+ "I28022161": {
+  "name": "King Saud University",
+  "cc": "SA",
+  "type": "education",
+  "city": "Riyadh",
+  "lat": 24.68773,
+  "lng": 46.72185,
+  "home": "https://ksu.edu.sa"
+ },
+ "I173304897": {
+  "name": "Universidad de Granada",
+  "cc": "ES",
+  "type": "education",
+  "city": "Granada",
+  "lat": 37.18817,
+  "lng": -3.60667,
+  "home": "https://www.ugr.es"
+ },
+ "I131249849": {
+  "name": "Oregon State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Corvallis",
+  "lat": 44.56457,
+  "lng": -123.26204,
+  "home": "https://oregonstate.edu"
+ },
+ "I4577782": {
+  "name": "Technische Universität Berlin",
+  "cc": "DE",
+  "type": "education",
+  "city": "Berlin",
+  "lat": 52.52437,
+  "lng": 13.41053,
+  "home": "https://www.tu.berlin"
+ },
+ "I1326498283": {
+  "name": "Institut national de recherche en sciences et technologies du numérique",
+  "cc": "FR",
+  "type": "government",
+  "city": "Le Chesnay-Rocquencourt",
+  "lat": 48.8205,
+  "lng": 2.1311,
+  "home": "https://inria.fr"
+ },
+ "I4210166444": {
+  "name": "Institut de Recherche pour le Développement",
+  "cc": "FR",
+  "type": "government",
+  "city": "Marseille",
+  "lat": 43.29695,
+  "lng": 5.38107,
+  "home": "https://en.ird.fr/"
+ },
+ "I205237279": {
+  "name": "Nankai University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "https://nankai.edu.cn"
+ },
+ "I19894307": {
+  "name": "Université de Montpellier",
+  "cc": "FR",
+  "type": "education",
+  "city": "Montpellier",
+  "lat": 43.61093,
+  "lng": 3.87635,
+  "home": "https://umontpellier.fr"
+ },
+ "I3923682": {
+  "name": "Soochow University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Suzhou",
+  "lat": 31.30408,
+  "lng": 120.59538,
+  "home": "https://www.suda.edu.cn"
+ },
+ "I169108374": {
+  "name": "University of the Basque Country",
+  "cc": "ES",
+  "type": "education",
+  "city": "Leioa",
+  "lat": 43.32686,
+  "lng": -2.98884,
+  "home": "https://www.ehu.eus"
+ },
+ "I9224756": {
+  "name": "Northeastern University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shenyang",
+  "lat": 41.79222,
+  "lng": 123.43278,
+  "home": "https://www.neu.edu.cn"
+ },
+ "I113940042": {
+  "name": "Shanghai University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "https://www.shu.edu.cn"
+ },
+ "I79817857": {
+  "name": "University of Guelph",
+  "cc": "CA",
+  "type": "education",
+  "city": "Guelph",
+  "lat": 43.54594,
+  "lng": -80.25599,
+  "home": "https://www.uoguelph.ca"
+ },
+ "I91807558": {
+  "name": "National Cheng Kung University",
+  "cc": "TW",
+  "type": "education",
+  "city": "Tainan",
+  "lat": 22.99083,
+  "lng": 120.21333,
+  "home": "https://web.ncku.edu.tw/"
+ },
+ "I149213910": {
+  "name": "University of Antwerp",
+  "cc": "BE",
+  "type": "education",
+  "city": "Antwerp",
+  "lat": 51.22047,
+  "lng": 4.40026,
+  "home": "https://www.uantwerpen.be/en/"
+ },
+ "I25217355": {
+  "name": "University of Pavia",
+  "cc": "IT",
+  "type": "education",
+  "city": "Pavia",
+  "lat": 45.19205,
+  "lng": 9.15917,
+  "home": "https://portale.unipv.it/it"
+ },
+ "I130343225": {
+  "name": "Universiti Putra Malaysia",
+  "cc": "MY",
+  "type": "education",
+  "city": "Seri Kembangan",
+  "lat": 3.03333,
+  "lng": 101.71667,
+  "home": "https://upm.edu.my"
+ },
+ "I900890020": {
+  "name": "University of Palermo",
+  "cc": "IT",
+  "type": "education",
+  "city": "Palermo",
+  "lat": 38.116600036621094,
+  "lng": 13.36359977722168,
+  "home": "https://www.unipa.it"
+ },
+ "I37796252": {
+  "name": "Beijing University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.bjut.edu.cn"
+ },
+ "I142108993": {
+  "name": "Southwest University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chongqing",
+  "lat": 29.560260772705078,
+  "lng": 106.55770874023438,
+  "home": "https://swu.edu.cn"
+ },
+ "I9927081": {
+  "name": "Aalto University",
+  "cc": "FI",
+  "type": "education",
+  "city": "Espoo",
+  "lat": 60.2052001953125,
+  "lng": 24.65220069885254,
+  "home": "https://www.aalto.fi"
+ },
+ "I108688024": {
+  "name": "Qingdao University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qingdao",
+  "lat": 36.06488037109375,
+  "lng": 120.38041687011719,
+  "home": "https://www.qdu.edu.cn"
+ },
+ "I193223587": {
+  "name": "University of Trento",
+  "cc": "IT",
+  "type": "education",
+  "city": "Trento",
+  "lat": 46.06787109375,
+  "lng": 11.12108039855957,
+  "home": "https://unitn.it"
+ },
+ "I139024713": {
+  "name": "Guangdong University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "http://english.gdut.edu.cn/"
+ },
+ "I164861460": {
+  "name": "Manipal Academy of Higher Education",
+  "cc": "IN",
+  "type": "education",
+  "city": "Manipal",
+  "lat": 13.35,
+  "lng": 74.78333,
+  "home": "https://www.manipal.edu/"
+ },
+ "I134085113": {
+  "name": "King Fahd University of Petroleum and Minerals",
+  "cc": "SA",
+  "type": "education",
+  "city": "Dhahran",
+  "lat": 26.28864,
+  "lng": 50.11396,
+  "home": "https://www.kfupm.edu.sa"
+ },
+ "I154851008": {
+  "name": "Indian Institute of Technology Roorkee",
+  "cc": "IN",
+  "type": "education",
+  "city": "Roorkee",
+  "lat": 29.86632,
+  "lng": 77.89118,
+  "home": "https://www.iitr.ac.in/"
+ },
+ "I189210763": {
+  "name": "Yunnan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Kunming",
+  "lat": 25.03889,
+  "lng": 102.71833,
+  "home": "https://www.ynu.edu.cn"
+ },
+ "I173759888": {
+  "name": "Hunan Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changsha",
+  "lat": 28.198740005493164,
+  "lng": 112.97087097167969,
+  "home": "https://www.hunnu.edu.cn"
+ },
+ "I122558511": {
+  "name": "Universidade Federal de Mato Grosso do Sul",
+  "cc": "BR",
+  "type": "education",
+  "city": "Campo Grande",
+  "lat": -20.44278,
+  "lng": -54.64639,
+  "home": "https://www.ufms.br"
+ },
+ "I110360157": {
+  "name": "Lovely Professional University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Phagwāra",
+  "lat": 31.22452,
+  "lng": 75.77387,
+  "home": "http://www.lpu.in/"
+ },
+ "I37574244": {
+  "name": "Sichuan Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Ya'an",
+  "lat": 29.985210418701172,
+  "lng": 102.9990005493164,
+  "home": "https://www.sicau.edu.cn"
+ },
+ "I106778892": {
+  "name": "Princess Nourah bint Abdulrahman University",
+  "cc": "SA",
+  "type": "education",
+  "city": "Riyadh",
+  "lat": 24.68773,
+  "lng": 46.72185,
+  "home": "http://www.pnu.edu.sa/en"
+ },
+ "I101407740": {
+  "name": "Chandigarh University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Mohali",
+  "lat": 30.67995,
+  "lng": 76.72211,
+  "home": "https://www.cuchd.in/"
+ },
+ "I4210160793": {
+  "name": "Institute of Geographic Sciences and Natural Resources Research",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://english.igsnrr.cas.cn/"
+ },
+ "I929597975": {
+  "name": "National University of Sciences and Technology",
+  "cc": "PK",
+  "type": "education",
+  "city": "Islamabad",
+  "lat": 33.72148,
+  "lng": 73.04329,
+  "home": "https://nust.edu.pk"
+ },
+ "I4210166499": {
+  "name": "Henan Polytechnic University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Jiaozuo",
+  "lat": 35.23971939086914,
+  "lng": 113.23306274414062,
+  "home": "https://www.hpu.edu.cn"
+ },
+ "I56934997": {
+  "name": "Changsha University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changsha",
+  "lat": 28.19874,
+  "lng": 112.97087,
+  "home": "https://www.csust.edu.cn"
+ },
+ "I4210141683": {
+  "name": "China Academy of Chinese Medical Sciences",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.cacms.ac.cn/"
+ },
+ "I135714990": {
+  "name": "North University of China",
+  "cc": "CN",
+  "type": "education",
+  "city": "Taiyuan",
+  "lat": 37.86944,
+  "lng": 112.56028,
+  "home": "http://www.nuc.edu.cn/"
+ },
+ "I45509622": {
+  "name": "Indian Agricultural Research Institute",
+  "cc": "IN",
+  "type": "facility",
+  "city": "New Delhi",
+  "lat": 28.62137,
+  "lng": 77.2148,
+  "home": "https://www.iari.res.in/"
+ },
+ "I152269853": {
+  "name": "Qilu University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Jinan",
+  "lat": 36.668331146240234,
+  "lng": 116.99722290039062,
+  "home": "https://www.qlu.edu.cn"
+ },
+ "I74319210": {
+  "name": "Chitkara University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chandigarh",
+  "lat": 30.73629,
+  "lng": 76.7884,
+  "home": "https://www.chitkara.edu.in"
+ },
+ "I4399598474": {
+  "name": "China University of Mining and Technology - Beijing",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "https://www.cumtb.edu.cn"
+ },
+ "I119635470": {
+  "name": "Universidad de Las Palmas de Gran Canaria",
+  "cc": "ES",
+  "type": "education",
+  "city": "Las Palmas de Gran Canaria",
+  "lat": 28.099729537963867,
+  "lng": -15.413430213928223,
+  "home": "https://www.ulpgc.es"
+ },
+ "I119203015": {
+  "name": "Shandong University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zibo",
+  "lat": 36.79056,
+  "lng": 118.06333,
+  "home": "http://www.sdut.edu.cn/"
+ },
+ "I875944469": {
+  "name": "Koneru Lakshmaiah Education Foundation",
+  "cc": "IN",
+  "type": "education",
+  "city": "Vijayawada",
+  "lat": 16.50745,
+  "lng": 80.6466,
+  "home": "http://www.kluniversity.in/"
+ },
+ "I2801658355": {
+  "name": "Office National d'Études et de Recherches Aérospatiales",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Palaiseau",
+  "lat": 48.71828,
+  "lng": 2.2498,
+  "home": "http://www.onera.fr/en/"
+ },
+ "I110440473": {
+  "name": "Xi'an University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "https://www.xust.edu.cn"
+ },
+ "I100188998": {
+  "name": "Harbin University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Harbin",
+  "lat": 45.75,
+  "lng": 126.6500015258789,
+  "home": "http://www.hrbust.edu.cn/"
+ },
+ "I140221134": {
+  "name": "Anhui Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hefei",
+  "lat": 31.86389,
+  "lng": 117.28083,
+  "home": "http://www.ahau.edu.cn/"
+ },
+ "I2801798921": {
+  "name": "Helmholtz-Zentrum Dresden-Rossendorf",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Dresden",
+  "lat": 51.05089,
+  "lng": 13.73832,
+  "home": "https://www.hzdr.de/"
+ },
+ "I38706770": {
+  "name": "Guilin University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guilin",
+  "lat": 25.28022,
+  "lng": 110.29639,
+  "home": "https://glut.edu.cn"
+ },
+ "I4210128615": {
+  "name": "Chinese Academy of Forestry",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.caf.ac.cn/"
+ },
+ "I1330855593": {
+  "name": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chennai",
+  "lat": 13.08784,
+  "lng": 80.27847,
+  "home": "https://www.veltech.edu.in"
+ },
+ "I44377176": {
+  "name": "European Space Research and Technology Centre",
+  "cc": "NL",
+  "type": "government",
+  "city": "Noordwijk-Binnen",
+  "lat": 52.23400115966797,
+  "lng": 4.444739818572998,
+  "home": "http://www.esa.int/About_Us/ESTEC"
+ },
+ "I146773158": {
+  "name": "Qingdao Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qingdao",
+  "lat": 36.06488,
+  "lng": 120.38042,
+  "home": "http://en.qau.edu.cn/index.html"
+ },
+ "I176808543": {
+  "name": "Liaoning Technical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Fuxin",
+  "lat": 42.015560150146484,
+  "lng": 121.65888977050781,
+  "home": "https://en.lntu.edu.cn"
+ },
+ "I2800443534": {
+  "name": "Rural Development Administration",
+  "cc": "KR",
+  "type": "government",
+  "city": "Jeonju",
+  "lat": 35.82194,
+  "lng": 127.14889,
+  "home": "https://www.rda.go.kr"
+ },
+ "I23171815": {
+  "name": "Zhengzhou University of Light Industry",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhengzhou",
+  "lat": 34.75777816772461,
+  "lng": 113.64861297607422,
+  "home": "https://zzuli.edu.cn"
+ },
+ "I4210136793": {
+  "name": "Peng Cheng Laboratory",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Shenzhen",
+  "lat": 22.54554,
+  "lng": 114.0683,
+  "home": "http://www.pcl.ac.cn"
+ },
+ "I195019228": {
+  "name": "Yunnan Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Kunming",
+  "lat": 25.03889,
+  "lng": 102.71833,
+  "home": "http://www.ynau.edu.cn"
+ },
+ "I2799486974": {
+  "name": "China Geological Survey",
+  "cc": "CN",
+  "type": "other",
+  "city": "Beijing",
+  "lat": 39.92372512817383,
+  "lng": 116.33644104003906,
+  "home": "http://en.cgs.gov.cn/"
+ },
+ "I4210131560": {
+  "name": "Université Mohammed VI Polytechnique",
+  "cc": "MA",
+  "type": "education",
+  "city": "Marrakesh",
+  "lat": 31.634159088134766,
+  "lng": -7.999939918518066,
+  "home": "https://www.um6p.ma/"
+ },
+ "I4210101301": {
+  "name": "Northeast Institute of Geography and Agroecology",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Changchun",
+  "lat": 43.88,
+  "lng": 125.32278,
+  "home": "https://www.neigae.cas.cn/"
+ },
+ "I111971639": {
+  "name": "Qiqihar University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qiqihar",
+  "lat": 47.33922,
+  "lng": 123.96154,
+  "home": "https://www.qqhru.edu.cn/"
+ },
+ "I4210158190": {
+  "name": "Institute of Crop Sciences",
+  "cc": "CN",
+  "type": "nonprofit",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "http://ics.caas.cn/"
+ },
+ "I141103825": {
+  "name": "Jiangxi University of Water Resources and Electric Power",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanchang",
+  "lat": 28.68396,
+  "lng": 115.85306,
+  "home": "https://www.juwp.edu.cn"
+ },
+ "I2801312332": {
+  "name": "Xinjiang Production and Construction Corps",
+  "cc": "CN",
+  "type": "nonprofit",
+  "city": "Ürümqi",
+  "lat": 43.80096,
+  "lng": 87.60046,
+  "home": "http://www.bingtuan.gov.cn/"
+ },
+ "I2800530175": {
+  "name": "Agenzia Spaziale Italiana",
+  "cc": "IT",
+  "type": "government",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "https://www.asi.it/"
+ },
+ "I4210100742": {
+  "name": "Institute for Space Astrophysics and Planetology",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Rome",
+  "lat": 41.83977127075195,
+  "lng": 12.647611618041992,
+  "home": "http://www.iaps.inaf.it/en/"
+ },
+ "I4210091706": {
+  "name": "Henan Academy of Sciences",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Zhengzhou",
+  "lat": 34.75777816772461,
+  "lng": 113.64861297607422,
+  "home": "https://www.hnskxy.com"
+ },
+ "I882761360": {
+  "name": "Indian Institute of Space Science and Technology",
+  "cc": "IN",
+  "type": "education",
+  "city": "Thiruvananthapuram",
+  "lat": 8.4855,
+  "lng": 76.94924,
+  "home": "https://www.iist.ac.in/"
+ },
+ "I4210165017": {
+  "name": "European Space Research Institute",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Frascati",
+  "lat": 41.80910110473633,
+  "lng": 12.679420471191406,
+  "home": "http://www.esa.int/About_Us/ESRIN"
+ },
+ "I4405259936": {
+  "name": "Wuxi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuxi",
+  "lat": 31.56887,
+  "lng": 120.28857,
+  "home": "https://www.cwxu.edu.cn"
+ },
+ "I4405270448": {
+  "name": "Département Optique et Techniques Associées",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Palaiseau",
+  "lat": 48.71828,
+  "lng": 2.2498,
+  "home": "https://www.onera.fr/fr/dota-optique-et-techniques-associees"
+ },
+ "I4210148560": {
+  "name": "Helmholtz Institute Freiberg for Resource Technology",
+  "cc": "DE",
+  "type": "government",
+  "city": "Freiberg",
+  "lat": 50.910888671875,
+  "lng": 13.338809967041016,
+  "home": "http://www.hzdr.de/db/Cms?pNid=2423"
+ },
+ "I4210147183": {
+  "name": "Farmland Irrigation Research Institute",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Xinxiang",
+  "lat": 35.309326171875,
+  "lng": 113.9285659790039,
+  "home": "http://www.firi.org.cn/en/"
+ },
+ "I97018004": {
+  "name": "Stanford University",
+  "cc": "US",
+  "type": "education",
+  "city": "Stanford",
+  "lat": 37.42411,
+  "lng": -122.16608,
+  "home": "https://www.stanford.edu"
+ },
+ "I154526488": {
+  "name": "Inserm",
+  "cc": "FR",
+  "type": "government",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.inserm.fr"
+ },
+ "I130238516": {
+  "name": "University of Minnesota",
+  "cc": "US",
+  "type": "education",
+  "city": "Minneapolis",
+  "lat": 44.97997,
+  "lng": -93.26384,
+  "home": "https://twin-cities.umn.edu"
+ },
+ "I189158943": {
+  "name": "University of Milan",
+  "cc": "IT",
+  "type": "education",
+  "city": "Milan",
+  "lat": 45.46427,
+  "lng": 9.18951,
+  "home": "https://www.unimi.it"
+ },
+ "I5023651": {
+  "name": "McGill University",
+  "cc": "CA",
+  "type": "education",
+  "city": "Montreal",
+  "lat": 45.50884,
+  "lng": -73.58781,
+  "home": "https://www.mcgill.ca"
+ },
+ "I8204097": {
+  "name": "Ludwig-Maximilians-Universität München",
+  "cc": "DE",
+  "type": "education",
+  "city": "Munich",
+  "lat": 48.13743,
+  "lng": 11.57549,
+  "home": "https://www.lmu.de"
+ },
+ "I21250087": {
+  "name": "Charles University",
+  "cc": "CZ",
+  "type": "education",
+  "city": "Prague",
+  "lat": 50.08804,
+  "lng": 14.42076,
+  "home": "https://www.cuni.cz"
+ },
+ "I118564535": {
+  "name": "University of Bern",
+  "cc": "CH",
+  "type": "education",
+  "city": "Bern",
+  "lat": 46.94809,
+  "lng": 7.44744,
+  "home": "https://www.unibe.ch"
+ },
+ "I31746571": {
+  "name": "UNSW Sydney",
+  "cc": "AU",
+  "type": "education",
+  "city": "Sydney",
+  "lat": -33.86785,
+  "lng": 151.20732,
+  "home": "https://www.unsw.edu.au/"
+ },
+ "I187531555": {
+  "name": "Lund University",
+  "cc": "SE",
+  "type": "education",
+  "city": "Lund",
+  "lat": 55.70584,
+  "lng": 13.19321,
+  "home": "https://www.lu.se"
+ },
+ "I151201029": {
+  "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+  "cc": "AR",
+  "type": "government",
+  "city": "Buenos Aires",
+  "lat": -34.61315,
+  "lng": -58.37723,
+  "home": "https://www.conicet.gov.ar"
+ },
+ "I859038795": {
+  "name": "Virginia Tech",
+  "cc": "US",
+  "type": "education",
+  "city": "Blacksburg",
+  "lat": 37.22957,
+  "lng": -80.41394,
+  "home": "https://www.vt.edu"
+ },
+ "I2738703131": {
+  "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+  "cc": "FR",
+  "type": "government",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.cea.fr"
+ },
+ "I91136226": {
+  "name": "University of Sheffield",
+  "cc": "GB",
+  "type": "education",
+  "city": "Sheffield",
+  "lat": 53.38297,
+  "lng": -1.4659,
+  "home": "https://www.sheffield.ac.uk"
+ },
+ "I118347636": {
+  "name": "Australian National University",
+  "cc": "AU",
+  "type": "education",
+  "city": "Canberra",
+  "lat": -35.28346,
+  "lng": 149.12807,
+  "home": "https://www.anu.edu.au"
+ },
+ "I188538660": {
+  "name": "University of Colorado Boulder",
+  "cc": "US",
+  "type": "education",
+  "city": "Boulder",
+  "lat": 40.01499,
+  "lng": -105.27055,
+  "home": "https://www.colorado.edu/"
+ },
+ "I181369854": {
+  "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+  "cc": "DE",
+  "type": "education",
+  "city": "Erlangen",
+  "lat": 49.59099,
+  "lng": 11.00783,
+  "home": "https://www.fau.de/"
+ },
+ "I177725633": {
+  "name": "Chinese University of Hong Kong",
+  "cc": "HK",
+  "type": "education",
+  "city": "Hong Kong",
+  "lat": 22.27832,
+  "lng": 114.17469,
+  "home": "https://www.cuhk.edu.hk/"
+ },
+ "I197251160": {
+  "name": "Hebrew University of Jerusalem",
+  "cc": "IL",
+  "type": "education",
+  "city": "Jerusalem",
+  "lat": 31.76904,
+  "lng": 35.21633,
+  "home": "http://new.huji.ac.il/en"
+ },
+ "I140172145": {
+  "name": "University of Connecticut",
+  "cc": "US",
+  "type": "education",
+  "city": "Storrs",
+  "lat": 41.80843,
+  "lng": -72.24952,
+  "home": "https://uconn.edu"
+ },
+ "I197347611": {
+  "name": "Korea University",
+  "cc": "KR",
+  "type": "education",
+  "city": "Seoul",
+  "lat": 37.566,
+  "lng": 126.9784,
+  "home": "https://www.korea.ac.kr"
+ },
+ "I39343248": {
+  "name": "Humboldt-Universität zu Berlin",
+  "cc": "DE",
+  "type": "education",
+  "city": "Berlin",
+  "lat": 52.52437,
+  "lng": 13.41053,
+  "home": "https://www.hu-berlin.de/?set_language=en&cl=en"
+ },
+ "I92446798": {
+  "name": "Colorado State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Fort Collins",
+  "lat": 40.58526,
+  "lng": -105.08442,
+  "home": "http://www.colostate.edu/"
+ },
+ "I2279609970": {
+  "name": "Université de Lille",
+  "cc": "FR",
+  "type": "education",
+  "city": "Lille",
+  "lat": 50.63391,
+  "lng": 3.05512,
+  "home": "https://www.univ-lille.fr/home/"
+ },
+ "I204730241": {
+  "name": "Université Paris Cité",
+  "cc": "FR",
+  "type": "education",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://u-paris.fr"
+ },
+ "I23923803": {
+  "name": "University of Exeter",
+  "cc": "GB",
+  "type": "education",
+  "city": "Exeter",
+  "lat": 50.72359848022461,
+  "lng": -3.527509927749634,
+  "home": "https://www.exeter.ac.uk"
+ },
+ "I153976015": {
+  "name": "University of Ljubljana",
+  "cc": "SI",
+  "type": "education",
+  "city": "Ljubljana",
+  "lat": 46.05108,
+  "lng": 14.50513,
+  "home": "https://www.uni-lj.si/"
+ },
+ "I9617848": {
+  "name": "Universitat Politècnica de Catalunya",
+  "cc": "ES",
+  "type": "education",
+  "city": "Barcelona",
+  "lat": 41.38879,
+  "lng": 2.15899,
+  "home": "https://www.upc.edu"
+ },
+ "I86501945": {
+  "name": "University of Delaware",
+  "cc": "US",
+  "type": "education",
+  "city": "Newark",
+  "lat": 39.68372,
+  "lng": -75.74966,
+  "home": "https://www.udel.edu"
+ },
+ "I196699116": {
+  "name": "Wuhan University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://www.whut.edu.cn"
+ },
+ "I95023434": {
+  "name": "University of KwaZulu-Natal",
+  "cc": "ZA",
+  "type": "education",
+  "city": "Durban",
+  "lat": -29.8579,
+  "lng": 31.0292,
+  "home": "https://www.ukzn.ac.za"
+ },
+ "I171892758": {
+  "name": "Forschungszentrum Jülich",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Jülich",
+  "lat": 50.92149,
+  "lng": 6.36267,
+  "home": "https://www.fz-juelich.de/"
+ },
+ "I60053951": {
+  "name": "Universitat Politècnica de València",
+  "cc": "ES",
+  "type": "education",
+  "city": "Valencia",
+  "lat": 39.47391,
+  "lng": -0.37966,
+  "home": "https://www.upv.es"
+ },
+ "I115475287": {
+  "name": "Oklahoma State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Stillwater",
+  "lat": 36.11561,
+  "lng": -97.05837,
+  "home": "http://go.okstate.edu/"
+ },
+ "I82951845": {
+  "name": "RMIT University",
+  "cc": "AU",
+  "type": "education",
+  "city": "Melbourne",
+  "lat": -37.814,
+  "lng": 144.96332,
+  "home": "https://www.rmit.edu.au/"
+ },
+ "I5561750": {
+  "name": "University of Bari Aldo Moro",
+  "cc": "IT",
+  "type": "education",
+  "city": "Bari",
+  "lat": 41.12066,
+  "lng": 16.86982,
+  "home": "https://www.uniba.it"
+ },
+ "I165230279": {
+  "name": "Universitas Gadjah Mada",
+  "cc": "ID",
+  "type": "education",
+  "city": "Yogyakarta",
+  "lat": -7.801390171051025,
+  "lng": 110.3647232055664,
+  "home": "https://ugm.ac.id"
+ },
+ "I196829312": {
+  "name": "La Trobe University",
+  "cc": "AU",
+  "type": "education",
+  "city": "Melbourne",
+  "lat": -37.814,
+  "lng": 144.96332,
+  "home": "http://www.latrobe.edu.au/"
+ },
+ "I66752286": {
+  "name": "University of Milano-Bicocca",
+  "cc": "IT",
+  "type": "education",
+  "city": "Milan",
+  "lat": 45.46427,
+  "lng": 9.18951,
+  "home": "https://www.unimib.it"
+ },
+ "I298625061": {
+  "name": "Swedish University of Agricultural Sciences",
+  "cc": "SE",
+  "type": "education",
+  "city": "Uppsala",
+  "lat": 59.85882,
+  "lng": 17.63889,
+  "home": "http://www.slu.se/en/"
+ },
+ "I1516879": {
+  "name": "Tarbiat Modares University",
+  "cc": "IR",
+  "type": "education",
+  "city": "Tehran",
+  "lat": 35.69439,
+  "lng": 51.42151,
+  "home": "https://www.modares.ac.ir"
+ },
+ "I175532246": {
+  "name": "University of Eastern Finland",
+  "cc": "FI",
+  "type": "education",
+  "city": "Joensuu",
+  "lat": 62.60118,
+  "lng": 29.76316,
+  "home": "https://www.uef.fi"
+ },
+ "I80850581": {
+  "name": "Universidade Federal de Uberlândia",
+  "cc": "BR",
+  "type": "education",
+  "city": "Uberlândia",
+  "lat": -18.91861,
+  "lng": -48.27722,
+  "home": "https://ufu.br"
+ },
+ "I16365422": {
+  "name": "Hefei University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hefei",
+  "lat": 31.863889694213867,
+  "lng": 117.28083038330078,
+  "home": "https://www.hfut.edu.cn"
+ },
+ "I78715868": {
+  "name": "University of Arkansas at Fayetteville",
+  "cc": "US",
+  "type": "education",
+  "city": "Fayetteville",
+  "lat": 36.06258,
+  "lng": -94.15743,
+  "home": "https://www.uark.edu/"
+ },
+ "I174458059": {
+  "name": "National Technical University of Athens",
+  "cc": "GR",
+  "type": "education",
+  "city": "Athens",
+  "lat": 37.98376,
+  "lng": 23.72784,
+  "home": "https://www.ntua.gr"
+ },
+ "I2746051580": {
+  "name": "Université Paris Sciences et Lettres",
+  "cc": "FR",
+  "type": "education",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://psl.eu"
+ },
+ "I1331897569": {
+  "name": "Agriculture and Agri-Food Canada",
+  "cc": "CA",
+  "type": "government",
+  "city": "Ottawa",
+  "lat": 45.41117,
+  "lng": -75.69812,
+  "home": "https://agriculture.canada.ca"
+ },
+ "I82952536": {
+  "name": "King Khalid University",
+  "cc": "SA",
+  "type": "education",
+  "city": "Abhā",
+  "lat": 18.21639,
+  "lng": 42.50528,
+  "home": "http://www.kku.edu.sa/"
+ },
+ "I4210124779": {
+  "name": "National Aeronautics and Space Administration",
+  "cc": "US",
+  "type": "government",
+  "city": "Washington",
+  "lat": 38.89511,
+  "lng": -77.03637,
+  "home": "https://www.nasa.gov"
+ },
+ "I71920554": {
+  "name": "King Abdullah University of Science and Technology",
+  "cc": "SA",
+  "type": "education",
+  "city": "Jeddah",
+  "lat": 21.49012,
+  "lng": 39.18624,
+  "home": "https://www.kaust.edu.sa"
+ },
+ "I131077856": {
+  "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.cirad.fr"
+ },
+ "I40963666": {
+  "name": "Central China Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.58333,
+  "lng": 114.26667,
+  "home": "http://english.ccnu.edu.cn/"
+ },
+ "I23732399": {
+  "name": "Montana State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Bozeman",
+  "lat": 45.67965,
+  "lng": -111.03856,
+  "home": "https://www.montana.edu/"
+ },
+ "I61641377": {
+  "name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+  "cc": "RO",
+  "type": "education",
+  "city": "Bucharest",
+  "lat": 44.4322509765625,
+  "lng": 26.106260299682617,
+  "home": "https://upb.ro"
+ },
+ "I4387154144": {
+  "name": "National Research and Innovation Agency",
+  "cc": "ID",
+  "type": "government",
+  "city": "Jakarta",
+  "lat": -6.21462,
+  "lng": 106.84513,
+  "home": "https://www.brin.go.id"
+ },
+ "I122534668": {
+  "name": "Marche Polytechnic University",
+  "cc": "IT",
+  "type": "education",
+  "city": "Ancona",
+  "lat": 43.60717,
+  "lng": 13.5103,
+  "home": "https://univpm.it"
+ },
+ "I43922553": {
+  "name": "Wuhan University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://www.wust.edu.cn"
+ },
+ "I79272384": {
+  "name": "University of Maryland, Baltimore County",
+  "cc": "US",
+  "type": "education",
+  "city": "Baltimore",
+  "lat": 39.29037857055664,
+  "lng": -76.61219024658203,
+  "home": "https://umbc.edu"
+ },
+ "I4210114974": {
+  "name": "IMEC",
+  "cc": "BE",
+  "type": "nonprofit",
+  "city": "Leuven",
+  "lat": 50.87959,
+  "lng": 4.70093,
+  "home": "https://www.imec-int.com"
+ },
+ "I106785703": {
+  "name": "Institut polytechnique de Grenoble",
+  "cc": "FR",
+  "type": "education",
+  "city": "Grenoble",
+  "lat": 45.17869,
+  "lng": 5.71479,
+  "home": "https://www.grenoble-inp.fr/"
+ },
+ "I169572211": {
+  "name": "Northeast Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Harbin",
+  "lat": 45.75,
+  "lng": 126.65,
+  "home": "https://www.neau.edu.cn"
+ },
+ "I75955062": {
+  "name": "Henan Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xinxiang",
+  "lat": 30.49999,
+  "lng": 108.27278,
+  "home": "http://www.htu.cn/english/"
+ },
+ "I4626487": {
+  "name": "King Faisal University",
+  "cc": "SA",
+  "type": "education",
+  "city": "Hofuf",
+  "lat": 25.36467,
+  "lng": 49.58764,
+  "home": "http://www.kfu.edu.sa/sites/Home/"
+ },
+ "I198091727": {
+  "name": "Tiangong University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "https://www.tiangong.edu.cn"
+ },
+ "I4210125843": {
+  "name": "University Hospital Leipzig",
+  "cc": "DE",
+  "type": "healthcare",
+  "city": "Leipzig",
+  "lat": 51.33962,
+  "lng": 12.37129,
+  "home": "https://www.uniklinikum-leipzig.de/"
+ },
+ "I205984670": {
+  "name": "Czech University of Life Sciences Prague",
+  "cc": "CZ",
+  "type": "education",
+  "city": "Prague",
+  "lat": 50.08804,
+  "lng": 14.42076,
+  "home": "https://www.czu.cz"
+ },
+ "I184681353": {
+  "name": "Anhui University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Huainan",
+  "lat": 32.62638854980469,
+  "lng": 116.99694061279297,
+  "home": "https://www.aust.edu.cn"
+ },
+ "I111950717": {
+  "name": "Macau University of Science and Technology",
+  "cc": "MO",
+  "type": "education",
+  "city": "Macao",
+  "lat": 22.20056,
+  "lng": 113.54611,
+  "home": "https://www.must.edu.mo"
+ },
+ "I52180223": {
+  "name": "Hunan Agricultural University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changsha",
+  "lat": 28.19874,
+  "lng": 112.97087,
+  "home": "https://www.hunau.edu.cn/"
+ },
+ "I4210142748": {
+  "name": "Shandong Academy of Sciences",
+  "cc": "CN",
+  "type": "education",
+  "city": "Jinan",
+  "lat": 36.668331146240234,
+  "lng": 116.99722290039062,
+  "home": "http://english.sdas.org/"
+ },
+ "I177156846": {
+  "name": "South Dakota State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Brookings",
+  "lat": 44.31135940551758,
+  "lng": -96.79839324951172,
+  "home": "https://www.sdstate.edu"
+ },
+ "I4405263052": {
+  "name": "Tsinghua Shenzhen International Graduate School",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shenzhen",
+  "lat": 22.54554,
+  "lng": 114.0683,
+  "home": "https://www.sigs.tsinghua.edu.cn"
+ },
+ "I196934937": {
+  "name": "Liaocheng University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Liaocheng",
+  "lat": 36.45064,
+  "lng": 116.00247,
+  "home": "https://www.lcu.edu.cn"
+ },
+ "I4210104252": {
+  "name": "Air Force Engineering University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "http://www.afeu.cn"
+ },
+ "I148099254": {
+  "name": "National Chung Cheng University",
+  "cc": "TW",
+  "type": "education",
+  "city": "Minxiong",
+  "lat": 23.55606,
+  "lng": 120.43047,
+  "home": "https://www.ccu.edu.tw"
+ },
+ "I890469752": {
+  "name": "Ministry of Industry and Information Technology",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.miit.gov.cn/"
+ },
+ "I376102": {
+  "name": "Agricultural Research Organization",
+  "cc": "IL",
+  "type": "government",
+  "city": "Rishon LeZiyyon",
+  "lat": 31.990278244018555,
+  "lng": 34.81745529174805,
+  "home": "http://www.agri.gov.il/en/home/default.aspx"
+ },
+ "I3123573182": {
+  "name": "Transilvania University of Brașov",
+  "cc": "RO",
+  "type": "education",
+  "city": "Brasov",
+  "lat": 45.64861,
+  "lng": 25.60613,
+  "home": "https://www.unitbv.ro"
+ },
+ "I65220239": {
+  "name": "Karpagam Academy of Higher Education",
+  "cc": "IN",
+  "type": "education",
+  "city": "Coimbatore",
+  "lat": 11.00555,
+  "lng": 76.96612,
+  "home": "https://kahedu.edu.in/"
+ },
+ "I4210166615": {
+  "name": "INESC TEC",
+  "cc": "PT",
+  "type": "nonprofit",
+  "city": "Porto",
+  "lat": 41.1485,
+  "lng": -8.61097,
+  "home": "https://www.inesctec.pt"
+ },
+ "I204710742": {
+  "name": "Ministry of Ecology and Environment",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.mee.gov.cn/"
+ },
+ "I4210125105": {
+  "name": "Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria",
+  "cc": "IT",
+  "type": "government",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "https://www.crea.gov.it"
+ },
+ "I134052481": {
+  "name": "Harbin Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Harbin",
+  "lat": 45.75,
+  "lng": 126.65,
+  "home": "http://www.hrbnu.edu.cn/english/"
+ },
+ "I4210163247": {
+  "name": "Henan Institute of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xinxiang",
+  "lat": 35.19033,
+  "lng": 113.80151,
+  "home": "http://www.hist.edu.cn/"
+ },
+ "I194716290": {
+  "name": "China Academy of Space Technology",
+  "cc": "CN",
+  "type": "government",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.cast.cn/"
+ },
+ "I4210126939": {
+  "name": "ZheJiang Academy of Agricultural Sciences",
+  "cc": "CN",
+  "type": "nonprofit",
+  "city": "Hangzhou",
+  "lat": 30.293649673461914,
+  "lng": 120.16142272949219,
+  "home": "http://www.zaas.ac.cn/"
+ },
+ "I4210114556": {
+  "name": "First Institute of Oceanography",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Qingdao",
+  "lat": 36.06488,
+  "lng": 120.38042,
+  "home": "https://en.fio.org.cn/"
+ },
+ "I4210122543": {
+  "name": "Guangdong Polytechnic Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "https://www.gpnu.edu.cn"
+ },
+ "I4210108914": {
+  "name": "Institute of Agricultural Resources and Regional Planning",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 39.95816421508789,
+  "lng": 116.32752990722656,
+  "home": "http://www.en.iarrp.caas.cn/"
+ },
+ "I4387152645": {
+  "name": "International Institute for Geo-Information Science and Earth Observation",
+  "cc": "NL",
+  "type": "facility",
+  "city": "Enschede",
+  "lat": 52.21833038330078,
+  "lng": 6.895830154418945,
+  "home": "https://www.itc.nl/"
+ },
+ "I4405262028": {
+  "name": "Siddhartha Academy of Higher Education",
+  "cc": "IN",
+  "type": "education",
+  "city": "Vijayawada",
+  "lat": 16.50745,
+  "lng": 80.6466,
+  "home": "https://siddhartha.edu.in"
+ },
+ "I4405268392": {
+  "name": "Space Applications Centre",
+  "cc": "IN",
+  "type": "government",
+  "city": "Ahmedabad",
+  "lat": 23.02579,
+  "lng": 72.58727,
+  "home": "https://www.sac.gov.in"
+ },
+ "I4210100463": {
+  "name": "SRM University, Andhra Pradesh",
+  "cc": "IN",
+  "type": "education",
+  "city": "Mangalagiri",
+  "lat": 16.430830001831055,
+  "lng": 80.56815338134766,
+  "home": "https://srmap.edu.in"
+ },
+ "I4210116117": {
+  "name": "Xinjiang Academy of Agricultural Sciences",
+  "cc": "CN",
+  "type": "other",
+  "city": "Ürümqi",
+  "lat": 43.80096,
+  "lng": 87.60046,
+  "home": "http://www.xaas.ac.cn/"
+ },
+ "I4210116741": {
+  "name": "Innopolis University",
+  "cc": "RU",
+  "type": "education",
+  "city": "Innopolis",
+  "lat": 55.749820709228516,
+  "lng": 48.74753952026367,
+  "home": "https://innopolis.university"
+ },
+ "I51281103": {
+  "name": "Indian Institute of Remote Sensing",
+  "cc": "IN",
+  "type": "government",
+  "city": "Dehradun",
+  "lat": 30.34075927734375,
+  "lng": 78.04402160644531,
+  "home": "http://www.iirs.gov.in/index.php"
+ },
+ "I33876163": {
+  "name": "Finnish Geospatial Research Institute",
+  "cc": "FI",
+  "type": "facility",
+  "city": "Espoo",
+  "lat": 60.2052001953125,
+  "lng": 24.65220069885254,
+  "home": "https://www.maanmittauslaitos.fi/tutkimus"
+ },
+ "I4387155292": {
+  "name": "Indian Institute of Information Technology Sri City",
+  "cc": "IN",
+  "type": "education",
+  "city": "Sri City Pvt Ltd-SEZ",
+  "lat": 13.529919624328613,
+  "lng": 79.99519348144531,
+  "home": "https://iiits.in"
+ },
+ "I4210115086": {
+  "name": "L. A. Orbeli Institute of Physiology NAS RA",
+  "cc": "AM",
+  "type": "education",
+  "city": "Yerevan",
+  "lat": 40.19428253173828,
+  "lng": 44.488983154296875,
+  "home": "http://www.physiol.sci.am/"
+ },
+ "I201448701": {
+  "name": "University of Washington",
+  "cc": "US",
+  "type": "education",
+  "city": "Seattle",
+  "lat": 47.60621,
+  "lng": -122.33207,
+  "home": "https://www.washington.edu"
+ },
+ "I36258959": {
+  "name": "University of California San Diego",
+  "cc": "US",
+  "type": "education",
+  "city": "San Diego",
+  "lat": 32.71571,
+  "lng": -117.16472,
+  "home": "https://ucsd.edu"
+ },
+ "I78577930": {
+  "name": "Columbia University",
+  "cc": "US",
+  "type": "education",
+  "city": "New York",
+  "lat": 40.71427,
+  "lng": -74.00597,
+  "home": "https://www.columbia.edu"
+ },
+ "I52357470": {
+  "name": "The Ohio State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Columbus",
+  "lat": 39.96118,
+  "lng": -82.99879,
+  "home": "https://www.osu.edu/"
+ },
+ "I124055696": {
+  "name": "University of Copenhagen",
+  "cc": "DK",
+  "type": "education",
+  "city": "Copenhagen",
+  "lat": 55.67594,
+  "lng": 12.56553,
+  "home": "https://www.ku.dk"
+ },
+ "I60134161": {
+  "name": "Nagoya University",
+  "cc": "JP",
+  "type": "education",
+  "city": "Nagoya",
+  "lat": 35.18147,
+  "lng": 136.90641,
+  "home": "http://en.nagoya-u.ac.jp/"
+ },
+ "I57206974": {
+  "name": "New York University",
+  "cc": "US",
+  "type": "education",
+  "city": "New York",
+  "lat": 40.71427,
+  "lng": -74.00597,
+  "home": "https://www.nyu.edu"
+ },
+ "I86519309": {
+  "name": "The University of Texas at Austin",
+  "cc": "US",
+  "type": "education",
+  "city": "Austin",
+  "lat": 30.26715,
+  "lng": -97.74306,
+  "home": "http://www.utexas.edu/"
+ },
+ "I205349734": {
+  "name": "Hokkaido University",
+  "cc": "JP",
+  "type": "education",
+  "city": "Sapporo",
+  "lat": 43.06667,
+  "lng": 141.35,
+  "home": "https://www.global.hokudai.ac.jp/"
+ },
+ "I157674565": {
+  "name": "University of Liège",
+  "cc": "BE",
+  "type": "education",
+  "city": "Liège",
+  "lat": 50.633731842041016,
+  "lng": 5.567490100860596,
+  "home": "https://www.uliege.be"
+ },
+ "I130701444": {
+  "name": "Georgia Institute of Technology",
+  "cc": "US",
+  "type": "education",
+  "city": "Atlanta",
+  "lat": 33.749,
+  "lng": -84.38798,
+  "home": "https://www.gatech.edu"
+ },
+ "I121748325": {
+  "name": "Universidad Complutense de Madrid",
+  "cc": "ES",
+  "type": "education",
+  "city": "Madrid",
+  "lat": 40.4165,
+  "lng": -3.70256,
+  "home": "https://www.ucm.es"
+ },
+ "I21491767": {
+  "name": "Aix-Marseille Université",
+  "cc": "FR",
+  "type": "education",
+  "city": "Marseille",
+  "lat": 43.29695,
+  "lng": 5.38107,
+  "home": "https://www.univ-amu.fr/"
+ },
+ "I99542240": {
+  "name": "Polish Academy of Sciences",
+  "cc": "PL",
+  "type": "government",
+  "city": "Warsaw",
+  "lat": 52.22977,
+  "lng": 21.01178,
+  "home": "https://pan.pl/"
+ },
+ "I72951846": {
+  "name": "Washington State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Pullman",
+  "lat": 46.73127,
+  "lng": -117.17962,
+  "home": "https://wsu.edu/"
+ },
+ "I141596103": {
+  "name": "University of Lisbon",
+  "cc": "PT",
+  "type": "education",
+  "city": "Lisbon",
+  "lat": 38.72509,
+  "lng": -9.1498,
+  "home": "https://www.ulisboa.pt"
+ },
+ "I867280407": {
+  "name": "The University of Texas Southwestern Medical Center",
+  "cc": "US",
+  "type": "healthcare",
+  "city": "Dallas",
+  "lat": 32.78306,
+  "lng": -96.80667,
+  "home": "https://www.utsouthwestern.edu"
+ },
+ "I1343871089": {
+  "name": "Los Alamos National Laboratory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Los Alamos",
+  "lat": 35.88808,
+  "lng": -106.30697,
+  "home": "http://lanl.gov/"
+ },
+ "I114395901": {
+  "name": "University of Nebraska–Lincoln",
+  "cc": "US",
+  "type": "education",
+  "city": "Lincoln",
+  "lat": 40.8,
+  "lng": -96.66696,
+  "home": "https://www.unl.edu/"
+ },
+ "I181343428": {
+  "name": "University of Zagreb",
+  "cc": "HR",
+  "type": "education",
+  "city": "Zagreb",
+  "lat": 45.81444,
+  "lng": 15.97798,
+  "home": "http://www.unizg.hr/"
+ },
+ "I193531525": {
+  "name": "George Washington University",
+  "cc": "US",
+  "type": "education",
+  "city": "Washington",
+  "lat": 38.89511,
+  "lng": -77.03637,
+  "home": "https://www.gwu.edu/"
+ },
+ "I145847075": {
+  "name": "TU Wien",
+  "cc": "AT",
+  "type": "education",
+  "city": "Vienna",
+  "lat": 48.20849,
+  "lng": 16.37208,
+  "home": "https://www.tuwien.at"
+ },
+ "I174306211": {
+  "name": "Technion – Israel Institute of Technology",
+  "cc": "IL",
+  "type": "education",
+  "city": "Haifa",
+  "lat": 32.81303,
+  "lng": 34.99928,
+  "home": "http://www.technion.ac.il/"
+ },
+ "I157485424": {
+  "name": "Korea Advanced Institute of Science and Technology",
+  "cc": "KR",
+  "type": "education",
+  "city": "Daejeon",
+  "lat": 36.34913,
+  "lng": 127.38493,
+  "home": "https://www.kaist.ac.kr"
+ },
+ "I15057530": {
+  "name": "Université de Bordeaux",
+  "cc": "FR",
+  "type": "education",
+  "city": "Bordeaux",
+  "lat": 44.84124,
+  "lng": -0.58046,
+  "home": "https://www.u-bordeaux.fr"
+ },
+ "I153648349": {
+  "name": "University of Leicester",
+  "cc": "GB",
+  "type": "education",
+  "city": "Leicester",
+  "lat": 52.6386,
+  "lng": -1.13169,
+  "home": "https://le.ac.uk"
+ },
+ "I73613424": {
+  "name": "National Institute of Advanced Industrial Science and Technology",
+  "cc": "JP",
+  "type": "government",
+  "city": "Tsukuba",
+  "lat": 36.08333,
+  "lng": 140.11667,
+  "home": "https://www.aist.go.jp/index_en.html"
+ },
+ "I69552723": {
+  "name": "University of Pretoria",
+  "cc": "ZA",
+  "type": "education",
+  "city": "Pretoria",
+  "lat": -25.74486,
+  "lng": 28.18783,
+  "home": "https://www.up.ac.za"
+ },
+ "I44461941": {
+  "name": "University of Houston",
+  "cc": "US",
+  "type": "education",
+  "city": "Houston",
+  "lat": 29.763280868530273,
+  "lng": -95.36327362060547,
+  "home": "https://uh.edu"
+ },
+ "I76214153": {
+  "name": "Lanzhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Lanzhou",
+  "lat": 36.057010650634766,
+  "lng": 103.8398666381836,
+  "home": "https://www.lzu.edu.cn"
+ },
+ "I97188460": {
+  "name": "Nantes Université",
+  "cc": "FR",
+  "type": "education",
+  "city": "Nantes",
+  "lat": 47.21725,
+  "lng": -1.55336,
+  "home": "https://www.univ-nantes.fr/"
+ },
+ "I13469542": {
+  "name": "Vrije Universiteit Brussel",
+  "cc": "BE",
+  "type": "education",
+  "city": "Brussels",
+  "lat": 50.85045,
+  "lng": 4.34878,
+  "home": "https://www.vub.be/"
+ },
+ "I200769079": {
+  "name": "Hong Kong University of Science and Technology",
+  "cc": "HK",
+  "type": "education",
+  "city": "Hong Kong",
+  "lat": 22.27832,
+  "lng": 114.17469,
+  "home": "https://hkust.edu.hk"
+ },
+ "I124227911": {
+  "name": "Ben-Gurion University of the Negev",
+  "cc": "IL",
+  "type": "education",
+  "city": "Beersheba",
+  "lat": 31.25181,
+  "lng": 34.7913,
+  "home": "https://www.bgu.ac.il"
+ },
+ "I114017466": {
+  "name": "University of Technology Sydney",
+  "cc": "AU",
+  "type": "education",
+  "city": "Sydney",
+  "lat": -33.86785,
+  "lng": 151.20732,
+  "home": "https://www.uts.edu.au"
+ },
+ "I148366613": {
+  "name": "National Yang Ming Chiao Tung University",
+  "cc": "TW",
+  "type": "education",
+  "city": "Hsinchu",
+  "lat": 24.80361,
+  "lng": 120.96861,
+  "home": "https://www.nycu.edu.tw/"
+ },
+ "I33501960": {
+  "name": "Universidade Federal de Santa Maria",
+  "cc": "BR",
+  "type": "education",
+  "city": "Santa Maria",
+  "lat": -29.68417,
+  "lng": -53.80694,
+  "home": "https://www.ufsm.br/"
+ },
+ "I31419693": {
+  "name": "Kyungpook National University",
+  "cc": "KR",
+  "type": "education",
+  "city": "Daegu",
+  "lat": 35.87028,
+  "lng": 128.59111,
+  "home": "https://knu.ac.kr"
+ },
+ "I162714631": {
+  "name": "George Mason University",
+  "cc": "US",
+  "type": "education",
+  "city": "Fairfax",
+  "lat": 38.84622,
+  "lng": -77.30637,
+  "home": "https://www.gmu.edu/"
+ },
+ "I145894827": {
+  "name": "Indian Institute of Technology Kharagpur",
+  "cc": "IN",
+  "type": "education",
+  "city": "Kharagpur",
+  "lat": 22.33971,
+  "lng": 87.32501,
+  "home": "http://www.iitkgp.ac.in/"
+ },
+ "I91357014": {
+  "name": "Banaras Hindu University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Varanasi",
+  "lat": 25.31668,
+  "lng": 83.01041,
+  "home": "https://www.bhu.ac.in/"
+ },
+ "I17442442": {
+  "name": "State Grid Corporation of China (China)",
+  "cc": "CN",
+  "type": "company",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.sgcc.com.cn/"
+ },
+ "I3045169105": {
+  "name": "Southern University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shenzhen",
+  "lat": 22.54554,
+  "lng": 114.0683,
+  "home": "https://sustech.edu.cn"
+ },
+ "I162577319": {
+  "name": "The University of Texas at Dallas",
+  "cc": "US",
+  "type": "education",
+  "city": "Richardson",
+  "lat": 32.94818,
+  "lng": -96.72972,
+  "home": "https://www.utdallas.edu/"
+ },
+ "I17937529": {
+  "name": "German Cancer Research Center",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Heidelberg",
+  "lat": 49.40768,
+  "lng": 8.69079,
+  "home": "https://www.dkfz.de/"
+ },
+ "I21881038": {
+  "name": "IPB University",
+  "cc": "ID",
+  "type": "education",
+  "city": "Bogor",
+  "lat": -6.59443998336792,
+  "lng": 106.78916931152344,
+  "home": "https://www.ipb.ac.id"
+ },
+ "I112862951": {
+  "name": "University of Messina",
+  "cc": "IT",
+  "type": "education",
+  "city": "Messina",
+  "lat": 38.19394,
+  "lng": 15.55256,
+  "home": "https://www.unime.it"
+ },
+ "I170726198": {
+  "name": "University of Novi Sad",
+  "cc": "RS",
+  "type": "education",
+  "city": "Novi Sad",
+  "lat": 45.25167,
+  "lng": 19.83694,
+  "home": "https://www.uns.ac.rs"
+ },
+ "I152031979": {
+  "name": "Nanjing Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "https://www.njnu.edu.cn"
+ },
+ "I173899330": {
+  "name": "Henan University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Kaifeng",
+  "lat": 34.79859924316406,
+  "lng": 114.30741882324219,
+  "home": "https://www.henu.edu.cn"
+ },
+ "I181326427": {
+  "name": "Donghua University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.22222,
+  "lng": 121.45806,
+  "home": "https://www.dhu.edu.cn"
+ },
+ "I37802460": {
+  "name": "Northwest University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.25833,
+  "lng": 108.92861,
+  "home": "http://english.nwu.edu.cn/"
+ },
+ "I9086337": {
+  "name": "Taiyuan University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Taiyuan",
+  "lat": 37.86943817138672,
+  "lng": 112.5602798461914,
+  "home": "https://www.tyut.edu.cn"
+ },
+ "I119004910": {
+  "name": "Silesian University of Technology",
+  "cc": "PL",
+  "type": "education",
+  "city": "Gliwice",
+  "lat": 50.29761,
+  "lng": 18.67658,
+  "home": "https://www.polsl.pl"
+ },
+ "I199691007": {
+  "name": "Embrapa",
+  "cc": "BR",
+  "type": "government",
+  "city": "Brasília",
+  "lat": -15.77972,
+  "lng": -47.92972,
+  "home": "https://www.embrapa.br/en/"
+ },
+ "I184983240": {
+  "name": "Northeast Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changchun",
+  "lat": 43.880001068115234,
+  "lng": 125.3227767944336,
+  "home": "https://www.nenu.edu.cn"
+ },
+ "I4210163399": {
+  "name": "Shandong First Medical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Jinan",
+  "lat": 36.66833,
+  "lng": 116.99722,
+  "home": "https://www.sdfmu.edu.cn/"
+ },
+ "I181877577": {
+  "name": "Shanxi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Taiyuan",
+  "lat": 37.86944,
+  "lng": 112.56028,
+  "home": "https://www.sxu.edu.cn"
+ },
+ "I141568987": {
+  "name": "Hong Kong Baptist University",
+  "cc": "HK",
+  "type": "education",
+  "city": "Hong Kong",
+  "lat": 22.27832,
+  "lng": 114.17469,
+  "home": "https://www.hkbu.edu.hk"
+ },
+ "I1328775524": {
+  "name": "Zhejiang Sci-Tech University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hangzhou",
+  "lat": 30.29365,
+  "lng": 120.16142,
+  "home": "https://www.zstu.edu.cn"
+ },
+ "I54108979": {
+  "name": "Norwegian University of Life Sciences",
+  "cc": "NO",
+  "type": "education",
+  "city": "Ås",
+  "lat": 59.66471862792969,
+  "lng": 10.794650077819824,
+  "home": "https://www.nmbu.no"
+ },
+ "I61623833": {
+  "name": "University of Agriculture Faisalabad",
+  "cc": "PK",
+  "type": "education",
+  "city": "Faisalabad",
+  "lat": 31.41554,
+  "lng": 73.08969,
+  "home": "https://web.uaf.edu.pk/"
+ },
+ "I87653560": {
+  "name": "VTT Technical Research Centre of Finland",
+  "cc": "FI",
+  "type": "nonprofit",
+  "city": "Espoo",
+  "lat": 60.2052,
+  "lng": 24.6522,
+  "home": "http://www.vttresearch.com/"
+ },
+ "I4210125976": {
+  "name": "Beltsville Agricultural Research Center",
+  "cc": "US",
+  "type": "facility",
+  "city": "Beltsville",
+  "lat": 39.02574157714844,
+  "lng": -76.92398071289062,
+  "home": "https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/"
+ },
+ "I44468530": {
+  "name": "Qingdao University of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Qingdao",
+  "lat": 36.06488,
+  "lng": 120.38042,
+  "home": "https://www.qut.edu.cn/"
+ },
+ "I863896202": {
+  "name": "Delhi Technological University",
+  "cc": "IN",
+  "type": "education",
+  "city": "New Delhi",
+  "lat": 28.621370315551758,
+  "lng": 77.21479797363281,
+  "home": "https://www.dtu.ac.in"
+ },
+ "I102345215": {
+  "name": "Xihua University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Chengdu",
+  "lat": 30.666669845581055,
+  "lng": 104.0666732788086,
+  "home": "https://www.xhu.edu.cn"
+ },
+ "I161346416": {
+  "name": "Jimei University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xiamen",
+  "lat": 24.47979,
+  "lng": 118.08187,
+  "home": "https://www.jmu.edu.cn"
+ },
+ "I4405265380": {
+  "name": "Institute of Food and Agricultural Sciences",
+  "cc": "US",
+  "type": "facility",
+  "city": "Gainesville",
+  "lat": 29.65163,
+  "lng": -82.32483,
+  "home": "https://ifas.ufl.edu"
+ },
+ "I3124489027": {
+  "name": "Samara National Research University",
+  "cc": "RU",
+  "type": "education",
+  "city": "Samara",
+  "lat": 53.200069427490234,
+  "lng": 50.150001525878906,
+  "home": "https://www.ssau.ru"
+ },
+ "I65674248": {
+  "name": "Visvesvaraya Technological University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Belagavi",
+  "lat": 15.85212,
+  "lng": 74.50447,
+  "home": "http://vtu.ac.in/"
+ },
+ "I12411659": {
+  "name": "Tianjin University of Traditional Chinese Medicine",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.117130279541016,
+  "lng": 117.16802215576172,
+  "home": "http://iec.tjutcm.edu.cn/english.htm"
+ },
+ "I73779912": {
+  "name": "Manipal University Jaipur",
+  "cc": "IN",
+  "type": "education",
+  "city": "Jaipur",
+  "lat": 26.919620513916016,
+  "lng": 75.78781127929688,
+  "home": "https://jaipur.manipal.edu"
+ },
+ "I4400009020": {
+  "name": "Institute of Science Tokyo",
+  "cc": "JP",
+  "type": "education",
+  "city": "Tokyo",
+  "lat": 35.6895,
+  "lng": 139.69171,
+  "home": "https://www.isct.ac.jp"
+ },
+ "I14116566": {
+  "name": "Wuhan Polytechnic University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://www.whpu.edu.cn"
+ },
+ "I62853816": {
+  "name": "Beijing University of Civil Engineering and Architecture",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "http://english.bucea.edu.cn/"
+ },
+ "I64852412": {
+  "name": "Sichuan University of Science and Engineering",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zigong",
+  "lat": 29.334426879882812,
+  "lng": 104.76506042480469,
+  "home": "http://www.suse.edu.cn/"
+ },
+ "I9694494": {
+  "name": "Parul University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Vadodara",
+  "lat": 22.29941,
+  "lng": 73.20812,
+  "home": "https://www.paruluniversity.ac.in/"
+ },
+ "I153390918": {
+  "name": "Universidad de Cartagena",
+  "cc": "CO",
+  "type": "education",
+  "city": "Cartagena",
+  "lat": 10.39817,
+  "lng": -75.49328,
+  "home": "http://www.unicartagena.edu.co/"
+ },
+ "I4210099004": {
+  "name": "Guangdong Academy of Agricultural Sciences",
+  "cc": "CN",
+  "type": "government",
+  "city": "Wushan",
+  "lat": 25.25104,
+  "lng": 113.48015,
+  "home": "http://www.gdaas.cn/"
+ },
+ "I4210103524": {
+  "name": "Guangdong Academy of Sciences",
+  "cc": "CN",
+  "type": "government",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "http://www.gdas.gd.cn/"
+ },
+ "I2802487185": {
+  "name": "Université du littoral côte d'opale",
+  "cc": "FR",
+  "type": "education",
+  "city": "Dunkirk",
+  "lat": 51.0344,
+  "lng": 2.37681,
+  "home": "https://www.univ-littoral.fr/"
+ },
+ "I4210102412": {
+  "name": "Yan'an University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanxi",
+  "lat": 28.03167,
+  "lng": 110.95444,
+  "home": "http://www.yau.edu.cn/"
+ },
+ "I126601174": {
+  "name": "Tezpur University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Tezpur",
+  "lat": 26.63333,
+  "lng": 92.8,
+  "home": "http://www.tezu.ernet.in/"
+ },
+ "I4210110024": {
+  "name": "Institute of Applied Ecology",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Shenyang",
+  "lat": 41.79222,
+  "lng": 123.43278,
+  "home": "http://english.iae.cas.cn/"
+ },
+ "I4405263155": {
+  "name": "SR University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Warangal",
+  "lat": 18.0,
+  "lng": 79.58333,
+  "home": "https://sru.edu.in"
+ },
+ "I4210106325": {
+  "name": "Shandong Academy of Agricultural Sciences",
+  "cc": "CN",
+  "type": "education",
+  "city": "Jinan",
+  "lat": 36.66833,
+  "lng": 116.99722,
+  "home": "http://www.saas.ac.cn/saas/"
+ },
+ "I3019309368": {
+  "name": "North Minzu University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Yinchuan",
+  "lat": 38.46806,
+  "lng": 106.27306,
+  "home": "https://www.nmu.edu.cn/"
+ },
+ "I4210134251": {
+  "name": "Anhui Institute of Optics and Fine Mechanics",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Hefei",
+  "lat": 31.86389,
+  "lng": 117.28083,
+  "home": "http://english.aiofm.cas.cn/"
+ },
+ "I4210144891": {
+  "name": "Science Systems and Applications (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Lanham",
+  "lat": 38.96875,
+  "lng": -76.8634,
+  "home": "https://www.ssaihq.com/"
+ },
+ "I49232843": {
+  "name": "Changchun University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changchun",
+  "lat": 43.88,
+  "lng": 125.32278,
+  "home": "https://www.ccu.edu.cn"
+ },
+ "I4210108723": {
+  "name": "Changzhou Institute of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changzhou",
+  "lat": 31.80595588684082,
+  "lng": 119.9698486328125,
+  "home": "http://english.czu.cn/"
+ },
+ "I4210149092": {
+  "name": "Laboratoire Jean Kuntzmann",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Grenoble",
+  "lat": 45.17869,
+  "lng": 5.71479,
+  "home": "https://www-ljk.imag.fr"
+ },
+ "I4210125249": {
+  "name": "Istituto per il Rilevamento Elettromagnetico dell'Ambiente",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Naples",
+  "lat": 40.81981658935547,
+  "lng": 14.18288516998291,
+  "home": "http://www.irea.cnr.it/en/"
+ },
+ "I174612323": {
+  "name": "University of the District of Columbia",
+  "cc": "US",
+  "type": "education",
+  "city": "Washington",
+  "lat": 38.89511,
+  "lng": -77.03637,
+  "home": "https://www.udc.edu/"
+ },
+ "I4405280064": {
+  "name": "Guangzhou Institute of Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "http://www.gzvtc.cn"
+ },
+ "I4210102636": {
+  "name": "Zuoying Armed Forces General Hospital",
+  "cc": "TW",
+  "type": "healthcare",
+  "city": "Kaohsiung",
+  "lat": 22.625865936279297,
+  "lng": 120.34104919433594,
+  "home": "http://806.mnd.gov.tw/english/index.php"
+ },
+ "I4405265946": {
+  "name": "International Research Center of Big Data for Sustainable Development Goals",
+  "cc": "CN",
+  "type": "nonprofit",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "https://www.cbas.ac.cn"
+ },
+ "I4210147158": {
+  "name": "Guangzhou Institute of Geography",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Guangzhou",
+  "lat": 23.139341354370117,
+  "lng": 113.29924774169922,
+  "home": "http://www.gig.gdas.ac.cn/"
+ },
+ "I4210092591": {
+  "name": "China Centre for Resources Satellite Data and Application",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 40.080833435058594,
+  "lng": 116.2461929321289,
+  "home": "http://www.cresda.com"
+ }
+}

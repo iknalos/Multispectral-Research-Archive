@@ -1,0 +1,2873 @@
+{
+ "authorships.institutions.id": [
+  {
+   "key": "https://openalex.org/I19820366",
+   "key_display_name": "Chinese Academy of Sciences",
+   "count": 2067
+  },
+  {
+   "key": "https://openalex.org/I1294671590",
+   "key_display_name": "Centre National de la Recherche Scientifique",
+   "count": 840
+  },
+  {
+   "key": "https://openalex.org/I4210165038",
+   "key_display_name": "University of Chinese Academy of Sciences",
+   "count": 795
+  },
+  {
+   "key": "https://openalex.org/I4210137199",
+   "key_display_name": "Aerospace Information Research Institute",
+   "count": 743
+  },
+  {
+   "key": "https://openalex.org/I149594827",
+   "key_display_name": "Xidian University",
+   "count": 736
+  },
+  {
+   "key": "https://openalex.org/I37461747",
+   "key_display_name": "Wuhan University",
+   "count": 711
+  },
+  {
+   "key": "https://openalex.org/I76130692",
+   "key_display_name": "Zhejiang University",
+   "count": 532
+  },
+  {
+   "key": "https://openalex.org/I4210155236",
+   "key_display_name": "National Research Council",
+   "count": 487
+  },
+  {
+   "key": "https://openalex.org/I125839683",
+   "key_display_name": "Beijing Institute of Technology",
+   "count": 453
+  },
+  {
+   "key": "https://openalex.org/I4210151987",
+   "key_display_name": "Ministry of Agriculture and Rural Affairs",
+   "count": 441
+  },
+  {
+   "key": "https://openalex.org/I3124059619",
+   "key_display_name": "China University of Geosciences",
+   "count": 401
+  },
+  {
+   "key": "https://openalex.org/I211433327",
+   "key_display_name": "Ministry of Natural Resources",
+   "count": 365
+  },
+  {
+   "key": "https://openalex.org/I52158045",
+   "key_display_name": "China Agricultural University",
+   "count": 362
+  },
+  {
+   "key": "https://openalex.org/I204983213",
+   "key_display_name": "Harbin Institute of Technology",
+   "count": 353
+  },
+  {
+   "key": "https://openalex.org/I4210138501",
+   "key_display_name": "Chinese Academy of Agricultural Sciences",
+   "count": 348
+  },
+  {
+   "key": "https://openalex.org/I17145004",
+   "key_display_name": "Northwestern Polytechnical University",
+   "count": 346
+  },
+  {
+   "key": "https://openalex.org/I150229711",
+   "key_display_name": "University of Electronic Science and Technology of China",
+   "count": 330
+  },
+  {
+   "key": "https://openalex.org/I36399199",
+   "key_display_name": "Nanjing University of Science and Technology",
+   "count": 326
+  },
+  {
+   "key": "https://openalex.org/I115592961",
+   "key_display_name": "Jiangsu University",
+   "count": 294
+  },
+  {
+   "key": "https://openalex.org/I157773358",
+   "key_display_name": "Sun Yat-sen University",
+   "count": 286
+  },
+  {
+   "key": "https://openalex.org/I89652312",
+   "key_display_name": "Northwest A&F University",
+   "count": 282
+  },
+  {
+   "key": "https://openalex.org/I163340411",
+   "key_display_name": "Hohai University",
+   "count": 263
+  },
+  {
+   "key": "https://openalex.org/I16609230",
+   "key_display_name": "Hunan University",
+   "count": 262
+  },
+  {
+   "key": "https://openalex.org/I1312222531",
+   "key_display_name": "Agricultural Research Service",
+   "count": 260
+  },
+  {
+   "key": "https://openalex.org/I4210118728",
+   "key_display_name": "State Key Laboratory of Information Engineering in Surveying Mapping and Remote Sensing",
+   "count": 258
+  },
+  {
+   "key": "https://openalex.org/I82880672",
+   "key_display_name": "Beihang University",
+   "count": 257
+  },
+  {
+   "key": "https://openalex.org/I1306266525",
+   "key_display_name": "Goddard Space Flight Center",
+   "count": 254
+  },
+  {
+   "key": "https://openalex.org/I2898391981",
+   "key_display_name": "Deutsches Zentrum f\u00fcr Luft- und Raumfahrt e. V. (DLR)",
+   "count": 249
+  },
+  {
+   "key": "https://openalex.org/I170215575",
+   "key_display_name": "National University of Defense Technology",
+   "count": 247
+  },
+  {
+   "key": "https://openalex.org/I99065089",
+   "key_display_name": "Tsinghua University",
+   "count": 247
+  },
+  {
+   "key": "https://openalex.org/I1334627681",
+   "key_display_name": "Jet Propulsion Laboratory",
+   "count": 240
+  },
+  {
+   "key": "https://openalex.org/I200845125",
+   "key_display_name": "Nanjing University of Information Science and Technology",
+   "count": 240
+  },
+  {
+   "key": "https://openalex.org/I87445476",
+   "key_display_name": "Xi'an Jiaotong University",
+   "count": 240
+  },
+  {
+   "key": "https://openalex.org/I99041443",
+   "key_display_name": "Mississippi State University",
+   "count": 239
+  },
+  {
+   "key": "https://openalex.org/I861853513",
+   "key_display_name": "Sapienza University of Rome",
+   "count": 229
+  },
+  {
+   "key": "https://openalex.org/I4210146959",
+   "key_display_name": "Beijing Academy of Agriculture and Forestry Sciences",
+   "count": 223
+  },
+  {
+   "key": "https://openalex.org/I119454577",
+   "key_display_name": "Nanjing Agricultural University",
+   "count": 218
+  },
+  {
+   "key": "https://openalex.org/I62916508",
+   "key_display_name": "Technical University of Munich",
+   "count": 217
+  },
+  {
+   "key": "https://openalex.org/I141301092",
+   "key_display_name": "China Meteorological Administration",
+   "count": 209
+  },
+  {
+   "key": "https://openalex.org/I126520041",
+   "key_display_name": "University of Science and Technology of China",
+   "count": 204
+  },
+  {
+   "key": "https://openalex.org/I74801974",
+   "key_display_name": "The University of Tokyo",
+   "count": 203
+  },
+  {
+   "key": "https://openalex.org/I4210088668",
+   "key_display_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+   "count": 201
+  },
+  {
+   "key": "https://openalex.org/I20231570",
+   "key_display_name": "Peking University",
+   "count": 199
+  },
+  {
+   "key": "https://openalex.org/I134820265",
+   "key_display_name": "Consejo Superior de Investigaciones Cient\u00edficas",
+   "count": 188
+  },
+  {
+   "key": "https://openalex.org/I17974374",
+   "key_display_name": "Universidade de S\u00e3o Paulo",
+   "count": 186
+  },
+  {
+   "key": "https://openalex.org/I25254941",
+   "key_display_name": "Beijing Normal University",
+   "count": 186
+  },
+  {
+   "key": "https://openalex.org/I277688954",
+   "key_display_name": "Universit\u00e9 Paris-Saclay",
+   "count": 183
+  },
+  {
+   "key": "https://openalex.org/I1336096307",
+   "key_display_name": "United States Department of Agriculture",
+   "count": 182
+  },
+  {
+   "key": "https://openalex.org/I194450716",
+   "key_display_name": "Jilin University",
+   "count": 182
+  },
+  {
+   "key": "https://openalex.org/I2801994115",
+   "key_display_name": "European Space Agency",
+   "count": 182
+  },
+  {
+   "key": "https://openalex.org/I180726961",
+   "key_display_name": "Shenzhen University",
+   "count": 178
+  },
+  {
+   "key": "https://openalex.org/I881766915",
+   "key_display_name": "Nanjing University",
+   "count": 177
+  },
+  {
+   "key": "https://openalex.org/I1289461252",
+   "key_display_name": "Indian Space Research Organisation",
+   "count": 174
+  },
+  {
+   "key": "https://openalex.org/I80606768",
+   "key_display_name": "Universidad de Extremadura",
+   "count": 172
+  },
+  {
+   "key": "https://openalex.org/I151727225",
+   "key_display_name": "Harbin Engineering University",
+   "count": 170
+  },
+  {
+   "key": "https://openalex.org/I204778367",
+   "key_display_name": "Norwegian University of Science and Technology",
+   "count": 170
+  },
+  {
+   "key": "https://openalex.org/I66867065",
+   "key_display_name": "East China Normal University",
+   "count": 167
+  },
+  {
+   "key": "https://openalex.org/I135310074",
+   "key_display_name": "University of Wisconsin\u2013Madison",
+   "count": 166
+  },
+  {
+   "key": "https://openalex.org/I219193219",
+   "key_display_name": "Purdue University West Lafayette",
+   "count": 165
+  },
+  {
+   "key": "https://openalex.org/I183067930",
+   "key_display_name": "Shanghai Jiao Tong University",
+   "count": 163
+  },
+  {
+   "key": "https://openalex.org/I4210162190",
+   "key_display_name": "China University of Petroleum, East China",
+   "count": 162
+  },
+  {
+   "key": "https://openalex.org/I109935558",
+   "key_display_name": "Ningbo University",
+   "count": 160
+  },
+  {
+   "key": "https://openalex.org/I33213144",
+   "key_display_name": "University of Florida",
+   "count": 159
+  },
+  {
+   "key": "https://openalex.org/I31683504",
+   "key_display_name": "Beijing Forestry University",
+   "count": 158
+  },
+  {
+   "key": "https://openalex.org/I24943067",
+   "key_display_name": "Fudan University",
+   "count": 156
+  },
+  {
+   "key": "https://openalex.org/I43313876",
+   "key_display_name": "Dalian Maritime University",
+   "count": 152
+  },
+  {
+   "key": "https://openalex.org/I1313323035",
+   "key_display_name": "Russian Academy of Sciences",
+   "count": 151
+  },
+  {
+   "key": "https://openalex.org/I93860229",
+   "key_display_name": "Politecnico di Milano",
+   "count": 151
+  },
+  {
+   "key": "https://openalex.org/I122411786",
+   "key_display_name": "California Institute of Technology",
+   "count": 150
+  },
+  {
+   "key": "https://openalex.org/I158842170",
+   "key_display_name": "Chongqing University",
+   "count": 150
+  },
+  {
+   "key": "https://openalex.org/I162868743",
+   "key_display_name": "Tianjin University",
+   "count": 147
+  },
+  {
+   "key": "https://openalex.org/I4800084",
+   "key_display_name": "Southwest Jiaotong University",
+   "count": 147
+  },
+  {
+   "key": "https://openalex.org/I154099455",
+   "key_display_name": "Shandong University",
+   "count": 145
+  },
+  {
+   "key": "https://openalex.org/I16097986",
+   "key_display_name": "Universitat de Val\u00e8ncia",
+   "count": 144
+  },
+  {
+   "key": "https://openalex.org/I101479585",
+   "key_display_name": "South China Agricultural University",
+   "count": 143
+  },
+  {
+   "key": "https://openalex.org/I143868143",
+   "key_display_name": "Anhui University",
+   "count": 143
+  },
+  {
+   "key": "https://openalex.org/I1286329397",
+   "key_display_name": "United States Geological Survey",
+   "count": 142
+  },
+  {
+   "key": "https://openalex.org/I4405258862",
+   "key_display_name": "Universit\u00e9 de Toulouse",
+   "count": 142
+  },
+  {
+   "key": "https://openalex.org/I10660446",
+   "key_display_name": "Kunming University of Science and Technology",
+   "count": 140
+  },
+  {
+   "key": "https://openalex.org/I116953780",
+   "key_display_name": "Tongji University",
+   "count": 140
+  },
+  {
+   "key": "https://openalex.org/I223822909",
+   "key_display_name": "Heidelberg University",
+   "count": 140
+  },
+  {
+   "key": "https://openalex.org/I106645853",
+   "key_display_name": "Changchun University of Science and Technology",
+   "count": 139
+  },
+  {
+   "key": "https://openalex.org/I129604602",
+   "key_display_name": "The University of Sydney",
+   "count": 139
+  },
+  {
+   "key": "https://openalex.org/I32597200",
+   "key_display_name": "Ghent University",
+   "count": 137
+  },
+  {
+   "key": "https://openalex.org/I4210144662",
+   "key_display_name": "Xi'an Institute of Optics and Precision Mechanics",
+   "count": 136
+  },
+  {
+   "key": "https://openalex.org/I167027274",
+   "key_display_name": "Nanjing Forestry University",
+   "count": 135
+  },
+  {
+   "key": "https://openalex.org/I41198531",
+   "key_display_name": "Nanjing University of Posts and Telecommunications",
+   "count": 135
+  },
+  {
+   "key": "https://openalex.org/I120379545",
+   "key_display_name": "Inner Mongolia Agricultural University",
+   "count": 134
+  },
+  {
+   "key": "https://openalex.org/I4210166444",
+   "key_display_name": "Institut de Recherche pour le D\u00e9veloppement",
+   "count": 134
+  },
+  {
+   "key": "https://openalex.org/I241749",
+   "key_display_name": "University of Cambridge",
+   "count": 133
+  },
+  {
+   "key": "https://openalex.org/I3018263800",
+   "key_display_name": "Huzhou Normal University",
+   "count": 133
+  },
+  {
+   "key": "https://openalex.org/I4210136859",
+   "key_display_name": "Xi\u2019an University of Posts and Telecommunications",
+   "count": 132
+  },
+  {
+   "key": "https://openalex.org/I4210135723",
+   "key_display_name": "Shanghai Institute of Technical Physics",
+   "count": 131
+  },
+  {
+   "key": "https://openalex.org/I9842412",
+   "key_display_name": "Nanjing University of Aeronautics and Astronautics",
+   "count": 131
+  },
+  {
+   "key": "https://openalex.org/I59028903",
+   "key_display_name": "Ocean University of China",
+   "count": 130
+  },
+  {
+   "key": "https://openalex.org/I879563668",
+   "key_display_name": "Universidade Estadual Paulista (Unesp)",
+   "count": 130
+  },
+  {
+   "key": "https://openalex.org/I138689650",
+   "key_display_name": "University of Padua",
+   "count": 129
+  },
+  {
+   "key": "https://openalex.org/I157725225",
+   "key_display_name": "University of Illinois Urbana-Champaign",
+   "count": 128
+  },
+  {
+   "key": "https://openalex.org/I20942203",
+   "key_display_name": "Hainan University",
+   "count": 128
+  },
+  {
+   "key": "https://openalex.org/I4750791",
+   "key_display_name": "Henan Agricultural University",
+   "count": 127
+  },
+  {
+   "key": "https://openalex.org/I102208913",
+   "key_display_name": "Shihezi University",
+   "count": 126
+  },
+  {
+   "key": "https://openalex.org/I139660479",
+   "key_display_name": "Central South University",
+   "count": 126
+  },
+  {
+   "key": "https://openalex.org/I19894307",
+   "key_display_name": "Universit\u00e9 de Montpellier",
+   "count": 126
+  },
+  {
+   "key": "https://openalex.org/I47720641",
+   "key_display_name": "Huazhong University of Science and Technology",
+   "count": 126
+  },
+  {
+   "key": "https://openalex.org/I1292875679",
+   "key_display_name": "Commonwealth Scientific and Industrial Research Organisation",
+   "count": 125
+  },
+  {
+   "key": "https://openalex.org/I39804081",
+   "key_display_name": "Sorbonne Universit\u00e9",
+   "count": 125
+  },
+  {
+   "key": "https://openalex.org/I4210088164",
+   "key_display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+   "count": 124
+  },
+  {
+   "key": "https://openalex.org/I4210152878",
+   "key_display_name": "GFZ Helmholtz Centre for Geosciences",
+   "count": 124
+  },
+  {
+   "key": "https://openalex.org/I90610280",
+   "key_display_name": "South China University of Technology",
+   "count": 124
+  },
+  {
+   "key": "https://openalex.org/I25757504",
+   "key_display_name": "China University of Mining and Technology",
+   "count": 123
+  },
+  {
+   "key": "https://openalex.org/I859038795",
+   "key_display_name": "Virginia Tech",
+   "count": 123
+  },
+  {
+   "key": "https://openalex.org/I10535382",
+   "key_display_name": "Chongqing University of Posts and Telecommunications",
+   "count": 122
+  },
+  {
+   "key": "https://openalex.org/I76569877",
+   "key_display_name": "Southeast University",
+   "count": 122
+  },
+  {
+   "key": "https://openalex.org/I94624287",
+   "key_display_name": "University of Twente",
+   "count": 122
+  },
+  {
+   "key": "https://openalex.org/I130238516",
+   "key_display_name": "University of Minnesota",
+   "count": 121
+  },
+  {
+   "key": "https://openalex.org/I24185976",
+   "key_display_name": "Sichuan University",
+   "count": 120
+  },
+  {
+   "key": "https://openalex.org/I4210115556",
+   "key_display_name": "CNR-IMIOT \u2013 Consiglio Nazionale delle Ricerche - Istituto di Metodologie Integrate per l\u2019Osservazione della Terra",
+   "count": 120
+  },
+  {
+   "key": "https://openalex.org/I80143920",
+   "key_display_name": "Shandong University of Science and Technology",
+   "count": 119
+  },
+  {
+   "key": "https://openalex.org/I173304897",
+   "key_display_name": "Universidad de Granada",
+   "count": 118
+  },
+  {
+   "key": "https://openalex.org/I91045830",
+   "key_display_name": "Texas A&M University",
+   "count": 118
+  },
+  {
+   "key": "https://openalex.org/I913481162",
+   "key_display_name": "Wageningen University & Research",
+   "count": 118
+  },
+  {
+   "key": "https://openalex.org/I145286018",
+   "key_display_name": "SRM Institute of Science and Technology",
+   "count": 117
+  },
+  {
+   "key": "https://openalex.org/I2802624667",
+   "key_display_name": "Hefei Institutes of Physical Science",
+   "count": 116
+  },
+  {
+   "key": "https://openalex.org/I875825670",
+   "key_display_name": "National Institute for Astrophysics",
+   "count": 116
+  },
+  {
+   "key": "https://openalex.org/I899635006",
+   "key_display_name": "Universit\u00e9 Grenoble Alpes",
+   "count": 116
+  },
+  {
+   "key": "https://openalex.org/I124055696",
+   "key_display_name": "University of Copenhagen",
+   "count": 115
+  },
+  {
+   "key": "https://openalex.org/I136199984",
+   "key_display_name": "Harvard University",
+   "count": 115
+  },
+  {
+   "key": "https://openalex.org/I21642278",
+   "key_display_name": "Ningxia University",
+   "count": 115
+  },
+  {
+   "key": "https://openalex.org/I3125743391",
+   "key_display_name": "China University of Geosciences (Beijing)",
+   "count": 115
+  },
+  {
+   "key": "https://openalex.org/I50760025",
+   "key_display_name": "Hangzhou Dianzi University",
+   "count": 115
+  },
+  {
+   "key": "https://openalex.org/I96908189",
+   "key_display_name": "Xinjiang University",
+   "count": 114
+  },
+  {
+   "key": "https://openalex.org/I80947539",
+   "key_display_name": "Fuzhou University",
+   "count": 113
+  },
+  {
+   "key": "https://openalex.org/I25355098",
+   "key_display_name": "Chang'an University",
+   "count": 112
+  },
+  {
+   "key": "https://openalex.org/I47508984",
+   "key_display_name": "Imperial College London",
+   "count": 112
+  },
+  {
+   "key": "https://openalex.org/I119868032",
+   "key_display_name": "Shanxi Agricultural University",
+   "count": 111
+  },
+  {
+   "key": "https://openalex.org/I165779595",
+   "key_display_name": "The University of Melbourne",
+   "count": 111
+  },
+  {
+   "key": "https://openalex.org/I876193797",
+   "key_display_name": "Vellore Institute of Technology University",
+   "count": 111
+  },
+  {
+   "key": "https://openalex.org/I9360294",
+   "key_display_name": "University of Bologna",
+   "count": 110
+  },
+  {
+   "key": "https://openalex.org/I2800530175",
+   "key_display_name": "Agenzia Spaziale Italiana",
+   "count": 109
+  },
+  {
+   "key": "https://openalex.org/I71267560",
+   "key_display_name": "University of Naples Federico II",
+   "count": 109
+  },
+  {
+   "key": "https://openalex.org/I75900474",
+   "key_display_name": "Hubei University",
+   "count": 109
+  },
+  {
+   "key": "https://openalex.org/I11701301",
+   "key_display_name": "Griffith University",
+   "count": 108
+  },
+  {
+   "key": "https://openalex.org/I117965899",
+   "key_display_name": "University of Hawai\u02bbi at M\u0101noa",
+   "count": 108
+  },
+  {
+   "key": "https://openalex.org/I14243506",
+   "key_display_name": "Hong Kong Polytechnic University",
+   "count": 108
+  },
+  {
+   "key": "https://openalex.org/I106785703",
+   "key_display_name": "Institut polytechnique de Grenoble",
+   "count": 107
+  },
+  {
+   "key": "https://openalex.org/I111599522",
+   "key_display_name": "Jiangnan University",
+   "count": 107
+  },
+  {
+   "key": "https://openalex.org/I45084792",
+   "key_display_name": "University of Florence",
+   "count": 107
+  },
+  {
+   "key": "https://openalex.org/I61565387",
+   "key_display_name": "Dalian Minzu University",
+   "count": 107
+  },
+  {
+   "key": "https://openalex.org/I889458895",
+   "key_display_name": "University of Hong Kong",
+   "count": 107
+  },
+  {
+   "key": "https://openalex.org/I153648349",
+   "key_display_name": "University of Leicester",
+   "count": 106
+  },
+  {
+   "key": "https://openalex.org/I2801798921",
+   "key_display_name": "Helmholtz-Zentrum Dresden-Rossendorf",
+   "count": 106
+  },
+  {
+   "key": "https://openalex.org/I35440088",
+   "key_display_name": "ETH Zurich",
+   "count": 106
+  },
+  {
+   "key": "https://openalex.org/I84218800",
+   "key_display_name": "University of California, Davis",
+   "count": 106
+  },
+  {
+   "key": "https://openalex.org/I138006243",
+   "key_display_name": "University of Arizona",
+   "count": 104
+  },
+  {
+   "key": "https://openalex.org/I141472210",
+   "key_display_name": "University of Alaska Fairbanks",
+   "count": 104
+  },
+  {
+   "key": "https://openalex.org/I180437899",
+   "key_display_name": "University of Bremen",
+   "count": 103
+  },
+  {
+   "key": "https://openalex.org/I188538660",
+   "key_display_name": "University of Colorado Boulder",
+   "count": 101
+  },
+  {
+   "key": "https://openalex.org/I191208505",
+   "key_display_name": "Xiamen University",
+   "count": 101
+  },
+  {
+   "key": "https://openalex.org/I4210166499",
+   "key_display_name": "Henan Polytechnic University",
+   "count": 101
+  },
+  {
+   "key": "https://openalex.org/I1284762954",
+   "key_display_name": "Zhejiang A & F University",
+   "count": 100
+  },
+  {
+   "key": "https://openalex.org/I47689461",
+   "key_display_name": "Northeast Forestry University",
+   "count": 100
+  },
+  {
+   "key": "https://openalex.org/I60134161",
+   "key_display_name": "Nagoya University",
+   "count": 100
+  },
+  {
+   "key": "https://openalex.org/I66946132",
+   "key_display_name": "University of Maryland, College Park",
+   "count": 100
+  },
+  {
+   "key": "https://openalex.org/I205783295",
+   "key_display_name": "Cornell University",
+   "count": 99
+  },
+  {
+   "key": "https://openalex.org/I45129253",
+   "key_display_name": "University College London",
+   "count": 99
+  },
+  {
+   "key": "https://openalex.org/I31595395",
+   "key_display_name": "Chengdu University of Technology",
+   "count": 98
+  },
+  {
+   "key": "https://openalex.org/I172675005",
+   "key_display_name": "Nanyang Technological University",
+   "count": 97
+  },
+  {
+   "key": "https://openalex.org/I185261750",
+   "key_display_name": "University of Toronto",
+   "count": 97
+  },
+  {
+   "key": "https://openalex.org/I73613424",
+   "key_display_name": "National Institute of Advanced Industrial Science and Technology",
+   "count": 97
+  },
+  {
+   "key": "https://openalex.org/I133731052",
+   "key_display_name": "University of Helsinki",
+   "count": 96
+  },
+  {
+   "key": "https://openalex.org/I165143802",
+   "key_display_name": "The University of Queensland",
+   "count": 96
+  },
+  {
+   "key": "https://openalex.org/I102335020",
+   "key_display_name": "Karlsruhe Institute of Technology",
+   "count": 95
+  },
+  {
+   "key": "https://openalex.org/I139264467",
+   "key_display_name": "Seoul National University",
+   "count": 94
+  },
+  {
+   "key": "https://openalex.org/I4210134251",
+   "key_display_name": "Anhui Institute of Optics and Fine Mechanics",
+   "count": 93
+  },
+  {
+   "key": "https://openalex.org/I88060688",
+   "key_display_name": "Universidad Polit\u00e9cnica de Madrid",
+   "count": 93
+  },
+  {
+   "key": "https://openalex.org/I4210160793",
+   "key_display_name": "Institute of Geographic Sciences and Natural Resources Research",
+   "count": 92
+  },
+  {
+   "key": "https://openalex.org/I55712492",
+   "key_display_name": "Zhejiang University of Technology",
+   "count": 92
+  },
+  {
+   "key": "https://openalex.org/I85461943",
+   "key_display_name": "Saveetha University",
+   "count": 92
+  },
+  {
+   "key": "https://openalex.org/I25217355",
+   "key_display_name": "University of Pavia",
+   "count": 91
+  },
+  {
+   "key": "https://openalex.org/I4210124779",
+   "key_display_name": "National Aeronautics and Space Administration",
+   "count": 91
+  },
+  {
+   "key": "https://openalex.org/I63966007",
+   "key_display_name": "Massachusetts Institute of Technology",
+   "count": 91
+  },
+  {
+   "key": "https://openalex.org/I79272384",
+   "key_display_name": "University of Maryland, Baltimore County",
+   "count": 91
+  },
+  {
+   "key": "https://openalex.org/I119635470",
+   "key_display_name": "Universidad de Las Palmas de Gran Canaria",
+   "count": 90
+  },
+  {
+   "key": "https://openalex.org/I165733156",
+   "key_display_name": "University of Georgia",
+   "count": 90
+  },
+  {
+   "key": "https://openalex.org/I165932596",
+   "key_display_name": "National University of Singapore",
+   "count": 90
+  },
+  {
+   "key": "https://openalex.org/I178232147",
+   "key_display_name": "Guizhou University",
+   "count": 90
+  },
+  {
+   "key": "https://openalex.org/I3129293551",
+   "key_display_name": "Tarim University",
+   "count": 90
+  },
+  {
+   "key": "https://openalex.org/I4210131919",
+   "key_display_name": "Xi'an University of Technology",
+   "count": 89
+  },
+  {
+   "key": "https://openalex.org/I882761360",
+   "key_display_name": "Indian Institute of Space Science and Technology",
+   "count": 89
+  },
+  {
+   "key": "https://openalex.org/I161318765",
+   "key_display_name": "University of California, Los Angeles",
+   "count": 88
+  },
+  {
+   "key": "https://openalex.org/I204337017",
+   "key_display_name": "Aarhus University",
+   "count": 88
+  },
+  {
+   "key": "https://openalex.org/I204512498",
+   "key_display_name": "University of Macau",
+   "count": 88
+  },
+  {
+   "key": "https://openalex.org/I900890020",
+   "key_display_name": "University of Palermo",
+   "count": 88
+  },
+  {
+   "key": "https://openalex.org/I125904092",
+   "key_display_name": "Shenyang Aerospace University",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/I169572211",
+   "key_display_name": "Northeast Agricultural University",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/I2801658355",
+   "key_display_name": "Office National d'\u00c9tudes et de Recherches A\u00e9rospatiales",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/I28022161",
+   "key_display_name": "King Saud University",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/I40120149",
+   "key_display_name": "University of Oxford",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/I926574661",
+   "key_display_name": "Leipzig University",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/I108160477",
+   "key_display_name": "Hebei Agricultural University",
+   "count": 86
+  }
+ ],
+ "authorships.author.id": [
+  {
+   "key": "https://openalex.org/A5033017179",
+   "key_display_name": "Qian Du",
+   "count": 141
+  },
+  {
+   "key": "https://openalex.org/A5067798266",
+   "key_display_name": "Yunsong Li",
+   "count": 131
+  },
+  {
+   "key": "https://openalex.org/A5054292278",
+   "key_display_name": "Antonio Plaza",
+   "count": 128
+  },
+  {
+   "key": "https://openalex.org/A5100317994",
+   "key_display_name": "Wei Li",
+   "count": 107
+  },
+  {
+   "key": "https://openalex.org/A5050630882",
+   "key_display_name": "Licheng Jiao",
+   "count": 103
+  },
+  {
+   "key": "https://openalex.org/A5050009113",
+   "key_display_name": "Weiwei Sun",
+   "count": 95
+  },
+  {
+   "key": "https://openalex.org/A5066378186",
+   "key_display_name": "Lianru Gao",
+   "count": 94
+  },
+  {
+   "key": "https://openalex.org/A5106124934",
+   "key_display_name": "Jocelyn Chanussot",
+   "count": 94
+  },
+  {
+   "key": "https://openalex.org/A5100636411",
+   "key_display_name": "Liguo Wang",
+   "count": 87
+  },
+  {
+   "key": "https://openalex.org/A5007172031",
+   "key_display_name": "Randy Fulweber",
+   "count": 83
+  },
+  {
+   "key": "https://openalex.org/A5152804538",
+   "key_display_name": "Rachel de Sobrino",
+   "count": 82
+  },
+  {
+   "key": "https://openalex.org/A5044826967",
+   "key_display_name": "Hongmin Gao",
+   "count": 81
+  },
+  {
+   "key": "https://openalex.org/A5130974676",
+   "key_display_name": "Abdul Basit",
+   "count": 80
+  },
+  {
+   "key": "https://openalex.org/A5055357297",
+   "key_display_name": "Tiziana Ciuffardi",
+   "count": 79
+  },
+  {
+   "key": "https://openalex.org/A5100362041",
+   "key_display_name": "Jun Li",
+   "count": 79
+  },
+  {
+   "key": "https://openalex.org/A5130931854",
+   "key_display_name": "Francesco Massa",
+   "count": 79
+  },
+  {
+   "key": "https://openalex.org/A5130991408",
+   "key_display_name": "Michela Castellano",
+   "count": 79
+  },
+  {
+   "key": "https://openalex.org/A5036030486",
+   "key_display_name": "Jiangtao Peng",
+   "count": 78
+  },
+  {
+   "key": "https://openalex.org/A5075013625",
+   "key_display_name": "Danfeng Hong",
+   "count": 78
+  },
+  {
+   "key": "https://openalex.org/A5031361250",
+   "key_display_name": "Zebin Wu",
+   "count": 72
+  },
+  {
+   "key": "https://openalex.org/A5067097659",
+   "key_display_name": "Shutao Li",
+   "count": 69
+  },
+  {
+   "key": "https://openalex.org/A5045803591",
+   "key_display_name": "Wenqian Dong",
+   "count": 68
+  },
+  {
+   "key": "https://openalex.org/A5060042752",
+   "key_display_name": "Bo Du",
+   "count": 68
+  },
+  {
+   "key": "https://openalex.org/A5133278990",
+   "key_display_name": "Jorge Noguera",
+   "count": 68
+  },
+  {
+   "key": "https://openalex.org/A5044736869",
+   "key_display_name": "Jiahui Qu",
+   "count": 67
+  },
+  {
+   "key": "https://openalex.org/A5067490750",
+   "key_display_name": "Richard Gloaguen",
+   "count": 67
+  },
+  {
+   "key": "https://openalex.org/A5020302879",
+   "key_display_name": "Liang Xiao",
+   "count": 66
+  },
+  {
+   "key": "https://openalex.org/A5043777501",
+   "key_display_name": "Gemine Vivone",
+   "count": 66
+  },
+  {
+   "key": "https://openalex.org/A5100754351",
+   "key_display_name": "Yanfei Zhong",
+   "count": 63
+  },
+  {
+   "key": "https://openalex.org/A5020713851",
+   "key_display_name": "Guijun Yang",
+   "count": 60
+  },
+  {
+   "key": "https://openalex.org/A5152823935",
+   "key_display_name": "Adam Chavez",
+   "count": 60
+  },
+  {
+   "key": "https://openalex.org/A5015670917",
+   "key_display_name": "\u202aRama Rao Nidamanuri",
+   "count": 58
+  },
+  {
+   "key": "https://openalex.org/A5067839485",
+   "key_display_name": "Willem Renema",
+   "count": 57
+  },
+  {
+   "key": "https://openalex.org/A5071624635",
+   "key_display_name": "Sabine Chabrillat",
+   "count": 57
+  },
+  {
+   "key": "https://openalex.org/A5079439140",
+   "key_display_name": "Marc Humblet",
+   "count": 57
+  },
+  {
+   "key": "https://openalex.org/A5100389658",
+   "key_display_name": "Bing Zhang",
+   "count": 57
+  },
+  {
+   "key": "https://openalex.org/A5012092566",
+   "key_display_name": "Youri Hamon",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5013535486",
+   "key_display_name": "Naoto Fukuyo",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5031169337",
+   "key_display_name": "Richard A. Mortlock",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5053354632",
+   "key_display_name": "Y\u016bsuke Yokoyama",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5059796648",
+   "key_display_name": "Thomas Felis",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5060147633",
+   "key_display_name": "E. Le Ber",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5068186484",
+   "key_display_name": "Ana Prohaska",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5070343691",
+   "key_display_name": "Zhihui Wei",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5072357663",
+   "key_display_name": "St\u00e9phan Jorry",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5073758256",
+   "key_display_name": "Margaret Stewart",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5080795909",
+   "key_display_name": "Theresa Nohl",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5090368188",
+   "key_display_name": "Nancy G. Prouty",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5090470209",
+   "key_display_name": "Yao Ding",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5112070089",
+   "key_display_name": "S. Greve",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/A5028409991",
+   "key_display_name": "Nicola Allison",
+   "count": 55
+  },
+  {
+   "key": "https://openalex.org/A5052246876",
+   "key_display_name": "Hsiang\u2010Chen Wang",
+   "count": 54
+  },
+  {
+   "key": "https://openalex.org/A5100599550",
+   "key_display_name": "Haikuan Feng",
+   "count": 53
+  },
+  {
+   "key": "https://openalex.org/A5102744301",
+   "key_display_name": "Yang Xu",
+   "count": 53
+  },
+  {
+   "key": "https://openalex.org/A5069872673",
+   "key_display_name": "Arvind Mukundan",
+   "count": 51
+  },
+  {
+   "key": "https://openalex.org/A5100673818",
+   "key_display_name": "Liangpei Zhang",
+   "count": 51
+  },
+  {
+   "key": "https://openalex.org/A5026156663",
+   "key_display_name": "Renwei Dian",
+   "count": 50
+  },
+  {
+   "key": "https://openalex.org/A5037084402",
+   "key_display_name": "Gustavo M. Callic\u00f3",
+   "count": 50
+  },
+  {
+   "key": "https://openalex.org/A5057514965",
+   "key_display_name": "Xudong Kang",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A5064046752",
+   "key_display_name": "Fulin Luo",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A5088224232",
+   "key_display_name": "Liang-Jian Deng",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A5091227928",
+   "key_display_name": "Maoguo Gong",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A5130933350",
+   "key_display_name": "Gabriele Moser",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A5130984719",
+   "key_display_name": "Bruno Sebastiano Serpico",
+   "count": 49
+  },
+  {
+   "key": "https://openalex.org/A5067803447",
+   "key_display_name": "Ran Tao",
+   "count": 48
+  },
+  {
+   "key": "https://openalex.org/A5026697566",
+   "key_display_name": "Xiaohe Gu",
+   "count": 47
+  },
+  {
+   "key": "https://openalex.org/A5066315813",
+   "key_display_name": "Paulo Eduardo Teodoro",
+   "count": 47
+  },
+  {
+   "key": "https://openalex.org/A5084316677",
+   "key_display_name": "Jinchang Ren",
+   "count": 47
+  },
+  {
+   "key": "https://openalex.org/A5111863979",
+   "key_display_name": "Xu Sun",
+   "count": 47
+  },
+  {
+   "key": "https://openalex.org/A5011401698",
+   "key_display_name": "Puhong Duan",
+   "count": 46
+  },
+  {
+   "key": "https://openalex.org/A5035753061",
+   "key_display_name": "Sen Jia",
+   "count": 46
+  },
+  {
+   "key": "https://openalex.org/A5088024843",
+   "key_display_name": "Zhaokui Li",
+   "count": 46
+  },
+  {
+   "key": "https://openalex.org/A5083404607",
+   "key_display_name": "Cuiping Shi",
+   "count": 45
+  },
+  {
+   "key": "https://openalex.org/A5091540637",
+   "key_display_name": "Larissa Pereira Ribeiro Teodoro",
+   "count": 45
+  },
+  {
+   "key": "https://openalex.org/A5100781212",
+   "key_display_name": "Jun Wei Zhou",
+   "count": 45
+  },
+  {
+   "key": "https://openalex.org/A5012936131",
+   "key_display_name": "Gabriele Moser",
+   "count": 44
+  },
+  {
+   "key": "https://openalex.org/A5070880523",
+   "key_display_name": "Giuseppe Bonifazi",
+   "count": 44
+  },
+  {
+   "key": "https://openalex.org/A5011961152",
+   "key_display_name": "R.F. King",
+   "count": 43
+  },
+  {
+   "key": "https://openalex.org/A5019014062",
+   "key_display_name": "Hongjun Su",
+   "count": 43
+  },
+  {
+   "key": "https://openalex.org/A5040545300",
+   "key_display_name": "Silvia Serranti",
+   "count": 42
+  },
+  {
+   "key": "https://openalex.org/A5065061505",
+   "key_display_name": "Leyuan Fang",
+   "count": 42
+  },
+  {
+   "key": "https://openalex.org/A5100734635",
+   "key_display_name": "Chu Zhang",
+   "count": 42
+  },
+  {
+   "key": "https://openalex.org/A5017009332",
+   "key_display_name": "Kang Yu",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A5034671201",
+   "key_display_name": "Byoung\u2013Kwan Cho",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A5064694486",
+   "key_display_name": "Shufang Xu",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A5068384981",
+   "key_display_name": "Xiao Xiang Zhu",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A5080638386",
+   "key_display_name": "Leslie J. Camacho Aquino",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A5125194064",
+   "key_display_name": "Andrea Velasquez",
+   "count": 41
+  },
+  {
+   "key": "https://openalex.org/A5045090259",
+   "key_display_name": "Himar A. Fabelo",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/A5055787139",
+   "key_display_name": "Xianghai Wang",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/A5074514063",
+   "key_display_name": "Mingming Xu",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/A5074919292",
+   "key_display_name": "Pedram Ghamisi",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/A5011715660",
+   "key_display_name": "Xi-Le Zhao",
+   "count": 39
+  },
+  {
+   "key": "https://openalex.org/A5013980644",
+   "key_display_name": "Samuel Ortega",
+   "count": 39
+  },
+  {
+   "key": "https://openalex.org/A5014556096",
+   "key_display_name": "Philip A. Townsend",
+   "count": 39
+  },
+  {
+   "key": "https://openalex.org/A5016122259",
+   "key_display_name": "Dthenifer Cordeiro Santana",
+   "count": 39
+  },
+  {
+   "key": "https://openalex.org/A5034748006",
+   "key_display_name": "Yanfeng Gu",
+   "count": 39
+  },
+  {
+   "key": "https://openalex.org/A5084097095",
+   "key_display_name": "Yanni Dong",
+   "count": 39
+  },
+  {
+   "key": "https://openalex.org/A5009020295",
+   "key_display_name": "Nicolas Long\u00e9p\u00e9",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5017022122",
+   "key_display_name": "Weixing Cao",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5045546082",
+   "key_display_name": "Jie Feng",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5047810855",
+   "key_display_name": "Alexander Studier\u2010Fischer",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5052163069",
+   "key_display_name": "Weiying Xie",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5053055057",
+   "key_display_name": "Claudia Giardino",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5070012917",
+   "key_display_name": "Pablo J. Zarco\u2010Tejada",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5070409419",
+   "key_display_name": "Riya Karmakar",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5101405735",
+   "key_display_name": "Meiping Song",
+   "count": 38
+  },
+  {
+   "key": "https://openalex.org/A5036534306",
+   "key_display_name": "Lianhui Liang",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5037075182",
+   "key_display_name": "Bing Tu",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5041360967",
+   "key_display_name": "Sebastiano Bruno Serpico",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5052316745",
+   "key_display_name": "Onisimo Mutanga",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5059068224",
+   "key_display_name": "Le Sun",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5064954907",
+   "key_display_name": "Xinjun Hu",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5083707303",
+   "key_display_name": "Baowei Fei",
+   "count": 37
+  },
+  {
+   "key": "https://openalex.org/A5005232734",
+   "key_display_name": "Youzhen Xiang",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5008333546",
+   "key_display_name": "Deodato Tapete",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5062771797",
+   "key_display_name": "Xiaorun Li",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5067207818",
+   "key_display_name": "Shaohui Mei",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5067332063",
+   "key_display_name": "Jibo Yue",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5072245508",
+   "key_display_name": "Shou Feng",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5080213192",
+   "key_display_name": "Jun Sun",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5100734649",
+   "key_display_name": "Jiaojiao Li",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5112598353",
+   "key_display_name": "Fucang Zhang",
+   "count": 36
+  },
+  {
+   "key": "https://openalex.org/A5019505603",
+   "key_display_name": "Xiaofei Yang",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/A5022634051",
+   "key_display_name": "Jianping Tian",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/A5081138818",
+   "key_display_name": "Leiqing Pan",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/A5090924308",
+   "key_display_name": "Mohammed Kamruzzaman",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/A5100696425",
+   "key_display_name": "Junping Zhang",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/A5101666108",
+   "key_display_name": "Yubin Lan",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/A5006095323",
+   "key_display_name": "Lorenzo Bruzzone",
+   "count": 34
+  },
+  {
+   "key": "https://openalex.org/A5006623289",
+   "key_display_name": "Paolo E. Gamba",
+   "count": 34
+  },
+  {
+   "key": "https://openalex.org/A5033291716",
+   "key_display_name": "Fengchao Xiong",
+   "count": 34
+  },
+  {
+   "key": "https://openalex.org/A5009251831",
+   "key_display_name": "Tan Guo",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5018243278",
+   "key_display_name": "Zhaohui Xue",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5028103486",
+   "key_display_name": "Xiangyong Cao",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5028845261",
+   "key_display_name": "Shuhan Chen",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5030443471",
+   "key_display_name": "Ewa Magdalena Goldys",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5040345688",
+   "key_display_name": "Chengzhi Xing",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5041796575",
+   "key_display_name": "Jakub Nalepa",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5056213122",
+   "key_display_name": "Jos\u00e9 Alexandre Melo Dematt\u00ea",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5074018705",
+   "key_display_name": "Gang Yang",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5100433899",
+   "key_display_name": "Lei Zhang",
+   "count": 33
+  },
+  {
+   "key": "https://openalex.org/A5002395584",
+   "key_display_name": "Shaoquan Zhang",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5012692888",
+   "key_display_name": "Tor Arne Johansen",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5023410095",
+   "key_display_name": "Mihai Ivanovici",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5025466172",
+   "key_display_name": "H. K\u00f6hler",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5047576305",
+   "key_display_name": "Qiangqiang Yuan",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5058895136",
+   "key_display_name": "Raquel Le\u00f3n",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5079453190",
+   "key_display_name": "Insuck Baek",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5080693492",
+   "key_display_name": "F\u00e1bio Henrique Rojo Baio",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5085075651",
+   "key_display_name": "Amin Beiranvand Pour",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5100343402",
+   "key_display_name": "Jiaxin Li",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5100635496",
+   "key_display_name": "Xia Yao",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5100716179",
+   "key_display_name": "Carlos Ant\u00f4nio da Silva",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5101771199",
+   "key_display_name": "Chunhui Zhao",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/A5000566608",
+   "key_display_name": "Chia-Hsiang Lin",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5044006174",
+   "key_display_name": "Uwe Rascher",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5044102676",
+   "key_display_name": "Muhammad Imran Ahmad",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5069256669",
+   "key_display_name": "Samuel T. Thiele",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5072822037",
+   "key_display_name": "Dong Zhao",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5073249308",
+   "key_display_name": "Meichen Feng",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5083392356",
+   "key_display_name": "Shanwei Liu",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5085550534",
+   "key_display_name": "Jos\u00e9 Manuel Amigo",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5100333004",
+   "key_display_name": "Jie Chen",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5100374604",
+   "key_display_name": "Yulei Wang",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5100442192",
+   "key_display_name": "Mengmeng Zhang",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/A5001126988",
+   "key_display_name": "Mariano Bresciani",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5009997482",
+   "key_display_name": "Wude Yang",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5012290972",
+   "key_display_name": "Sandra Lorenz",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5018282808",
+   "key_display_name": "Xiangchao Meng",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5031563962",
+   "key_display_name": "Huixin Zhou",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5039540933",
+   "key_display_name": "Qingwang Wang",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5056517784",
+   "key_display_name": "Miguel Pato",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5058268359",
+   "key_display_name": "Hao Zhu",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5060478584",
+   "key_display_name": "Longguo Wu",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5075175655",
+   "key_display_name": "Manuel Mazzara",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5079448372",
+   "key_display_name": "Jochem Verrelst",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5091495985",
+   "key_display_name": "Sunil Chinnadurai",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5100342968",
+   "key_display_name": "Yong He",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5109619264",
+   "key_display_name": "Wenjiang Huang",
+   "count": 30
+  },
+  {
+   "key": "https://openalex.org/A5012954225",
+   "key_display_name": "Maria Cristina De Sanctis",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5020896207",
+   "key_display_name": "Ke Zheng",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5024242637",
+   "key_display_name": "Fabio Del Frate",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5028657555",
+   "key_display_name": "Silvia Seidlitz",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5033042071",
+   "key_display_name": "Juha M. Hyyppa",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5039673511",
+   "key_display_name": "Juan Mario Haut",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5040950081",
+   "key_display_name": "Marcos Rafael Nanni",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5049776440",
+   "key_display_name": "Xiangrong Zhang",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5081711485",
+   "key_display_name": "Guo Cao",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5082548182",
+   "key_display_name": "Vittorio Brando",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5086156023",
+   "key_display_name": "Zijun Tang",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5087427076",
+   "key_display_name": "Swalpa Kumar Roy",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5094313505",
+   "key_display_name": "Jonelle Sayama",
+   "count": 29
+  },
+  {
+   "key": "https://openalex.org/A5000814301",
+   "key_display_name": "Caihong Mu",
+   "count": 28
+  },
+  {
+   "key": "https://openalex.org/A5005478327",
+   "key_display_name": "Haizhu Pan",
+   "count": 28
+  },
+  {
+   "key": "https://openalex.org/A5010833142",
+   "key_display_name": "Eija Honkavaara",
+   "count": 28
+  },
+  {
+   "key": "https://openalex.org/A5019242095",
+   "key_display_name": "Tingfa Xu",
+   "count": 28
+  },
+  {
+   "key": "https://openalex.org/A5020160750",
+   "key_display_name": "Giuseppe Capobianco",
+   "count": 28
+  },
+  {
+   "key": "https://openalex.org/A5021072326",
+   "key_display_name": "Zhao\u2010Cheng Zeng",
+   "count": 28
+  },
+  {
+   "key": "https://openalex.org/A5046505369",
+   "key_display_name": "Zhizhong Zheng",
+   "count": 28
+  }
+ ],
+ "authorships.countries": [
+  {
+   "key": "https://openalex.org/countries/CN",
+   "key_display_name": "China",
+   "count": 18784
+  },
+  {
+   "key": "https://openalex.org/countries/US",
+   "key_display_name": "United States",
+   "count": 6223
+  },
+  {
+   "key": "https://openalex.org/countries/IN",
+   "key_display_name": "India",
+   "count": 3873
+  },
+  {
+   "key": "https://openalex.org/countries/DE",
+   "key_display_name": "Germany",
+   "count": 2464
+  },
+  {
+   "key": "https://openalex.org/countries/IT",
+   "key_display_name": "Italy",
+   "count": 2353
+  },
+  {
+   "key": "https://openalex.org/countries/FR",
+   "key_display_name": "France",
+   "count": 1938
+  },
+  {
+   "key": "https://openalex.org/countries/GB",
+   "key_display_name": "United Kingdom",
+   "count": 1735
+  },
+  {
+   "key": "https://openalex.org/countries/ES",
+   "key_display_name": "Spain",
+   "count": 1694
+  },
+  {
+   "key": "https://openalex.org/countries/AU",
+   "key_display_name": "Australia",
+   "count": 1168
+  },
+  {
+   "key": "https://openalex.org/countries/CA",
+   "key_display_name": "Canada",
+   "count": 1059
+  },
+  {
+   "key": "https://openalex.org/countries/KR",
+   "key_display_name": "South Korea",
+   "count": 962
+  },
+  {
+   "key": "https://openalex.org/countries/BR",
+   "key_display_name": "Brazil",
+   "count": 959
+  },
+  {
+   "key": "https://openalex.org/countries/JP",
+   "key_display_name": "Japan",
+   "count": 958
+  },
+  {
+   "key": "https://openalex.org/countries/RU",
+   "key_display_name": "Russia",
+   "count": 758
+  },
+  {
+   "key": "https://openalex.org/countries/NL",
+   "key_display_name": "Netherlands",
+   "count": 712
+  },
+  {
+   "key": "https://openalex.org/countries/BE",
+   "key_display_name": "Belgium",
+   "count": 566
+  },
+  {
+   "key": "https://openalex.org/countries/ID",
+   "key_display_name": "Indonesia",
+   "count": 469
+  },
+  {
+   "key": "https://openalex.org/countries/IR",
+   "key_display_name": "Iran",
+   "count": 456
+  },
+  {
+   "key": "https://openalex.org/countries/TR",
+   "key_display_name": "Turkey",
+   "count": 456
+  },
+  {
+   "key": "https://openalex.org/countries/FI",
+   "key_display_name": "Finland",
+   "count": 431
+  },
+  {
+   "key": "https://openalex.org/countries/NO",
+   "key_display_name": "Norway",
+   "count": 428
+  },
+  {
+   "key": "https://openalex.org/countries/SA",
+   "key_display_name": "Saudi Arabia",
+   "count": 421
+  },
+  {
+   "key": "https://openalex.org/countries/PL",
+   "key_display_name": "Poland",
+   "count": 417
+  },
+  {
+   "key": "https://openalex.org/countries/GR",
+   "key_display_name": "Greece",
+   "count": 414
+  },
+  {
+   "key": "https://openalex.org/countries/CH",
+   "key_display_name": "Switzerland",
+   "count": 401
+  },
+  {
+   "key": "https://openalex.org/countries/PK",
+   "key_display_name": "Pakistan",
+   "count": 390
+  },
+  {
+   "key": "https://openalex.org/countries/TW",
+   "key_display_name": "Taiwan",
+   "count": 378
+  },
+  {
+   "key": "https://openalex.org/countries/HK",
+   "key_display_name": "Hong Kong",
+   "count": 356
+  },
+  {
+   "key": "https://openalex.org/countries/EG",
+   "key_display_name": "Egypt",
+   "count": 349
+  },
+  {
+   "key": "https://openalex.org/countries/AT",
+   "key_display_name": "Austria",
+   "count": 335
+  },
+  {
+   "key": "https://openalex.org/countries/MY",
+   "key_display_name": "Malaysia",
+   "count": 320
+  },
+  {
+   "key": "https://openalex.org/countries/SE",
+   "key_display_name": "Sweden",
+   "count": 313
+  },
+  {
+   "key": "https://openalex.org/countries/CZ",
+   "key_display_name": "Czechia",
+   "count": 303
+  },
+  {
+   "key": "https://openalex.org/countries/DK",
+   "key_display_name": "Denmark",
+   "count": 295
+  },
+  {
+   "key": "https://openalex.org/countries/ZA",
+   "key_display_name": "South Africa",
+   "count": 290
+  },
+  {
+   "key": "https://openalex.org/countries/PT",
+   "key_display_name": "Portugal",
+   "count": 285
+  },
+  {
+   "key": "https://openalex.org/countries/MX",
+   "key_display_name": "Mexico",
+   "count": 252
+  },
+  {
+   "key": "https://openalex.org/countries/UA",
+   "key_display_name": "Ukraine",
+   "count": 229
+  },
+  {
+   "key": "https://openalex.org/countries/SG",
+   "key_display_name": "Singapore",
+   "count": 226
+  },
+  {
+   "key": "https://openalex.org/countries/BD",
+   "key_display_name": "Bangladesh",
+   "count": 206
+  },
+  {
+   "key": "https://openalex.org/countries/RO",
+   "key_display_name": "Romania",
+   "count": 206
+  },
+  {
+   "key": "https://openalex.org/countries/MA",
+   "key_display_name": "Morocco",
+   "count": 204
+  },
+  {
+   "key": "https://openalex.org/countries/CO",
+   "key_display_name": "Colombia",
+   "count": 200
+  },
+  {
+   "key": "https://openalex.org/countries/IL",
+   "key_display_name": "Israel",
+   "count": 196
+  },
+  {
+   "key": "https://openalex.org/countries/IE",
+   "key_display_name": "Ireland",
+   "count": 190
+  },
+  {
+   "key": "https://openalex.org/countries/HU",
+   "key_display_name": "Hungary",
+   "count": 173
+  },
+  {
+   "key": "https://openalex.org/countries/TH",
+   "key_display_name": "Thailand",
+   "count": 172
+  },
+  {
+   "key": "https://openalex.org/countries/MO",
+   "key_display_name": "Macao",
+   "count": 169
+  },
+  {
+   "key": "https://openalex.org/countries/NZ",
+   "key_display_name": "New Zealand",
+   "count": 165
+  },
+  {
+   "key": "https://openalex.org/countries/AE",
+   "key_display_name": "United Arab Emirates",
+   "count": 160
+  },
+  {
+   "key": "https://openalex.org/countries/VN",
+   "key_display_name": "Vietnam",
+   "count": 155
+  },
+  {
+   "key": "https://openalex.org/countries/NG",
+   "key_display_name": "Nigeria",
+   "count": 147
+  },
+  {
+   "key": "https://openalex.org/countries/CL",
+   "key_display_name": "Chile",
+   "count": 145
+  },
+  {
+   "key": "https://openalex.org/countries/IQ",
+   "key_display_name": "Iraq",
+   "count": 143
+  },
+  {
+   "key": "https://openalex.org/countries/PE",
+   "key_display_name": "Peru",
+   "count": 132
+  },
+  {
+   "key": "https://openalex.org/countries/DZ",
+   "key_display_name": "Algeria",
+   "count": 127
+  },
+  {
+   "key": "https://openalex.org/countries/KZ",
+   "key_display_name": "Kazakhstan",
+   "count": 125
+  },
+  {
+   "key": "https://openalex.org/countries/ET",
+   "key_display_name": "Ethiopia",
+   "count": 100
+  },
+  {
+   "key": "https://openalex.org/countries/KE",
+   "key_display_name": "Kenya",
+   "count": 98
+  },
+  {
+   "key": "https://openalex.org/countries/BG",
+   "key_display_name": "Bulgaria",
+   "count": 94
+  },
+  {
+   "key": "https://openalex.org/countries/LK",
+   "key_display_name": "Sri Lanka",
+   "count": 94
+  },
+  {
+   "key": "https://openalex.org/countries/UZ",
+   "key_display_name": "Uzbekistan",
+   "count": 94
+  },
+  {
+   "key": "https://openalex.org/countries/HR",
+   "key_display_name": "Croatia",
+   "count": 88
+  },
+  {
+   "key": "https://openalex.org/countries/PH",
+   "key_display_name": "Philippines",
+   "count": 81
+  },
+  {
+   "key": "https://openalex.org/countries/RS",
+   "key_display_name": "Serbia",
+   "count": 81
+  },
+  {
+   "key": "https://openalex.org/countries/AR",
+   "key_display_name": "Argentina",
+   "count": 78
+  },
+  {
+   "key": "https://openalex.org/countries/EE",
+   "key_display_name": "Estonia",
+   "count": 74
+  },
+  {
+   "key": "https://openalex.org/countries/SI",
+   "key_display_name": "Slovenia",
+   "count": 72
+  },
+  {
+   "key": "https://openalex.org/countries/EC",
+   "key_display_name": "Ecuador",
+   "count": 69
+  },
+  {
+   "key": "https://openalex.org/countries/SK",
+   "key_display_name": "Slovakia",
+   "count": 69
+  },
+  {
+   "key": "https://openalex.org/countries/TN",
+   "key_display_name": "Tunisia",
+   "count": 64
+  },
+  {
+   "key": "https://openalex.org/countries/LT",
+   "key_display_name": "Lithuania",
+   "count": 57
+  },
+  {
+   "key": "https://openalex.org/countries/AM",
+   "key_display_name": "Armenia",
+   "count": 56
+  },
+  {
+   "key": "https://openalex.org/countries/JO",
+   "key_display_name": "Jordan",
+   "count": 51
+  },
+  {
+   "key": "https://openalex.org/countries/CY",
+   "key_display_name": "Cyprus",
+   "count": 50
+  },
+  {
+   "key": "https://openalex.org/countries/GH",
+   "key_display_name": "Ghana",
+   "count": 47
+  },
+  {
+   "key": "https://openalex.org/countries/OM",
+   "key_display_name": "Oman",
+   "count": 47
+  },
+  {
+   "key": "https://openalex.org/countries/LV",
+   "key_display_name": "Latvia",
+   "count": 45
+  },
+  {
+   "key": "https://openalex.org/countries/LB",
+   "key_display_name": "Lebanon",
+   "count": 44
+  },
+  {
+   "key": "https://openalex.org/countries/IS",
+   "key_display_name": "Iceland",
+   "count": 43
+  },
+  {
+   "key": "https://openalex.org/countries/QA",
+   "key_display_name": "Qatar",
+   "count": 40
+  },
+  {
+   "key": "https://openalex.org/countries/CI",
+   "key_display_name": "Ivory Coast",
+   "count": 35
+  },
+  {
+   "key": "https://openalex.org/countries/MN",
+   "key_display_name": "Mongolia",
+   "count": 34
+  },
+  {
+   "key": "https://openalex.org/countries/UY",
+   "key_display_name": "Uruguay",
+   "count": 34
+  },
+  {
+   "key": "https://openalex.org/countries/AZ",
+   "key_display_name": "Azerbaijan",
+   "count": 32
+  },
+  {
+   "key": "https://openalex.org/countries/NP",
+   "key_display_name": "Nepal",
+   "count": 31
+  },
+  {
+   "key": "https://openalex.org/countries/LU",
+   "key_display_name": "Luxembourg",
+   "count": 27
+  },
+  {
+   "key": "https://openalex.org/countries/SN",
+   "key_display_name": "Senegal",
+   "count": 22
+  },
+  {
+   "key": "https://openalex.org/countries/TZ",
+   "key_display_name": "Tanzania",
+   "count": 22
+  },
+  {
+   "key": "https://openalex.org/countries/UG",
+   "key_display_name": "Uganda",
+   "count": 22
+  },
+  {
+   "key": "https://openalex.org/countries/BY",
+   "key_display_name": "Belarus",
+   "count": 20
+  },
+  {
+   "key": "https://openalex.org/countries/CM",
+   "key_display_name": "Cameroon",
+   "count": 19
+  },
+  {
+   "key": "https://openalex.org/countries/CR",
+   "key_display_name": "Costa Rica",
+   "count": 19
+  },
+  {
+   "key": "https://openalex.org/countries/PR",
+   "key_display_name": "Puerto Rico",
+   "count": 16
+  },
+  {
+   "key": "https://openalex.org/countries/SJ",
+   "key_display_name": "Svalbard and Jan Mayen",
+   "count": 16
+  },
+  {
+   "key": "https://openalex.org/countries/BJ",
+   "key_display_name": "Benin",
+   "count": 15
+  },
+  {
+   "key": "https://openalex.org/countries/KW",
+   "key_display_name": "Kuwait",
+   "count": 14
+  },
+  {
+   "key": "https://openalex.org/countries/MT",
+   "key_display_name": "Malta",
+   "count": 14
+  },
+  {
+   "key": "https://openalex.org/countries/AF",
+   "key_display_name": "Afghanistan",
+   "count": 13
+  },
+  {
+   "key": "https://openalex.org/countries/ZW",
+   "key_display_name": "Zimbabwe",
+   "count": 13
+  },
+  {
+   "key": "https://openalex.org/countries/MZ",
+   "key_display_name": "Mozambique",
+   "count": 12
+  },
+  {
+   "key": "https://openalex.org/countries/PA",
+   "key_display_name": "Panama",
+   "count": 12
+  },
+  {
+   "key": "https://openalex.org/countries/SV",
+   "key_display_name": "El Salvador",
+   "count": 12
+  },
+  {
+   "key": "https://openalex.org/countries/YE",
+   "key_display_name": "Yemen",
+   "count": 12
+  },
+  {
+   "key": "https://openalex.org/countries/BA",
+   "key_display_name": "Bosnia & Herzegovina",
+   "count": 11
+  },
+  {
+   "key": "https://openalex.org/countries/BH",
+   "key_display_name": "Bahrain",
+   "count": 11
+  },
+  {
+   "key": "https://openalex.org/countries/RW",
+   "key_display_name": "Rwanda",
+   "count": 11
+  },
+  {
+   "key": "https://openalex.org/countries/SD",
+   "key_display_name": "Sudan",
+   "count": 11
+  },
+  {
+   "key": "https://openalex.org/countries/MK",
+   "key_display_name": "North Macedonia",
+   "count": 10
+  },
+  {
+   "key": "https://openalex.org/countries/RE",
+   "key_display_name": "R\u00e9union",
+   "count": 10
+  },
+  {
+   "key": "https://openalex.org/countries/BW",
+   "key_display_name": "Botswana",
+   "count": 9
+  },
+  {
+   "key": "https://openalex.org/countries/MD",
+   "key_display_name": "Moldova",
+   "count": 9
+  },
+  {
+   "key": "https://openalex.org/countries/BF",
+   "key_display_name": "Burkina Faso",
+   "count": 8
+  },
+  {
+   "key": "https://openalex.org/countries/AL",
+   "key_display_name": "Albania",
+   "count": 7
+  },
+  {
+   "key": "https://openalex.org/countries/BN",
+   "key_display_name": "Brunei",
+   "count": 7
+  },
+  {
+   "key": "https://openalex.org/countries/CD",
+   "key_display_name": "DR Congo",
+   "count": 7
+  },
+  {
+   "key": "https://openalex.org/countries/KG",
+   "key_display_name": "Kyrgyzstan",
+   "count": 7
+  },
+  {
+   "key": "https://openalex.org/countries/MG",
+   "key_display_name": "Madagascar",
+   "count": 7
+  },
+  {
+   "key": "https://openalex.org/countries/NA",
+   "key_display_name": "Namibia",
+   "count": 7
+  },
+  {
+   "key": "https://openalex.org/countries/CU",
+   "key_display_name": "Cuba",
+   "count": 6
+  },
+  {
+   "key": "https://openalex.org/countries/GE",
+   "key_display_name": "Georgia",
+   "count": 6
+  },
+  {
+   "key": "https://openalex.org/countries/ML",
+   "key_display_name": "Mali",
+   "count": 6
+  },
+  {
+   "key": "https://openalex.org/countries/PY",
+   "key_display_name": "Paraguay",
+   "count": 6
+  },
+  {
+   "key": "https://openalex.org/countries/ZM",
+   "key_display_name": "Zambia",
+   "count": 6
+  },
+  {
+   "key": "https://openalex.org/countries/MW",
+   "key_display_name": "Malawi",
+   "count": 5
+  },
+  {
+   "key": "https://openalex.org/countries/BI",
+   "key_display_name": "Burundi",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/BM",
+   "key_display_name": "Bermuda",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/DO",
+   "key_display_name": "Dominican Rep.",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/FJ",
+   "key_display_name": "Fiji",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/GT",
+   "key_display_name": "Guatemala",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/GU",
+   "key_display_name": "Guam",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/LY",
+   "key_display_name": "Libya",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/PG",
+   "key_display_name": "Papua New Guinea",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/TL",
+   "key_display_name": "Timor-Leste",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/XK",
+   "key_display_name": "Kosovo",
+   "count": 4
+  },
+  {
+   "key": "https://openalex.org/countries/AO",
+   "key_display_name": "Angola",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/BO",
+   "key_display_name": "Bolivia",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/CG",
+   "key_display_name": "Congo",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/MM",
+   "key_display_name": "Myanmar",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/NC",
+   "key_display_name": "New Caledonia",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/SL",
+   "key_display_name": "Sierra Leone",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/SY",
+   "key_display_name": "Syria",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/VE",
+   "key_display_name": "Venezuela",
+   "count": 3
+  },
+  {
+   "key": "https://openalex.org/countries/CF",
+   "key_display_name": "Central African Republic",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/GF",
+   "key_display_name": "French Guiana",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/GL",
+   "key_display_name": "Greenland",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/KH",
+   "key_display_name": "Cambodia",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/KP",
+   "key_display_name": "North Korea",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/MQ",
+   "key_display_name": "Martinique",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/MR",
+   "key_display_name": "Mauritania",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/MU",
+   "key_display_name": "Mauritius",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/SO",
+   "key_display_name": "Somalia",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/TJ",
+   "key_display_name": "Tajikistan",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/TT",
+   "key_display_name": "Trinidad & Tobago",
+   "count": 2
+  },
+  {
+   "key": "https://openalex.org/countries/BB",
+   "key_display_name": "Barbados",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/BT",
+   "key_display_name": "Bhutan",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/BZ",
+   "key_display_name": "Belize",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/DJ",
+   "key_display_name": "Djibouti",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/ER",
+   "key_display_name": "Eritrea",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/GA",
+   "key_display_name": "Gabon",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/GM",
+   "key_display_name": "Gambia",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/GP",
+   "key_display_name": "Guadeloupe",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/KM",
+   "key_display_name": "Comoros",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/LA",
+   "key_display_name": "Laos",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/MC",
+   "key_display_name": "Monaco",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/ME",
+   "key_display_name": "Montenegro",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/MS",
+   "key_display_name": "Montserrat",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/NE",
+   "key_display_name": "Niger",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/NI",
+   "key_display_name": "Nicaragua",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/PF",
+   "key_display_name": "French Polynesia",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/TD",
+   "key_display_name": "Chad",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/TG",
+   "key_display_name": "Togo",
+   "count": 1
+  },
+  {
+   "key": "https://openalex.org/countries/VI",
+   "key_display_name": "US Virgin Islands",
+   "count": 1
+  }
+ ]
+}

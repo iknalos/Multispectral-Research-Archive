@@ -1,0 +1,19 @@
+[
+ {
+  "date": "2026-11-25",
+  "added": 119562,
+  "total": 119562,
+  "openalex": 6,
+  "openalex_search": 367,
+  "arxiv": 70,
+  "europepmc": 8,
+  "crossref": 41,
+  "openalex_gapfill": 0,
+  "institutions": 500,
+  "_openalex_spent_usd": 0.0085,
+  "_openalex_remaining_usd": 0.0915,
+  "_gapfill_progress": null,
+  "_added_this_run": 119562,
+  "_run_secs": 1163
+ }
+]

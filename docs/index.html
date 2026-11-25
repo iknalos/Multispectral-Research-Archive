@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multispectral Research Archive</title>
+<meta name="description" content="A daily-updated archive of multispectral and hyperspectral imaging research, organised by application area, with the labs doing the work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%236d28d9'/%3E%3Cstop offset='.35' stop-color='%232563eb'/%3E%3Cstop offset='.6' stop-color='%2316a34a'/%3E%3Cstop offset='.8' stop-color='%23eab308'/%3E%3Cstop offset='1' stop-color='%23dc2626'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='3' y='5' width='26' height='22' rx='5' fill='url(%23g)'/%3E%3Cpath d='M9 21V11l7 6 7-6v10' stroke='white' stroke-width='2.6' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('msa_theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-text"><b>Multispectral</b> Research Archive</span>
+    </a>
+    <form class="gsearch" id="gsearch" role="search">
+      <input id="gq" type="search" placeholder="Search all papers: title, author, journal" autocomplete="off" aria-label="Search all papers">
+      <button type="submit" class="gbtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.6 10.8l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><span>Search</span>
+      </button>
+    </form>
+    <button class="icon-btn" id="themeBtn" title="Switch light / dark" aria-label="Switch light or dark theme">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </button>
+  </div>
+  <nav class="nav" id="nav">
+    <a href="#/" data-r="home">Overview</a>
+    <a href="#/areas" data-r="areas">Areas</a>
+    <a href="#/new" data-r="new">What's new</a>
+    <a href="#/evidence" data-r="evidence">RGB vs spectral</a>
+    <a href="#/labs" data-r="labs">Labs</a>
+    <a href="#/instruments" data-r="instruments">Cameras</a>
+    <a href="#/tests" data-r="tests">My test list <span class="pill" id="testCount"></span></a>
+    <a href="#/about" data-r="about">About</a>
+  </nav>
+  <div class="spectrum" aria-hidden="true"></div>
+</header>
+<main id="app" class="wrap"><div class="loading">Loading archive…</div></main>
+<footer class="foot wrap">
+  <div id="footInfo"></div>
+  <div>Data: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>, <a href="https://arxiv.org" target="_blank" rel="noopener">arXiv</a>, <a href="https://europepmc.org" target="_blank" rel="noopener">Europe PMC</a>, <a href="https://www.crossref.org" target="_blank" rel="noopener">Crossref</a>. Areas are tagged automatically from titles and abstracts and can be wrong.</div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

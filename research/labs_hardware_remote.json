@@ -1,0 +1,1768 @@
+[
+ {
+  "name": "Spectral Imaging Laboratory (HSILab)",
+  "institution": "University of Jyväskylä",
+  "department": "Faculty of Information Technology",
+  "country": "FI",
+  "country_name": "Finland",
+  "city": "Jyväskylä",
+  "lat": 62.2426,
+  "lng": 25.7473,
+  "pis": [
+   "Ilkka Pölönen",
+   "Anna-Maria Raita-Hakola"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "calibration",
+   "dl-classification",
+   "skin-wounds",
+   "forestry",
+   "uav",
+   "disaster",
+   "space"
+  ],
+  "focus": "Combines hyperspectral imaging with modelling, simulation and machine learning, with applications in remote sensing, medicine (wounds, skin and breast cancer), pharmaceutical and food quality, forensics and art. The lab works closely with VTT Fabry-Perot interferometer (FPI) imagers and has built its own line-scan camera.",
+  "current_work": [
+   {
+    "what": "Close-range active hyperspectral imaging using a VTT tunable light source built on a piezo-actuated Fabry-Perot interferometer (450-850 nm) instead of a filter on the camera",
+    "year": 2026,
+    "evidence_url": "https://jyx.jyu.fi/jyx/Record/jyx_123456789_110778"
+   },
+   {
+    "what": "Lifetime performance study of a piezo-tunable Fabry-Perot hyperspectral imager used for nine years in a hospital, checking calibration drift",
+    "year": 2025,
+    "evidence_url": "https://cris.vtt.fi/en/publications/lifetime-performance-analysis-of-a-hyperspectral-imager-based-on-/"
+   },
+   {
+    "what": "Projects listed on the lab page: FireMan (drone-based wildfire management), ML4DRONE (drone hyperspectral analysis of forest vegetation), Smart-HSI (hyperspectral instruments for Earth and planetary observation)",
+    "year": 2026,
+    "evidence_url": "https://www.jyu.fi/en/spectral-imaging-laboratory"
+   }
+  ],
+  "hardware": [
+   "Specim IQ",
+   "Specim FX10",
+   "Specim FX17",
+   "Specim SWIR (1000-2500 nm)",
+   "VTT FPI cameras 'Luigi' and 'Pamela' (400-950 nm, framing)",
+   "VTT FPI prototype",
+   "self-built line-scan hyperspectral imager (400-950 nm)",
+   "machine-vision cameras with filters"
+  ],
+  "close_range": true,
+  "url": "https://www.jyu.fi/en/spectral-imaging-laboratory",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Active Hyperspectral Imaging with a Fabry-Pérot Interferometer-Based Tunable Light Source",
+   "year": 2026,
+   "url": "https://doi.org/10.1007/s11220-026-00788-6"
+  },
+  "idea_for_vis_nir_camera": "Pair the snapshot camera with a set of narrowband LEDs switched in sequence (active illumination) and compare the recovered reflectance against the passive filter-array bands on the same samples."
+ },
+ {
+  "name": "Microspectrometers and hyperspectral imaging (Fabry-Perot interferometer technology)",
+  "institution": "VTT Technical Research Centre of Finland",
+  "department": "",
+  "country": "FI",
+  "country_name": "Finland",
+  "city": "Espoo",
+  "lat": 60.1841,
+  "lng": 24.8301,
+  "pis": [
+   "Teemu Kääriäinen",
+   "Alexander Kokka"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "calibration",
+   "space",
+   "uav",
+   "industrial"
+  ],
+  "focus": "Develops software-programmable tunable Fabry-Perot filters (piezo-actuated and MEMS) and builds snapshot and pushbroom hyperspectral imagers, including instruments for nanosatellites, drones and industry. Spin-offs include Specim and Kuva Space.",
+  "current_work": [
+   {
+    "what": "Lifetime performance analysis of a piezo-tunable Fabry-Perot hyperspectral imager after nine years of hospital use (with University of Jyväskylä)",
+    "year": 2025,
+    "evidence_url": "https://cris.vtt.fi/en/publications/lifetime-performance-analysis-of-a-hyperspectral-imager-based-on-/"
+   },
+   {
+    "what": "Tunable light source based on a piezo-actuated Fabry-Perot interferometer (450-850 nm) for active close-range hyperspectral imaging",
+    "year": 2026,
+    "evidence_url": "https://jyx.jyu.fi/jyx/Record/jyx_123456789_110778"
+   }
+  ],
+  "hardware": [
+   "piezo-actuated tunable Fabry-Perot interferometer filters",
+   "MEMS Fabry-Perot interferometers",
+   "programmable hyperspectral cameras (snapshot and pushbroom)",
+   "open-source Python camera interface"
+  ],
+  "close_range": false,
+  "url": "https://www.vttresearch.com/en/ourservices/hyperspectral-imaging",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Lifetime Performance Analysis of a Hyperspectral Imager Based on a Piezoelectrically Tunable Fabry-Perot Interferometer",
+   "year": 2025,
+   "url": "https://doi.org/10.1007/s11220-025-00628-z"
+  },
+  "idea_for_vis_nir_camera": "Image the same white and grey reference tiles every month under a fixed lamp and log per-band drift, as VTT and Jyväskylä did for their Fabry-Perot imager, to show funders the camera's long-term stability."
+ },
+ {
+  "name": "Computational Spectral Imaging group",
+  "institution": "University of Eastern Finland",
+  "department": "School of Computing and Department of Physics and Mathematics (Center for Photonics Sciences)",
+  "country": "FI",
+  "country_name": "Finland",
+  "city": "Joensuu",
+  "lat": 62.601,
+  "lng": 29.7636,
+  "pis": [
+   "Markku Hauta-Kasari"
+  ],
+  "areas": [
+   "color",
+   "calibration",
+   "datasets",
+   "environment",
+   "heritage",
+   "medical-other",
+   "eye"
+  ],
+  "focus": "Spectrum-based colour research and new methods for measuring and analysing spectral data since the mid-1980s. Publishes open spectral image databases (oral and dental tissue, Nordic sawn timber, eye video, textures, religious icons).",
+  "current_work": [
+   {
+    "what": "Deep learning to optimise the illumination spectrum for classifying moss species",
+    "year": 2025,
+    "evidence_url": "https://sites.uef.fi/spectral/publications/"
+   },
+   {
+    "what": "Hyperspectral imaging to identify irregular-shaped (including black) microplastics in water",
+    "year": 2024,
+    "evidence_url": "https://sites.uef.fi/spectral/publications/"
+   },
+   {
+    "what": "BioColour Library / BioColorant Database of natural colourant spectra",
+    "year": 2025,
+    "evidence_url": "https://sites.uef.fi/spectral/publications/"
+   }
+  ],
+  "hardware": [
+   "spectral camera imaging systems",
+   "spectrophotometers",
+   "spectroradiometers",
+   "calibrated light sources"
+  ],
+  "close_range": true,
+  "url": "https://sites.uef.fi/spectral/people/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Lighting spectrum optimization with deep learning for moss species classification",
+   "year": 2025,
+   "url": "https://doi.org/10.1109/ACCESS.2025.3532760"
+  },
+  "idea_for_vis_nir_camera": "Test which LED illumination spectrum maximises class separation for one sample set (for example oils or plant leaves) by imaging under several lamps and choosing the light that gives the best accuracy."
+ },
+ {
+  "name": "Norwegian Colour and Visual Computing Laboratory (Colourlab)",
+  "institution": "Norwegian University of Science and Technology (NTNU)",
+  "department": "Department of Computer Science",
+  "country": "NO",
+  "country_name": "Norway",
+  "city": "Gjøvik",
+  "lat": 60.7957,
+  "lng": 10.6916,
+  "pis": [
+   "Jon Yngve Hardeberg"
+  ],
+  "areas": [
+   "color",
+   "snapshot-hw",
+   "rgb-to-spectral",
+   "heritage",
+   "fruit-veg",
+   "denoise-sr",
+   "datasets"
+  ],
+  "focus": "Colour imaging research covering spectral imaging, spectral filter array (SFA) cameras, colour management, material appearance, cultural heritage and medical imaging.",
+  "current_work": [
+   {
+    "what": "Experimental comparison of spectral reconstruction methods for multispectral camera systems",
+    "year": 2026,
+    "evidence_url": "https://www.ntnu.edu/employees/jon.hardeberg"
+   },
+   {
+    "what": "Deep joint demosaicking and super-resolution for spectral filter array images",
+    "year": 2025,
+    "evidence_url": "https://www.ntnu.edu/employees/jon.hardeberg"
+   },
+   {
+    "what": "Apple bruise detection with hyperspectral imaging",
+    "year": 2025,
+    "evidence_url": "https://www.ntnu.edu/employees/jon.hardeberg"
+   },
+   {
+    "what": "Raw spectral filter array images used directly for scene recognition",
+    "year": 2024,
+    "evidence_url": "https://www.ntnu.edu/employees/jon.hardeberg"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.ntnu.edu/employees/jon.hardeberg",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "An Experimental Comparative Analysis of Spectral Reconstruction Methods for Multispectral Camera Systems",
+   "year": 2026,
+   "url": "https://doi.org/10.2352/J.ImagingSci.Technol.2026.70.2.020402"
+  },
+  "idea_for_vis_nir_camera": "Train a classifier on raw, un-demosaiced mosaic frames and compare its accuracy with the same classifier on demosaiced cubes, following Colourlab's raw SFA scene-recognition study."
+ },
+ {
+  "name": "Spectral imaging in the CoReS team, ImViA laboratory",
+  "institution": "Université Bourgogne Europe",
+  "department": "Laboratoire ImViA (UR 7535)",
+  "country": "FR",
+  "country_name": "France",
+  "city": "Dijon",
+  "lat": 47.322,
+  "lng": 5.0415,
+  "pis": [
+   "Jean-Baptiste Thomas"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "denoise-sr",
+   "color",
+   "agri-crops",
+   "computational"
+  ],
+  "focus": "Spectral filter array (SFA) and colour-polarisation filter array cameras: demosaicking, super-resolution, quality and standardisation of snapshot spectral imaging, plus colour vision deficiency and image quality work.",
+  "current_work": [
+   {
+    "what": "Review of trends in snapshot spectral imaging systems, processing and quality (with Pierre-Jean Lapray, IRIMAS Mulhouse)",
+    "year": 2025,
+    "evidence_url": "https://imvia.ube.fr/?p=279"
+   },
+   {
+    "what": "Deep joint demosaicking and super-resolution for spectral filter array images",
+    "year": 2025,
+    "evidence_url": "https://imvia.ube.fr/?p=279"
+   },
+   {
+    "what": "3D inverse-designed spectral routers for hyperspectral imaging",
+    "year": 2026,
+    "evidence_url": "https://imvia.ube.fr/?p=279"
+   },
+   {
+    "what": "Detecting grapevine fanleaf degeneration from spectral reflectance measurements",
+    "year": 2026,
+    "evidence_url": "https://imvia.ube.fr/?p=279"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://imvia.ube.fr/?p=279",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Trends in Snapshot Spectral Imaging: Systems, Processing, and Quality",
+   "year": 2025,
+   "url": "https://hal.science/hal-05456582v1"
+  },
+  "idea_for_vis_nir_camera": "Report the camera's SFA quality the way the Thomas-Lapray review recommends (spectral sensitivities, crosstalk, demosaicking error on a reference scene) so funders can compare it with other snapshot cameras."
+ },
+ {
+  "name": "imec hyperspectral imaging (on-chip spectral imaging programme)",
+  "institution": "imec",
+  "department": "",
+  "country": "BE",
+  "country_name": "Belgium",
+  "city": "Leuven",
+  "lat": 50.8798,
+  "lng": 4.7005,
+  "pis": [
+   "Wouter Charle"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "space",
+   "surgery",
+   "industrial",
+   "recycling"
+  ],
+  "focus": "Deposits thin-film interference filters directly on CMOS image sensor pixels at wafer level, giving snapshot mosaic sensors (per-pixel filters) and line-scan sensors (striped filters). Supplies sensors, cameras and evaluation kits and is extending the filters to InGaAs and MCT detectors for SWIR.",
+  "current_work": [
+   {
+    "what": "Hyperspectral sensor on the IPERLITE in-orbit demonstration: 154 narrowband filters on a 4096 x 3076 CMOS detector, 470-900 nm, down to 5 nm resolution, with TDI",
+    "year": 2025,
+    "evidence_url": "https://www.imec-int.com/en/articles/orbital-precision-imec-hyperspectral-sensor-aboard-newly-launched-earth-observation"
+   },
+   {
+    "what": "Webinar on commoditising on-chip spectral imaging: snapshot mosaic and line-scan sensors for surgery, eye exams, food inspection and small satellites",
+    "year": 2025,
+    "evidence_url": "https://www.imec-int.com/en/events/webinar-chip-spectral-imaging-new-developments-toward-commoditizing-spectral-imaging"
+   }
+  ],
+  "hardware": [
+   "snapshot mosaic sensors on CMOSIS CMV2000",
+   "line-scan sensors (150+ bands, 470-900 nm)",
+   "96-band line-scan sensor",
+   "HSI STUDIO software",
+   "evaluation kits"
+  ],
+  "close_range": false,
+  "url": "https://www.imec-int.com/en/hyperspectral-imaging",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Orbital precision: imec hyperspectral sensor aboard newly launched Earth observation satellite (IPERLITE article)",
+   "year": 2025,
+   "url": "https://www.imec-int.com/en/articles/orbital-precision-imec-hyperspectral-sensor-aboard-newly-launched-earth-observation"
+  },
+  "idea_for_vis_nir_camera": "Benchmark the camera against published specs of imec 4x4 / 5x5 mosaic sensors (band centres, FWHM, crosstalk, frame rate) on the same reflectance targets, a comparison funders and buyers recognise."
+ },
+ {
+  "name": "Visual Computing Laboratory (VCLAB)",
+  "institution": "KAIST",
+  "department": "School of Computing",
+  "country": "KR",
+  "country_name": "South Korea",
+  "city": "Daejeon",
+  "lat": 36.3721,
+  "lng": 127.3604,
+  "pis": [
+   "Min H. Kim"
+  ],
+  "areas": [
+   "computational",
+   "datasets",
+   "color",
+   "snapshot-hw"
+  ],
+  "focus": "Computational imaging and graphics, including hyperspectral and polarimetric capture of materials, diffraction-based design of colour reflectance, and spectral appearance measurement.",
+  "current_work": [
+   {
+    "what": "Hyperspectral polarimetric BRDF dataset of real-world materials, 68 bands from 414 to 950 nm, using single-shot hyperspectral imaging and visible-to-NIR ellipsometry (with POSTECH)",
+    "year": 2025,
+    "evidence_url": "https://yunseong0518.github.io/projects/hpBRDF/"
+   },
+   {
+    "what": "Designing and fabricating colour BRDFs with differentiable wave optics",
+    "year": 2025,
+    "evidence_url": "http://vclab.kaist.ac.kr/publications.html"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "http://vclab.kaist.ac.kr/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hyperspectral Polarimetric BRDFs of Real-world Materials",
+   "year": 2025,
+   "url": "https://yunseong0518.github.io/projects/hpBRDF/"
+  },
+  "idea_for_vis_nir_camera": "Add a rotating linear polariser in front of the lens and record each band at several polariser angles to separate surface gloss from body colour on glossy samples."
+ },
+ {
+  "name": "Colour and Imaging Lab",
+  "institution": "University of East Anglia",
+  "department": "School of Computing Sciences",
+  "country": "GB",
+  "country_name": "United Kingdom",
+  "city": "Norwich",
+  "lat": 52.6219,
+  "lng": 1.2392,
+  "pis": [
+   "Graham Finlayson",
+   "Michal Mackiewicz"
+  ],
+  "areas": [
+   "rgb-to-spectral",
+   "color",
+   "calibration",
+   "agri-crops"
+  ],
+  "focus": "Colour science for cameras: spectral recovery from RGB, camera characterisation, colour correction, illuminant estimation and colorimetric capture with ordinary or smartphone cameras, plus camera filter and lighting design.",
+  "current_work": [
+   {
+    "what": "Matrix-R theory: a simple generic method to improve RGB-guided spectral recovery algorithms",
+    "year": 2025,
+    "evidence_url": "https://ueaeprints.uea.ac.uk/view/creators/graham.html"
+   },
+   {
+    "what": "Analytic autocorrelation model for piecewise-functional reflectance spectra, used for camera characterisation",
+    "year": 2026,
+    "evidence_url": "https://ueaeprints.uea.ac.uk/view/creators/graham.html"
+   },
+   {
+    "what": "Colour calibration for agricultural imaging: a pilot study",
+    "year": 2026,
+    "evidence_url": "https://ueaeprints.uea.ac.uk/view/creators/graham.html"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.uea.ac.uk/groups-and-centres/colour-and-imaging/sensing",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Matrix-R Theory: A Simple Generic Method to Improve RGB-Guided Spectral Recovery Algorithms",
+   "year": 2025,
+   "url": "https://ueaeprints.uea.ac.uk/id/eprint/102353/"
+  },
+  "idea_for_vis_nir_camera": "Use the measured band sensitivities to compute an exact colorimetric (XYZ) correction for the camera and report colour error on a ColorChecker before and after, separating real spectral gain from colour-correction gain."
+ },
+ {
+  "name": "Computational Imaging and Sensing (CIS) Lab (Bian Lab)",
+  "institution": "Beijing Institute of Technology",
+  "department": "",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Beijing",
+  "lat": 39.9601,
+  "lng": 116.3174,
+  "pis": [
+   "Liheng Bian"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "computational",
+   "denoise-sr",
+   "medical-other"
+  ],
+  "focus": "Multi-dimensional computational imaging (spectrum, phase), high-speed imaging and image-free sensing, including on-chip broadband hyperspectral image sensors, metasurface spectral encoders and multispectral demosaicing.",
+  "current_work": [
+   {
+    "what": "Broadband hyperspectral image sensor with high spatio-temporal resolution (Nature 2024)",
+    "year": 2024,
+    "evidence_url": "https://bianlab.github.io/publications.html"
+   },
+   {
+    "what": "Hypervision: on-chip hyperspectral microsystem for online video-rate computational imaging (Science 2026)",
+    "year": 2026,
+    "evidence_url": "https://bianlab.github.io/publications.html"
+   },
+   {
+    "what": "Global low-rank optimisation for multispectral demosaicing",
+    "year": 2025,
+    "evidence_url": "https://bianlab.github.io/publications.html"
+   },
+   {
+    "what": "Hyperspectral mining for bacterial detection",
+    "year": 2025,
+    "evidence_url": "https://bianlab.github.io/publications.html"
+   }
+  ],
+  "hardware": [
+   "on-chip broadband hyperspectral image sensor",
+   "line-scan imaging spectrometer plus RGB camera (SpectraTrack)",
+   "near-infrared metasurface snapshot encoder"
+  ],
+  "close_range": true,
+  "url": "https://bianlab.github.io",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "SpectraTrack: megapixel, hundred-fps, and thousand-channel hyperspectral imaging",
+   "year": 2024,
+   "url": "https://doi.org/10.1038/s41467-024-53747-8"
+  },
+  "idea_for_vis_nir_camera": "Pair the snapshot camera with a co-registered RGB camera and use the RGB stream to estimate motion, so the multispectral video stays sharp on moving samples, a lighter version of the SpectraTrack idea."
+ },
+ {
+  "name": "Princeton Computational Imaging Lab",
+  "institution": "Princeton University",
+  "department": "Department of Computer Science",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Princeton",
+  "lat": 40.3431,
+  "lng": -74.6551,
+  "pis": [
+   "Felix Heide"
+  ],
+  "areas": [
+   "computational",
+   "snapshot-hw",
+   "driving"
+  ],
+  "focus": "Co-design of optics, sensors and neural reconstruction, including learned diffractive and meta-optics for compact snapshot hyperspectral cameras.",
+  "current_work": [
+   {
+    "what": "Learned multi-aperture colour-coded diffractive optics for snapshot hyperspectral imaging: a lens array with per-aperture colour filters on a monochrome sensor, up to 31 bands in 429-700 nm",
+    "year": 2024,
+    "evidence_url": "https://light.princeton.edu/array-hsi"
+   },
+   {
+    "what": "Metasurface optics designed with machine learning for compact cameras and optical image classification (with University of Washington)",
+    "year": 2025,
+    "evidence_url": "https://www.cs.princeton.edu/news/new-way-seeing-new-way-computing"
+   }
+  ],
+  "hardware": [
+   "diffractive lens array with per-aperture colour filters on a monochrome sensor (prototype)"
+  ],
+  "close_range": false,
+  "url": "https://light.princeton.edu/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Learned Multi-aperture Color-coded Optics for Snapshot Hyperspectral Imaging",
+   "year": 2024,
+   "url": "https://light.princeton.edu/array-hsi"
+  },
+  "idea_for_vis_nir_camera": "Compare reconstruction quality of the native filter-array bands with a learned spectral reconstruction network trained on the camera's own calibrated sensitivities, as in the ArrayHSI work."
+ },
+ {
+  "name": "High Dimensional Signal Processing Research Group (HDSP)",
+  "institution": "Universidad Industrial de Santander",
+  "department": "School of Systems Engineering and Informatics",
+  "country": "CO",
+  "country_name": "Colombia",
+  "city": "Bucaramanga",
+  "lat": 7.1254,
+  "lng": -73.1198,
+  "pis": [
+   "Henry Arguello"
+  ],
+  "areas": [
+   "computational",
+   "band-selection",
+   "rgb-to-spectral",
+   "agri-crops",
+   "fusion",
+   "lowcost"
+  ],
+  "focus": "Compressive and computational spectral imaging (coded apertures, diffractive optical elements, single-pixel spectral imaging), end-to-end optics design, learned band selection and agricultural uses such as cocoa and citrus.",
+  "current_work": [
+   {
+    "what": "Compressive spectral video using dynamic spatial-spectral-temporal windowed coding",
+    "year": 2026,
+    "evidence_url": "https://hdspgroup.github.io/publications"
+   },
+   {
+    "what": "Optical implementation of learned spectral band selection for material classification",
+    "year": 2025,
+    "evidence_url": "https://hdspgroup.github.io/publications"
+   },
+   {
+    "what": "Deep Gaussian optical bandpass filter design for cocoa bean fermentation index estimation",
+    "year": 2025,
+    "evidence_url": "https://hdspgroup.github.io/publications"
+   },
+   {
+    "what": "Low-cost optoelectronic system for IR spectral acquisition based on band selection",
+    "year": 2024,
+    "evidence_url": "https://hdspgroup.github.io/publications"
+   }
+  ],
+  "hardware": [
+   "coded-aperture spectral imagers",
+   "diffractive optical element (DOE) systems",
+   "single-pixel spectral imagers",
+   "pushbroom NIR system for citrus"
+  ],
+  "close_range": true,
+  "url": "https://hdspgroup.github.io/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Deep jointly optical spectral band selection and classification learning",
+   "year": 2024,
+   "url": "https://doi.org/10.1364/ao.523199"
+  },
+  "idea_for_vis_nir_camera": "Run a learned band-selection network on the camera's bands for one classification task and test whether 3-4 selected bands keep accuracy, which points to a cheaper fixed-filter product."
+ },
+ {
+  "name": "Color Imaging Lab (Color & Spectral Imaging Lab)",
+  "institution": "University of Granada",
+  "department": "Department of Optics, Faculty of Science",
+  "country": "ES",
+  "country_name": "Spain",
+  "city": "Granada",
+  "lat": 37.1773,
+  "lng": -3.5986,
+  "pis": [
+   "Javier Hernández-Andrés",
+   "Eva Valero"
+  ],
+  "areas": [
+   "color",
+   "heritage",
+   "datasets",
+   "calibration",
+   "fruit-veg",
+   "rgb-to-spectral"
+  ],
+  "focus": "Colour and spectral imaging (multispectral and hyperspectral), spectral estimation, daylight and skylight spectra, colour vision deficiency, and applications in heritage documents, food and biomedicine. Publishes the UGR hyperspectral and Granada daylight databases.",
+  "current_work": [
+   {
+    "what": "HYPERDOC: hyperspectral dataset of historical documents, 400-1700 nm",
+    "year": 2025,
+    "evidence_url": "https://www.ugr.es/local/javierha"
+   },
+   {
+    "what": "Method to adapt standard daylight spectral power distributions to geographic, seasonal and time-of-day variation",
+    "year": 2025,
+    "evidence_url": "https://www.ugr.es/local/javierha"
+   },
+   {
+    "what": "Pepper ripeness (firmness) classification from VIS-NIR hyperspectral reflectance with a cooperative in Almería, selecting the most useful bands",
+    "year": 2024,
+    "evidence_url": "https://www.ugr.es/en/about/news/method-classifying-ripeness-peppers-using-hyperspectral-imaging"
+   }
+  ],
+  "hardware": [
+   "hyperspectral cameras (visible, UV and near-IR)",
+   "multispectral cameras"
+  ],
+  "close_range": true,
+  "url": "https://www.ugr.es/local/javierha",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "HYPERDOC: hyperspectral image dataset of historical documents (Scientific Data)",
+   "year": 2025,
+   "url": "https://doi.org/10.1038/s41597-025-05599-0"
+  },
+  "idea_for_vis_nir_camera": "Repeat the Granada pepper-ripeness test on any fruit with a simulated conveyor belt, reporting which of the camera's bands drive the classification."
+ },
+ {
+  "name": "Computational Imaging and Vision Laboratory",
+  "institution": "National Institute of Informatics (NII)",
+  "department": "Content Science Research Division",
+  "country": "JP",
+  "country_name": "Japan",
+  "city": "Tokyo",
+  "lat": 35.6929,
+  "lng": 139.7577,
+  "pis": [
+   "Imari Sato"
+  ],
+  "areas": [
+   "computational",
+   "calibration",
+   "color"
+  ],
+  "focus": "Physics-based computer vision and computational imaging, including hyperspectral imaging, reflectance analysis and active spectral illumination.",
+  "current_work": [
+   {
+    "what": "Spatio-spectral pattern illumination (dispersive projector) to separate direct and indirect light per wavelength from a single hyperspectral image",
+    "year": 2025,
+    "evidence_url": "https://mlanthology.org/iccv/2025/ishihara2025iccv-spatiospectral"
+   }
+  ],
+  "hardware": [
+   "dispersive spatio-spectral pattern projector"
+  ],
+  "close_range": true,
+  "url": "https://research.nii.ac.jp/pbv/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Spatio-Spectral Pattern Illumination for Direct and Indirect Separation from a Single Hyperspectral Image",
+   "year": 2025,
+   "url": "https://mlanthology.org/iccv/2025/ishihara2025iccv-spatiospectral"
+  },
+  "idea_for_vis_nir_camera": "Project a high-frequency stripe pattern onto translucent samples (fruit, skin, oils) and separate surface reflection from subsurface scattering in each band."
+ },
+ {
+  "name": "Lu Fang research group (luvision)",
+  "institution": "Tsinghua University",
+  "department": "Department of Electronic Engineering",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Beijing",
+  "lat": 40.0,
+  "lng": 116.3264,
+  "pis": [
+   "Lu Fang"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "computational",
+   "space"
+  ],
+  "focus": "Joint design of optics, electronics and algorithms for computational imaging and photonic computing, including a reconfigurable lithium niobate snapshot spectral imaging chip.",
+  "current_work": [
+   {
+    "what": "RAFAEL: integrated lithium niobate photonics for sub-angstrom snapshot spectroscopy with random interference masks, visible to near-infrared",
+    "year": 2025,
+    "evidence_url": "https://www.tsinghua.edu.cn/en/info/1418/14589.htm"
+   }
+  ],
+  "hardware": [
+   "RAFAEL lithium niobate snapshot spectral chip"
+  ],
+  "close_range": false,
+  "url": "http://www.luvision.net/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Integrated lithium niobate photonics for sub-ångström snapshot spectroscopy",
+   "year": 2025,
+   "url": "https://www.nature.com/articles/s41586-025-09591-x"
+  },
+  "idea_for_vis_nir_camera": "Measure how many effectively independent spectral channels the camera really has (rank of the sensitivity matrix under noise), the same question computational spectral chips are judged on."
+ },
+ {
+  "name": "Guo Lab (computational imaging)",
+  "institution": "Purdue University",
+  "department": "Elmore Family School of Electrical and Computer Engineering",
+  "country": "US",
+  "country_name": "United States",
+  "city": "West Lafayette",
+  "lat": 40.4237,
+  "lng": -86.9212,
+  "pis": [
+   "Qi Guo"
+  ],
+  "areas": [
+   "computational",
+   "snapshot-hw"
+  ],
+  "focus": "Co-design of optics, electronics and signal processing for small, efficient visual sensors, including metasurface cameras that capture hyperspectral plus HDR or polarisation in one snapshot.",
+  "current_work": [
+   {
+    "what": "MetaH2: snapshot metasurface HDR hyperspectral camera using CTIS-style projections, 600-700 nm prototype at 10 nm resolution",
+    "year": 2025,
+    "evidence_url": "https://arxiv.org/abs/2507.08282"
+   },
+   {
+    "what": "MetaSpectra+: compact broadband metasurface-refractive camera for snapshot hyperspectral plus HDR or polarisation imaging across most of the visible range",
+    "year": 2026,
+    "evidence_url": "https://arxiv.org/abs/2603.09116"
+   }
+  ],
+  "hardware": [
+   "metasurface optical elements on monochrome sensors (prototypes)"
+  ],
+  "close_range": false,
+  "url": "http://www.qiguo.org/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2603.09116"
+  },
+  "idea_for_vis_nir_camera": "Capture each scene at two or three exposures and fuse them per band, then show how dynamic range affects spectral accuracy on shiny or dark samples."
+ },
+ {
+  "name": "Hyperspectral Computing Laboratory (HyperComp)",
+  "institution": "University of Extremadura",
+  "department": "Department of Technology of Computers and Communications, Escuela Politécnica de Cáceres",
+  "country": "ES",
+  "country_name": "Spain",
+  "city": "Cáceres",
+  "lat": 39.4753,
+  "lng": -6.3724,
+  "pis": [
+   "Antonio Plaza"
+  ],
+  "areas": [
+   "dl-classification",
+   "unmixing",
+   "fusion",
+   "landcover",
+   "defense",
+   "datasets"
+  ],
+  "focus": "Hyperspectral image analysis for remote sensing: classification, spectral unmixing, anomaly and change detection, data fusion with LiDAR, foundation models and high-performance implementations.",
+  "current_work": [
+   {
+    "what": "Hyperspectral imaging primer for Nature Reviews Methods Primers (physics, sensors, calibration, analysis, applications), with Hong, Chanussot, Benediktsson and others",
+    "year": 2026,
+    "evidence_url": "https://arxiv.org/abs/2508.08107"
+   },
+   {
+    "what": "Mamba (state space) networks for hyperspectral classification and cross-scene domain adaptation",
+    "year": 2026,
+    "evidence_url": "https://sites.google.com/view/antonioplaza"
+   },
+   {
+    "what": "Self-supervised vision transformer for hyperspectral unmixing (SRVIT) and anomaly detection methods",
+    "year": 2025,
+    "evidence_url": "https://sites.google.com/view/antonioplaza"
+   },
+   {
+    "what": "SpectralGPT spectral remote sensing foundation model",
+    "year": 2024,
+    "evidence_url": "https://sites.google.com/view/antonioplaza"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://sites.google.com/view/antonioplaza",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "SpectralGPT: Spectral Remote Sensing Foundation Model",
+   "year": 2024,
+   "url": "https://ieeexplore.ieee.org/document/10490262"
+  },
+  "idea_for_vis_nir_camera": "Apply an open pretrained spectral foundation model (for example SpectralGPT-style weights) to the camera's band set and test whether a small labelled set fine-tunes it better than training from scratch."
+ },
+ {
+  "name": "Remote sensing and hyperspectral imaging in the Thoth team (Inria)",
+  "institution": "Inria Centre at Université Grenoble Alpes",
+  "department": "Thoth project-team (with Grenoble INP)",
+  "country": "FR",
+  "country_name": "France",
+  "city": "Grenoble",
+  "lat": 45.1885,
+  "lng": 5.7245,
+  "pis": [
+   "Jocelyn Chanussot"
+  ],
+  "areas": [
+   "dl-classification",
+   "unmixing",
+   "fusion",
+   "landcover",
+   "datasets"
+  ],
+  "focus": "Machine learning for hyperspectral and multimodal remote sensing: foundation models, pansharpening, change detection, unmixing and multi-source image fusion.",
+  "current_work": [
+   {
+    "what": "SpectralEarth: large multitemporal EnMAP dataset (538,974 patches) for pretraining hyperspectral foundation models",
+    "year": 2025,
+    "evidence_url": "https://arxiv.org/abs/2408.08447"
+   },
+   {
+    "what": "Hyperspectral pansharpening and Kolmogorov-Arnold networks for hyperspectral change detection (team activity report)",
+    "year": 2025,
+    "evidence_url": "https://radar.inria.fr/report/2025/thoth/index.html"
+   },
+   {
+    "what": "Hyperspectral imaging primer (Nature Reviews Methods Primers)",
+    "year": 2026,
+    "evidence_url": "https://arxiv.org/abs/2508.08107"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://radar.inria.fr/report/2025/thoth/index.html",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "SpectralEarth: Training Hyperspectral Foundation Models at Scale",
+   "year": 2025,
+   "url": "https://doi.org/10.1109/JSTARS.2025.3581451"
+  },
+  "idea_for_vis_nir_camera": "Simulate the camera's bands from EnMAP or SpectralEarth spectra and check which land-cover or crop classes stay separable with only the camera's VIS-NIR bands."
+ },
+ {
+  "name": "Hyperspectral remote sensing image analysis (Du group)",
+  "institution": "Mississippi State University",
+  "department": "Department of Electrical and Computer Engineering",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Starkville",
+  "lat": 33.4504,
+  "lng": -88.8184,
+  "pis": [
+   "Qian (Jenny) Du"
+  ],
+  "areas": [
+   "dl-classification",
+   "band-selection",
+   "denoise-sr",
+   "defense",
+   "unmixing"
+  ],
+  "focus": "Hyperspectral image analysis: classification, dimensionality reduction and band selection, target and anomaly detection, denoising, tracking and cross-domain transfer.",
+  "current_work": [
+   {
+    "what": "Zero-shot hyperspectral classification with vision-language models (HZSCM) and unmixing-guided diffusion denoising (ULADiff)",
+    "year": 2025,
+    "evidence_url": "https://sites.google.com/view/qian-du-journal-papers"
+   },
+   {
+    "what": "Cross-domain zero-shot hyperspectral classification with Hilbert-Schmidt independence learning (with Xidian University)",
+    "year": 2026,
+    "evidence_url": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing/2026/09/hilbert-schmidt-independence-learning-cross-domain-zero-shot-hyperspectral-image-classification"
+   },
+   {
+    "what": "Unsupervised low-rank embedding for hyperspectral dimensionality reduction",
+    "year": 2026,
+    "evidence_url": "https://sites.google.com/view/qian-du-journal-papers"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.ece.msstate.edu/people/faculty/dr-jenny-q-du/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hilbert-Schmidt Independence Learning for Cross-Domain Zero-Shot Hyperspectral Image Classification",
+   "year": 2026,
+   "url": "https://ieeexplore.ieee.org/document/11677291/"
+  },
+  "idea_for_vis_nir_camera": "Train a classifier on data from one session or lighting and test it on another without new labels, measuring how much accuracy is lost and whether simple domain adaptation recovers it."
+ },
+ {
+  "name": "Key Laboratory of Intelligent Perception and Image Understanding (Ministry of Education)",
+  "institution": "Xidian University",
+  "department": "School of Artificial Intelligence",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Xi'an",
+  "lat": 34.1236,
+  "lng": 108.835,
+  "pis": [
+   "Licheng Jiao"
+  ],
+  "areas": [
+   "dl-classification",
+   "band-selection",
+   "landcover",
+   "fusion"
+  ],
+  "focus": "Deep learning and brain-inspired computation for image understanding, including hyperspectral, SAR and multimodal remote sensing classification and band selection.",
+  "current_work": [
+   {
+    "what": "S2Mamba: spatial-spectral state space model for hyperspectral land-cover classification (IEEE TGRS 2025)",
+    "year": 2025,
+    "evidence_url": "https://arxiv.org/abs/2404.18213"
+   },
+   {
+    "what": "Multi-teacher multi-objective meta-learning for zero-shot hyperspectral band selection",
+    "year": 2024,
+    "evidence_url": "https://arxiv.org/abs/2406.07949"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://faculty.xidian.edu.cn/JLC/en/index.htm",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "S2Mamba: A Spatial-spectral State Space Model for Hyperspectral Image Classification",
+   "year": 2025,
+   "url": "https://doi.org/10.1109/TGRS.2025.3530993"
+  },
+  "idea_for_vis_nir_camera": "Use a zero-shot band-selection method to rank the camera's bands on a new sample type without retraining, then check the ranking against a quick exhaustive test."
+ },
+ {
+  "name": "RSIDEA group (Intelligent Data Extraction, Analysis and Applications of Remote Sensing)",
+  "institution": "Wuhan University",
+  "department": "State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing (LIESMARS)",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Wuhan",
+  "lat": 30.5288,
+  "lng": 114.357,
+  "pis": [
+   "Yanfei Zhong",
+   "Liangpei Zhang"
+  ],
+  "areas": [
+   "dl-classification",
+   "unmixing",
+   "space",
+   "geology",
+   "uav",
+   "environment",
+   "datasets",
+   "landcover"
+  ],
+  "focus": "Hyperspectral and thermal-infrared hyperspectral remote sensing processing, UAV hyperspectral mapping, Mars mineral detection, gas plume detection and large land-cover benchmarks.",
+  "current_work": [
+   {
+    "what": "HyperImageNet: 26,084 airborne AVIRIS / AVIRIS-NG patches with 138 fine land-cover classes for hyperspectral classification",
+    "year": 2026,
+    "evidence_url": "http://rsidea.whu.edu.cn/2026-15.htm"
+   },
+   {
+    "what": "Review and experiments on hyperspectral mineral detection on Mars with CRISM data, from detection methods to fine mapping",
+    "year": 2024,
+    "evidence_url": "https://rsidea.whu.edu.cn/Martian_mineral_detection.htm"
+   },
+   {
+    "what": "Surface temperature and emissivity retrieval from airborne long-wave infrared hyperspectral imagery; gas plume detection in thermal infrared multispectral video",
+    "year": 2026,
+    "evidence_url": "http://rsidea.whu.edu.cn/"
+   }
+  ],
+  "hardware": [
+   "UAV hyperspectral, visible and thermal infrared systems",
+   "video hyperspectral and thermal infrared hyperspectral imagers"
+  ],
+  "close_range": false,
+  "url": "http://rsidea.whu.edu.cn/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Mineral detection based on hyperspectral remote sensing imagery on Mars: From detection methods to fine mapping",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.isprsjprs.2024.09.020"
+  },
+  "idea_for_vis_nir_camera": "Image a set of mineral and rock samples and test whether VIS-NIR iron-oxide features (around 450-550 nm and 850-950 nm) separate them, as a cheap proxy for orbital mineral mapping."
+ },
+ {
+  "name": "Hyperspectral remote sensing (Gao group), Key Laboratory of Computational Optical Imaging Technology",
+  "institution": "Aerospace Information Research Institute, Chinese Academy of Sciences",
+  "department": "Key Laboratory of Computational Optical Imaging Technology",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Beijing",
+  "lat": 40.05,
+  "lng": 116.27,
+  "pis": [
+   "Lianru Gao"
+  ],
+  "areas": [
+   "unmixing",
+   "fusion",
+   "dl-classification",
+   "denoise-sr"
+  ],
+  "focus": "Hyperspectral image processing and information extraction: deep-learning spectral unmixing, hyperspectral-multispectral fusion, super-resolution and classification.",
+  "current_work": [
+   {
+    "what": "Review and tests of deep-learning hyperspectral unmixing methods grouped by mixing model, training mode and spectral variability",
+    "year": 2024,
+    "evidence_url": "https://www.ygxb.ac.cn/ru/article/doi/10.11834/jrs.20243165/"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://people.ucas.ac.cn/~gaolianru",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Development of deep learning-based hyperspectral remote sensing image unmixing",
+   "year": 2024,
+   "url": "https://doi.org/10.11834/jrs.20243165"
+  },
+  "idea_for_vis_nir_camera": "Make controlled mixtures (for example two powders or two oils at known ratios), image them, and test how well linear unmixing recovers the known fractions from the camera's bands."
+ },
+ {
+  "name": "Hyperspectral image processing and compression (Li group), State Key Laboratory of Integrated Services Networks",
+  "institution": "Xidian University",
+  "department": "School of Telecommunications Engineering",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Xi'an",
+  "lat": 34.1236,
+  "lng": 108.835,
+  "pis": [
+   "Yunsong Li"
+  ],
+  "areas": [
+   "dl-classification",
+   "denoise-sr",
+   "space"
+  ],
+  "focus": "Remote sensing image processing and compression, hyperspectral classification and reconstruction, and hyperspectral object tracking; earlier compression work was applied to Chinese space missions.",
+  "current_work": [
+   {
+    "what": "HyMamba: hyperspectral object tracking with state space models combining false-colour and raw hyperspectral inputs",
+    "year": 2025,
+    "evidence_url": "https://arxiv.org/abs/2509.08265"
+   },
+   {
+    "what": "Cross-domain zero-shot hyperspectral classification with Hilbert-Schmidt independence learning (with Qian Du)",
+    "year": 2026,
+    "evidence_url": "https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing/2026/09/hilbert-schmidt-independence-learning-cross-domain-zero-shot-hyperspectral-image-classification"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://faculty.xidian.edu.cn/LYS4/en/lwcg/322913/list/index.htm",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hyperspectral Mamba for Hyperspectral Object Tracking",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2509.08265"
+  },
+  "idea_for_vis_nir_camera": "Record short multispectral videos of a moving object against a same-coloured background and test whether tracking works better with all bands than with an RGB rendering."
+ },
+ {
+  "name": "EnMAP science segment, Remote Sensing and Geoinformatics section",
+  "institution": "GFZ Helmholtz Centre for Geosciences",
+  "department": "Section 1.4 Remote Sensing and Geoinformatics",
+  "country": "DE",
+  "country_name": "Germany",
+  "city": "Potsdam",
+  "lat": 52.38,
+  "lng": 13.065,
+  "pis": [
+   "Sabine Chabrillat",
+   "Karl Segl"
+  ],
+  "areas": [
+   "geology",
+   "soil",
+   "water",
+   "forestry",
+   "agri-crops",
+   "calibration",
+   "space",
+   "datasets"
+  ],
+  "focus": "Science lead for the German EnMAP hyperspectral satellite (420-2450 nm, more than 240 bands, 30 m): geological, soil and snow mapping tools, atmospheric correction, product validation and training.",
+  "current_work": [
+   {
+    "what": "EnMAP scientific mission support project 2024-2026: research, maintenance of EnGeoMAP, EnSoMAP, EnSnowMAP, EnPT and SICOR software, product validation and HYPERedu training",
+    "year": 2026,
+    "evidence_url": "https://www.gfz.de/en/section/remote-sensing-and-geoinformatics/projects/environmental-mapping-and-analysis-programm-enmap"
+   },
+   {
+    "what": "Review of EnMAP performance and first science results two years after launch across agriculture, forestry, soils, raw materials, methane, water and snow",
+    "year": 2024,
+    "evidence_url": "https://elib.dlr.de/206808/"
+   }
+  ],
+  "hardware": [
+   "EnMAP spaceborne imaging spectrometer (VNIR and SWIR)"
+  ],
+  "close_range": false,
+  "url": "https://www.gfz.de/en/section/remote-sensing-and-geoinformatics/projects/environmental-mapping-and-analysis-programm-enmap",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "The EnMAP spaceborne imaging spectroscopy mission: Initial scientific results two years after launch",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.rse.2024.114379"
+  },
+  "idea_for_vis_nir_camera": "Download free EnMAP scenes over the team's field site, resample them to the camera's bands, and compare satellite and ground-camera reflectance for the same surfaces."
+ },
+ {
+  "name": "Hyperspectral Remote Sensing team, Imaging Spectroscopy department",
+  "institution": "German Aerospace Center (DLR), Earth Observation Center",
+  "department": "Remote Sensing Technology Institute",
+  "country": "DE",
+  "country_name": "Germany",
+  "city": "Oberpfaffenhofen (Wessling)",
+  "lat": 48.0844,
+  "lng": 11.2806,
+  "pis": [
+   "Tobias Storch"
+  ],
+  "areas": [
+   "calibration",
+   "space",
+   "landcover",
+   "heritage",
+   "soil"
+  ],
+  "focus": "Processing chains for the EnMAP and DESIS spaceborne hyperspectral missions and airborne HySpex data: radiometric and spectral calibration, quality control, orthorectification and atmospheric correction (PACO), plus vegetation, soil and heritage-site products.",
+  "current_work": [
+   {
+    "what": "EnMAP ground processor updated to V01.06.01 with a spectral calibration update; L1B and L1C analysis-ready products released via EOC Geoservice",
+    "year": 2026,
+    "evidence_url": "https://www.enmap.org/"
+   },
+   {
+    "what": "Co-authored EnMAP two-years-after-launch performance and science review",
+    "year": 2024,
+    "evidence_url": "https://elib.dlr.de/206808/"
+   }
+  ],
+  "hardware": [
+   "EnMAP",
+   "DESIS (on the ISS)",
+   "HySpex airborne imaging spectrometers"
+  ],
+  "close_range": false,
+  "url": "https://www.dlr.de/en/eoc/about-us/remote-sensing-technology-institute/imaging-spectroscopy/hyperspectral-remote-sensing",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "The EnMAP spaceborne imaging spectroscopy mission: Initial scientific results two years after launch",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.rse.2024.114379"
+  },
+  "idea_for_vis_nir_camera": "Write a small, documented processing chain for the camera (dark subtraction, flat field, spectral and radiometric calibration, reflectance) modelled on satellite L1/L2 product levels, and publish its quality flags."
+ },
+ {
+  "name": "EMIT and AVIRIS imaging spectroscopy, Microdevices Laboratory",
+  "institution": "NASA Jet Propulsion Laboratory (Caltech)",
+  "department": "Microdevices Laboratory / Earth Science",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Pasadena",
+  "lat": 34.2013,
+  "lng": -118.1714,
+  "pis": [
+   "Robert O. Green",
+   "David R. Thompson"
+  ],
+  "areas": [
+   "geology",
+   "environment",
+   "calibration",
+   "space",
+   "water",
+   "datasets"
+  ],
+  "focus": "Builds imaging spectrometers (AVIRIS series, EMIT on the International Space Station, AVIRIS-3 covering 380-2500 nm) and uses them to map surface minerals in dust source regions, greenhouse gas plumes, snow, water and vegetation.",
+  "current_work": [
+   {
+    "what": "Global-scale detection of plastic from space with the EMIT imaging spectrometer",
+    "year": 2025,
+    "evidence_url": "https://earth.jpl.nasa.gov/emit/science/publications/featured-publications/"
+   },
+   {
+    "what": "Greenhouse gas emission identification and quantification with the AVIRIS-3 airborne imaging spectrometer",
+    "year": 2026,
+    "evidence_url": "https://earth.jpl.nasa.gov/emit/science/publications/featured-publications/"
+   },
+   {
+    "what": "SpecTf: transformer-based cloud detection for imaging spectroscopy",
+    "year": 2025,
+    "evidence_url": "https://earth.jpl.nasa.gov/emit/science/publications/featured-publications/"
+   },
+   {
+    "what": "EMIT extended mission collecting data through at least 2026",
+    "year": 2024,
+    "evidence_url": "https://earth.jpl.nasa.gov/emit/"
+   }
+  ],
+  "hardware": [
+   "EMIT imaging spectrometer (ISS)",
+   "AVIRIS-3 (380-2500 nm, about 7.4 nm sampling)",
+   "AVIRIS-NG",
+   "Dyson spectrometers with e-beam gratings made at MDL"
+  ],
+  "close_range": false,
+  "url": "https://microdevices.jpl.nasa.gov/capabilities/imaging-spectroscopy/dust-sources/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "On-orbit calibration and performance of the EMIT imaging spectrometer",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.rse.2023.113986"
+  },
+  "idea_for_vis_nir_camera": "Test whether the camera's VIS-NIR bands can separate common floating plastics from water and vegetation in a tank or pond, a ground-scale version of EMIT's plastic detection."
+ },
+ {
+  "name": "PRISMA hyperspectral mission",
+  "institution": "Italian Space Agency (ASI)",
+  "department": "",
+  "country": "IT",
+  "country_name": "Italy",
+  "city": "Rome",
+  "lat": 41.9028,
+  "lng": 12.4964,
+  "pis": [
+   "Patrizia Sacco"
+  ],
+  "areas": [
+   "space",
+   "geology",
+   "water",
+   "agri-crops",
+   "environment",
+   "defense",
+   "landcover"
+  ],
+  "focus": "Runs the PRISMA hyperspectral satellite (240 bands: VNIR 400-1010 nm and SWIR 920-2505 nm at 30 m, plus a 5 m panchromatic camera) and is preparing PRISMA Second Generation.",
+  "current_work": [
+   {
+    "what": "PRISMA night-time imagery used to detect gas flares in Venezuela",
+    "year": 2025,
+    "evidence_url": "https://www.asi.it/en/earth-science/prisma/"
+   },
+   {
+    "what": "ASI mission overview of PRISMA: bands, SNR against CHIME requirements, applications from vegetation to coastal water quality and industrial sites",
+    "year": 2025,
+    "evidence_url": "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf"
+   }
+  ],
+  "hardware": [
+   "PRISMA imaging spectrometer (VNIR + SWIR) and panchromatic camera",
+   "PRISMA Toolbox software"
+  ],
+  "close_range": false,
+  "url": "https://www.asi.it/en/earth-science/prisma/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "La missione PRISMA (ASI workshop presentation, Rome, May 2025)",
+   "year": 2025,
+   "url": "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf"
+  },
+  "idea_for_vis_nir_camera": "Use PRISMA VNIR scenes as a reference library: resample PRISMA spectra of crops or water to the camera's bands and check which indices survive the band reduction."
+ },
+ {
+  "name": "Spectrophotogrammetry research group",
+  "institution": "Finnish Geospatial Research Institute (FGI), National Land Survey of Finland",
+  "department": "Department of Remote Sensing and Photogrammetry",
+  "country": "FI",
+  "country_name": "Finland",
+  "city": "Espoo",
+  "lat": 60.1841,
+  "lng": 24.8301,
+  "pis": [
+   "Eija Honkavaara"
+  ],
+  "areas": [
+   "forestry",
+   "uav",
+   "calibration",
+   "agri-crops",
+   "plant-disease",
+   "disaster"
+  ],
+  "focus": "Uses 3D geometry, high-resolution photogrammetric images and reflectance signatures from drones for mapping and environmental monitoring, including Fabry-Perot hyperspectral cameras on drones, reflectance calibration and forest health.",
+  "current_work": [
+   {
+    "what": "Transferability of machine-learning models for pre-emergence spruce bark beetle detection from multispectral and hyperspectral UAV data across Sweden, Finland, Italy and Czechia",
+    "year": 2026,
+    "evidence_url": "https://isprs-archives.copernicus.org/articles/XLIX-B3-2026/1163/2026/"
+   },
+   {
+    "what": "Hyperspectral drone imaging plus AI detecting fresh bark beetle attacks 3-5 weeks before crowns turn brown (Helsinki test area)",
+    "year": 2025,
+    "evidence_url": "https://www.maanmittauslaitos.fi/en/node/19703"
+   }
+  ],
+  "hardware": [
+   "drone hyperspectral cameras (Fabry-Perot type)",
+   "drone multispectral cameras"
+  ],
+  "close_range": false,
+  "url": "https://www.maanmittauslaitos.fi/en/research/spectrophotogrammetry",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Evaluating the Transferability of Machine-Learning Models for Pre-Emergence Bark Beetle Detection Using Multispectral and Hyperspectral UAV Data",
+   "year": 2026,
+   "url": "https://doi.org/10.5194/isprs-archives-XLIX-B3-2026-1163-2026"
+  },
+  "idea_for_vis_nir_camera": "Track a set of potted or garden plants under drought or pest stress over weeks and test how many days earlier the camera's red-edge and NIR bands flag stress than visible symptoms do."
+ },
+ {
+  "name": "Remote sensing and signal processing (Benediktsson group)",
+  "institution": "University of Iceland",
+  "department": "Faculty of Electrical and Computer Engineering",
+  "country": "IS",
+  "country_name": "Iceland",
+  "city": "Reykjavík",
+  "lat": 64.14,
+  "lng": -21.95,
+  "pis": [
+   "Jón Atli Benediktsson"
+  ],
+  "areas": [
+   "dl-classification",
+   "fusion",
+   "landcover"
+  ],
+  "focus": "Pattern recognition, data fusion and deep learning for remote sensing, especially classification of hyperspectral imagery, with large-scale AI and supercomputing for geoscience.",
+  "current_work": [
+   {
+    "what": "Co-author of the Nature Reviews Methods Primers hyperspectral imaging primer",
+    "year": 2026,
+    "evidence_url": "https://arxiv.org/abs/2508.08107"
+   },
+   {
+    "what": "Talks on large-scale AI and remote sensing with supercomputing for geoscience",
+    "year": 2025,
+    "evidence_url": "https://benedikt.hi.is/"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://benedikt.hi.is/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hyperspectral Imaging (Nature Reviews Methods Primers)",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2508.08107"
+  },
+  "idea_for_vis_nir_camera": "Fuse the camera's spectral bands with a depth or texture channel (for example from a phone LiDAR or stereo pair) and test whether the fused features beat spectra alone."
+ },
+ {
+  "name": "Exploration Department (hyperspectral mineral mapping)",
+  "institution": "Helmholtz Institute Freiberg for Resource Technology (HIF), Helmholtz-Zentrum Dresden-Rossendorf",
+  "department": "Exploration",
+  "country": "DE",
+  "country_name": "Germany",
+  "city": "Freiberg",
+  "lat": 50.9119,
+  "lng": 13.3428,
+  "pis": [
+   "Richard Gloaguen",
+   "Sandra Lorenz"
+  ],
+  "areas": [
+   "geology",
+   "uav",
+   "industrial",
+   "dl-classification"
+  ],
+  "focus": "Hyperspectral imaging from drill-core scanners, drones, ground robots and satellites for non-invasive mineral exploration and critical raw materials, with machine-learning processing for real-time mineral maps.",
+  "current_work": [
+   {
+    "what": "EU VECTOR project: hyperspectral drill-core scanning with real-time machine-learning processing for critical raw materials in sedimentary basins",
+    "year": 2025,
+    "evidence_url": "https://idw-online.de/en/news861214"
+   },
+   {
+    "what": "Professorship in image analysis and remote sensing (TU Bergakademie Freiberg) for hyperspectral mineral exploration from satellites, drones and robots; co-leadership of the department",
+    "year": 2026,
+    "evidence_url": "https://www.hzdr.de/db/Cms?pNid=99&pOid=79112"
+   }
+  ],
+  "hardware": [
+   "hyperspectral drill-core scanning station",
+   "drone-mounted hyperspectral sensors"
+  ],
+  "close_range": true,
+  "url": "https://www.hzdr.de/db/!ContMan.Visi.Card?pUser=15927&pNid=2423&pLang=en",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Multiphysics property prediction from hyperspectral drill core data",
+   "year": 2025,
+   "url": "https://doi.org/10.5194/se-16-351-2025"
+  },
+  "idea_for_vis_nir_camera": "Scan rock or ore samples on a moving tray and test real-time classification of iron-bearing minerals from VIS-NIR bands, a low-cost analogue of drill-core scanning."
+ },
+ {
+  "name": "Laboratory for Earth Observation (LEO), Image Processing Laboratory",
+  "institution": "University of Valencia",
+  "department": "Image Processing Laboratory (IPL)",
+  "country": "ES",
+  "country_name": "Spain",
+  "city": "Paterna (Valencia)",
+  "lat": 39.513,
+  "lng": -0.422,
+  "pis": [
+   "Jochem Verrelst"
+  ],
+  "areas": [
+   "forestry",
+   "agri-crops",
+   "space",
+   "calibration"
+  ],
+  "focus": "Retrieval of vegetation traits from airborne and satellite spectra with radiative transfer models, emulators and machine learning (ARTMO toolbox), preparing the FLEX and CHIME missions and using EnMAP and PRISMA data.",
+  "current_work": [
+   {
+    "what": "Hybrid PROSAIL-D plus Gaussian process models with active learning to map forest leaf and canopy traits from EnMAP with few field samples (with Philipps-Universität Marburg)",
+    "year": 2025,
+    "evidence_url": "https://www.uni-marburg.de/en/fb17/tree-m/highlights/2025/paper-with-broad-participation-from-the-tree-m-consortium-published"
+   },
+   {
+    "what": "Uncertainty in optical vegetation trait retrieval, and machine learning for satellite solar-induced fluorescence",
+    "year": 2026,
+    "evidence_url": "https://www.uv.es/uvweb/college/en/profile-1285950309813.html?p2=vejo"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.uv.es/uvweb/college/en/profile-1285950309813.html?p2=vejo",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Optimizing hybrid models for forest leaf and canopy trait mapping from EnMAP hyperspectral data with limited field samples",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.srs.2025.100253"
+  },
+  "idea_for_vis_nir_camera": "Train a leaf chlorophyll model on simulated PROSPECT spectra resampled to the camera's bands, then validate it on a handful of leaves measured with a SPAD meter."
+ },
+ {
+  "name": "Chair of Data Science in Earth Observation",
+  "institution": "Technical University of Munich",
+  "department": "TUM School of Engineering and Design",
+  "country": "DE",
+  "country_name": "Germany",
+  "city": "Munich",
+  "lat": 48.1497,
+  "lng": 11.5679,
+  "pis": [
+   "Xiaoxiang Zhu"
+  ],
+  "areas": [
+   "dl-classification",
+   "datasets",
+   "soil",
+   "fusion",
+   "landcover"
+  ],
+  "focus": "AI and data science for Earth observation, including sensor-agnostic hyperspectral foundation models, spectral-language models, and large-scale soil and land-cover mapping from spaceborne hyperspectral data.",
+  "current_work": [
+   {
+    "what": "HySens: sensor-agnostic foundation models for hyperspectral data",
+    "year": 2026,
+    "evidence_url": "https://www.asg.ed.tum.de/en/sipeo/publications/"
+   },
+   {
+    "what": "Soil organic carbon estimation from spaceborne hyperspectral composites at large scale",
+    "year": 2025,
+    "evidence_url": "https://www.asg.ed.tum.de/en/sipeo/publications/"
+   },
+   {
+    "what": "SpectralEarth EnMAP pretraining dataset and hyperspectral foundation models (with Inria Thoth)",
+    "year": 2025,
+    "evidence_url": "https://arxiv.org/abs/2408.08447"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.asg.ed.tum.de/en/sipeo/home/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "HySens: Sensor-Agnostic Foundation Models for Hyperspectral Data",
+   "year": 2026,
+   "url": "https://ieeexplore.ieee.org/document/11514078/"
+  },
+  "idea_for_vis_nir_camera": "Test whether a sensor-agnostic hyperspectral foundation model accepts the camera's band centres and widths as input and gives useful features without retraining."
+ },
+ {
+  "name": "Computational Imaging Group, Visual Computing Center",
+  "institution": "King Abdullah University of Science and Technology (KAUST)",
+  "department": "Computer, Electrical and Mathematical Sciences and Engineering (CEMSE)",
+  "country": "SA",
+  "country_name": "Saudi Arabia",
+  "city": "Thuwal",
+  "lat": 22.3095,
+  "lng": 39.1047,
+  "pis": [
+   "Wolfgang Heidrich"
+  ],
+  "areas": [
+   "computational",
+   "rgb-to-spectral",
+   "datasets",
+   "snapshot-hw",
+   "water"
+  ],
+  "focus": "Hardware-software co-design of optics, sensors and algorithms, including coded-aperture (CASSI) spectral cameras, limits of RGB-to-spectral reconstruction, and coral spectral datasets.",
+  "current_work": [
+   {
+    "what": "Optics-aware analysis showing data-driven RGB-to-spectral reconstruction overfits datasets and fails on metamers; optical encoding helps only partly",
+    "year": 2025,
+    "evidence_url": "https://vccimaging.org/Publications/Fu2025Limitations/"
+   },
+   {
+    "what": "Progressive self-supervised learning for CASSI computational spectral cameras",
+    "year": 2024,
+    "evidence_url": "https://vccimaging.org/publications.html"
+   },
+   {
+    "what": "CoralSpec-30M: large coral spectral dataset across species, scales and health states",
+    "year": 2026,
+    "evidence_url": "https://vccimaging.org/publications.html"
+   }
+  ],
+  "hardware": [
+   "CASSI-type coded aperture spectral cameras"
+  ],
+  "close_range": true,
+  "url": "https://vccimaging.org/people.html",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Limitations of Data-Driven Spectral Reconstruction: An Optics-Aware Analysis",
+   "year": 2025,
+   "url": "https://ieeexplore.ieee.org/document/11206531"
+  },
+  "idea_for_vis_nir_camera": "Build a small metamer test set (paint or print pairs that match in RGB but differ in spectrum) and show that the camera separates them while RGB-to-spectral networks cannot."
+ },
+ {
+  "name": "Coastal hyperspectral remote sensing (Sun group)",
+  "institution": "Ningbo University",
+  "department": "",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Ningbo",
+  "lat": 29.907,
+  "lng": 121.639,
+  "pis": [
+   "Weiwei Sun"
+  ],
+  "areas": [
+   "landcover",
+   "water",
+   "environment",
+   "fusion",
+   "band-selection",
+   "unmixing",
+   "denoise-sr"
+  ],
+  "focus": "Hyperspectral remote sensing of coastal zones: band selection, unmixing, cross-scene classification, change detection, hyperspectral-multispectral fusion and coastal wetland and mangrove mapping.",
+  "current_work": [
+   {
+    "what": "Cross-scenario transfer learning to estimate mangrove nitrogen and phosphorus from field hyperspectral data",
+    "year": 2025,
+    "evidence_url": "https://pub.orcid.org/v3.0/0000-0003-3399-7858/works"
+   },
+   {
+    "what": "Classifier adaptation and adversarial learning for cross-scene coastal wetland mapping",
+    "year": 2025,
+    "evidence_url": "https://pub.orcid.org/v3.0/0000-0003-3399-7858/works"
+   },
+   {
+    "what": "Constrained spectral matching for UAV multispectral data and wetland nutrient estimation",
+    "year": 2025,
+    "evidence_url": "https://pub.orcid.org/v3.0/0000-0003-3399-7858/works"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://math.nbu.edu.cn/info/1046/5028.htm",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Cross-scenario transfer learning for mangrove nitrogen and phosphorus estimation from field hyperspectral data",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.rse.2025.114923"
+  },
+  "idea_for_vis_nir_camera": "Match the camera's band responses to a field spectrometer on the same leaves (constrained spectral matching) and test whether nutrient models built on spectrometer data transfer to the camera."
+ },
+ {
+  "name": "Imaging spectroscopy for geology and vegetation (van der Meer), Faculty ITC",
+  "institution": "University of Twente",
+  "department": "Faculty of Geo-Information Science and Earth Observation (ITC)",
+  "country": "NL",
+  "country_name": "Netherlands",
+  "city": "Enschede",
+  "lat": 52.2389,
+  "lng": 6.8566,
+  "pis": [
+   "Freek van der Meer"
+  ],
+  "areas": [
+   "geology",
+   "forestry",
+   "space"
+  ],
+  "focus": "Hyperspectral remote sensing for geology (mineral, hydrothermal and geothermal systems) and, recently, mapping forest canopy chemistry such as phenolics with leaf, airborne and spaceborne imaging spectroscopy.",
+  "current_work": [
+   {
+    "what": "Mapping canopy phenolics in European mixed temperate forests with air- and space-borne imaging spectroscopy",
+    "year": 2025,
+    "evidence_url": "https://research.utwente.nl/en/persons/freek-van-der-meer"
+   },
+   {
+    "what": "Characterising foliar phenolic compounds and their absorption features with leaf spectroscopy",
+    "year": 2024,
+    "evidence_url": "https://research.utwente.nl/en/persons/freek-van-der-meer"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://research.utwente.nl/en/persons/freek-van-der-meer",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Mapping canopy phenolics in European mixed temperate forests using air- and space-borne imaging spectroscopy",
+   "year": 2025,
+   "url": "https://research.utwente.nl/en/publications/mapping-canopy-phenolics-in-european-mixed-temperate-forests-usin/"
+  },
+  "idea_for_vis_nir_camera": "Check which leaf chemistry signals reach the visible-NIR range (pigments, anthocyanins) and which need SWIR (phenolics, water), and state that limit plainly in funding proposals."
+ },
+ {
+  "name": "Hyperspectral image processing (Jia group)",
+  "institution": "UNSW Canberra",
+  "department": "School of Engineering and Technology",
+  "country": "AU",
+  "country_name": "Australia",
+  "city": "Canberra",
+  "lat": -35.2931,
+  "lng": 149.1658,
+  "pis": [
+   "Xiuping Jia"
+  ],
+  "areas": [
+   "dl-classification",
+   "fusion",
+   "unmixing",
+   "defense",
+   "datasets",
+   "denoise-sr"
+  ],
+  "focus": "Hyperspectral image processing: registration and correction, feature learning, spectral-spatial classification, unmixing-based subpixel mapping, super-resolution, pansharpening and anomaly detection.",
+  "current_work": [
+   {
+    "what": "Feature pyramid fusion network for hyperspectral pansharpening; disentangled priors for hyperspectral anomaly detection",
+    "year": 2025,
+    "evidence_url": "https://www.unsw.edu.au/staff/xiuping-jia"
+   },
+   {
+    "what": "HyperDehazing: hyperspectral dehazing benchmark dataset and haze-removal model",
+    "year": 2024,
+    "evidence_url": "https://www.unsw.edu.au/staff/xiuping-jia"
+   },
+   {
+    "what": "Co-author of the Nature Reviews Methods Primers hyperspectral imaging primer",
+    "year": 2026,
+    "evidence_url": "https://arxiv.org/abs/2508.08107"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.unsw.edu.au/staff/xiuping-jia",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hyperspectral Imaging (Nature Reviews Methods Primers)",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2508.08107"
+  },
+  "idea_for_vis_nir_camera": "Capture the same targets through haze or a diffuser at several strengths to build a small dehazing benchmark for the camera's bands."
+ },
+ {
+  "name": "Signal processing and computational imaging (Davies group)",
+  "institution": "University of Edinburgh",
+  "department": "School of Engineering",
+  "country": "GB",
+  "country_name": "United Kingdom",
+  "city": "Edinburgh",
+  "lat": 55.9226,
+  "lng": -3.172,
+  "pis": [
+   "Mike Davies"
+  ],
+  "areas": [
+   "snapshot-hw",
+   "computational",
+   "denoise-sr",
+   "surgery",
+   "driving"
+  ],
+  "focus": "Sparse models, compressed sensing and self-supervised (equivariant) imaging, including learning multispectral demosaicing for snapshot filter-array sensors without ground-truth data.",
+  "current_work": [
+   {
+    "what": "Perspective-equivariant fine-tuning (PEFD) to learn multispectral demosaicing from mosaiced measurements only, tested on surgical and driving data and raw imec 4x4 sensor data",
+    "year": 2026,
+    "evidence_url": "https://arxiv.org/abs/2603.01332"
+   },
+   {
+    "what": "Scale-equivariant self-supervised learning for super-resolution and deblurring",
+    "year": 2026,
+    "evidence_url": "https://www.research.ed.ac.uk/en/persons/michael-davies"
+   }
+  ],
+  "hardware": [
+   "imec CMV2K-SSM4x4-VIS snapshot sensor (raw data used)"
+  ],
+  "close_range": true,
+  "url": "https://www.research.ed.ac.uk/en/persons/michael-davies",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Perspective-Equivariant Fine-tuning for Multispectral Demosaicing without Ground Truth",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2603.01332"
+  },
+  "idea_for_vis_nir_camera": "Fine-tune a demosaicing network on the camera's own raw mosaic frames with a self-supervised (equivariance) loss, so no line-scan ground truth is needed."
+ },
+ {
+  "name": "WeLight Lab (Computational Imaging and Mixed Representation Laboratory)",
+  "institution": "The University of Hong Kong",
+  "department": "Department of Electrical and Electronic Engineering and Department of Computer Science",
+  "country": "HK",
+  "country_name": "Hong Kong",
+  "city": "Hong Kong",
+  "lat": 22.283,
+  "lng": 114.1371,
+  "pis": [
+   "Yifan (Evan) Peng"
+  ],
+  "areas": [
+   "computational",
+   "snapshot-hw"
+  ],
+  "focus": "Computational optics, imagers, sensors and displays, including co-designed lens arrays with colour filters and reconstruction networks for snapshot hyperspectral imaging.",
+  "current_work": [
+   {
+    "what": "Learned multi-aperture colour-coded optics for snapshot hyperspectral imaging in the visible range (with Princeton)",
+    "year": 2024,
+    "evidence_url": "https://web.ece.hku.hk/~evanpeng/"
+   }
+  ],
+  "hardware": [
+   "multi-lens array with per-aperture colour filters (prototype)"
+  ],
+  "close_range": false,
+  "url": "https://web.ece.hku.hk/~evanpeng/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Learned Multi-aperture Color-coded Optics for Snapshot Hyperspectral Imaging",
+   "year": 2024,
+   "url": "https://whywww.github.io/ArrayHSI/"
+  },
+  "idea_for_vis_nir_camera": "Simulate adding a cheap lens-array or diffuser in front of the existing sensor and estimate how many extra reconstructed bands it could give over the native filter bands."
+ }
+]

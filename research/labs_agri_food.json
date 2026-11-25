@@ -1,0 +1,1584 @@
+[
+ {
+  "name": "Remote Sensing and Photogrammetry (drone spectral imaging, grass and crops)",
+  "institution": "Finnish Geospatial Research Institute (FGI), National Land Survey of Finland",
+  "department": "Department of Remote Sensing and Photogrammetry",
+  "country": "FI",
+  "country_name": "Finland",
+  "city": "Espoo",
+  "lat": 60.18,
+  "lng": 24.83,
+  "pis": [
+   "Eija Honkavaara"
+  ],
+  "areas": [
+   "agri-crops",
+   "uav",
+   "forestry",
+   "calibration"
+  ],
+  "focus": "Uses drone-mounted multispectral and hyperspectral cameras with machine learning to estimate grass yield and fodder quality for silage production, together with Natural Resources Institute Finland (Luke); the same group also works on radiometric calibration and forest health.",
+  "current_work": [
+   {
+    "what": "Cross-site models for forage grass biomass from multispectral drone images on three Finnish trial fields (with Luke)",
+    "year": 2025,
+    "evidence_url": "https://isprs-archives.copernicus.org/articles/XLVIII-2-W11-2025/241/2025/"
+   },
+   {
+    "what": "CyberGrass 2.0 (Mar 2025 - Feb 2028, Interreg Northern Periphery and Arctic, with SLU, Luke and Icelandic partners): satellite and low-cost drone tools to predict forage yield, quality and harvest time",
+    "year": 2025,
+    "evidence_url": "https://www.maanmittauslaitos.fi/en/research/cybergrass-20"
+   }
+  ],
+  "hardware": [
+   "UAV-mounted VNIR and SWIR hyperspectral cameras",
+   "UAV multispectral camera"
+  ],
+  "close_range": false,
+  "url": "https://www.maanmittauslaitos.fi/en/node/1527",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Evaluation of forage grass biomass estimation models using multispectral drone imaging across multiple sites",
+   "year": 2025,
+   "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W11-2025-241-2025"
+  },
+  "idea_for_vis_nir_camera": "Fly or pole-mount the snapshot camera over grass or cereal trial plots on several dates and test whether red-edge and NIR band ratios predict cut biomass when the model is trained on one field and tested on another."
+ },
+ {
+  "name": "ABE Plant Sensor Lab (Jin Lab)",
+  "institution": "Purdue University",
+  "department": "Agricultural and Biological Engineering",
+  "country": "US",
+  "country_name": "United States",
+  "city": "West Lafayette, Indiana",
+  "lat": 40.42,
+  "lng": -86.91,
+  "pis": [
+   "Jian Jin"
+  ],
+  "areas": [
+   "phenotyping",
+   "agri-crops",
+   "plant-disease",
+   "lowcost",
+   "dl-classification"
+  ],
+  "focus": "Builds proximal plant sensors, including the LeafSpec handheld hyperspectral leaf imager and field phenotyping robots, and develops spatial-spectral analysis of leaf images for nitrogen status, herbicide stress and disease.",
+  "current_work": [
+   {
+    "what": "LeafVAE: unsupervised variational autoencoder for hyperspectral leaf images; detects corn nitrogen deficiency, soybean herbicide stress, and beech leaf disease with a low-cost six-band multispectral camera",
+    "year": 2026,
+    "evidence_url": "https://research.fs.usda.gov/treesearch/80751"
+   },
+   {
+    "what": "PhD thesis on spatial-spectral analysis of high-resolution hyperspectral leaf images for corn and soybean nitrogen deficiency",
+    "year": 2024,
+    "evidence_url": "https://hammer.purdue.edu/articles/thesis/SPATIAL-SPECTRAL_ANALYSIS_FOR_THE_IDENTIFICATION_OF_CROP_NITROGEN_DEFICIENCY_BASED_ON_HIGH-RESOLUTION_HYPERSPECTRAL_LEAF_IMAGES/25676136"
+   }
+  ],
+  "hardware": [
+   "LeafSpec handheld hyperspectral leaf imager (commercialised by LeafSpec LLC)",
+   "PhenoBee drone-based field phenotyping robot",
+   "low-cost six-band multispectral camera"
+  ],
+  "close_range": true,
+  "url": "https://engineering.purdue.edu/ABEPlantSensorLab",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Variational autoencoder enables unsupervised leaf diagnosis via hyperspectral imaging",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.compag.2026.111971"
+  },
+  "idea_for_vis_nir_camera": "Image single leaves flat under controlled light with the snapshot camera and compare a pixel-level index map (for example along the veins versus between veins) against a whole-leaf average NDVI for detecting nitrogen deficiency in a pot trial."
+ },
+ {
+  "name": "Vision + Robotics: Machine Vision and Phenotyping",
+  "institution": "Wageningen University & Research",
+  "department": "Greenhouse Technology / Robotics and Automation (Vision + Robotics programme)",
+  "country": "NL",
+  "country_name": "Netherlands",
+  "city": "Wageningen",
+  "lat": 51.97,
+  "lng": 5.67,
+  "pis": [
+   "Gerrit Polder"
+  ],
+  "areas": [
+   "phenotyping",
+   "plant-disease",
+   "dl-classification"
+  ],
+  "focus": "Applies imaging spectroscopy and deep learning to plant phenotyping and disease detection, for example virus detection in seed potatoes and sensor fusion of colour, fluorescence and infrared images on robots.",
+  "current_work": [
+   {
+    "what": "Edited a Frontiers in Plant Science Research Topic on deep learning for spectral images in plant phenotyping, half of the papers on disease detection",
+    "year": 2024,
+    "evidence_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1425310/full"
+   },
+   {
+    "what": "Invited talk 'Imaging the Unseen, using Photonics and AI in Plant Phenotyping' at the Nondestructive 2025 workshop, National Taiwan University",
+    "year": 2025,
+    "evidence_url": "https://www.mlmvlab.bime.ntu.edu.tw/nondestructive-workshop-2025"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.wur.nl/en/persons/dring-g-gerrit-polder",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Editorial: Deep learning approaches applied to spectral images for plant phenotyping",
+   "year": 2024,
+   "url": "https://doi.org/10.3389/fpls.2024.1425310"
+  },
+  "idea_for_vis_nir_camera": "Image potato or tomato plants inoculated with a virus or fungus and healthy controls every day and test how many days before visible symptoms a simple classifier on the snapshot bands can separate the two groups."
+ },
+ {
+  "name": "Food Refrigeration and Computerised Food Technology (FRCFT)",
+  "institution": "University College Dublin",
+  "department": "UCD Agriculture & Food Science Centre",
+  "country": "IE",
+  "country_name": "Ireland",
+  "city": "Dublin",
+  "lat": 53.31,
+  "lng": -6.22,
+  "pis": [
+   "Da-Wen Sun"
+  ],
+  "areas": [
+   "meat-fish",
+   "fruit-veg",
+   "food-fraud"
+  ],
+  "focus": "Uses hyperspectral imaging, terahertz and other spectral sensing with machine learning to measure food quality, such as moisture and freezing behaviour in meat and changes in fruit during drying.",
+  "current_work": [
+   {
+    "what": "Prediction of freezing point and moisture distribution of beef after freeze-thaw cycles with hyperspectral imaging",
+    "year": 2024,
+    "evidence_url": "https://www.ucd.ie/refrig/research/publications/2024"
+   },
+   {
+    "what": "Review of hyperspectral imaging technology in the food industry (Nature Reviews Electrical Engineering)",
+    "year": 2024,
+    "evidence_url": "https://link.springer.com/10.1038/s44287-024-00033-w"
+   },
+   {
+    "what": "NIR hyperspectral imaging and THz spectroscopy to follow banana slices during microwave vacuum drying",
+    "year": 2025,
+    "evidence_url": "https://www.ucd.ie/refrig/research/publications/2025"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.ucd.ie/refrig/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Impacts of Non-Thermal Pretreatments on Banana Slices During Microwave Vacuum Dehydration Using THz-TDS and NIR-HSI Techniques",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.jfoodeng.2025.112518"
+  },
+  "idea_for_vis_nir_camera": "Image beef or fish portions after repeated freeze-thaw cycles and test whether the 700-1000 nm bands of the snapshot camera separate fresh-chilled from previously frozen samples."
+ },
+ {
+  "name": "SFI DigiFoods (Centre for Research-Based Innovation in Digital Food Quality)",
+  "institution": "Nofima AS (Norwegian Institute of Food, Fisheries and Aquaculture Research)",
+  "department": "Raw Materials and Process Optimisation",
+  "country": "NO",
+  "country_name": "Norway",
+  "city": "Ås",
+  "lat": 59.66,
+  "lng": 10.79,
+  "pis": [
+   "Jens Petter Wold"
+  ],
+  "areas": [
+   "meat-fish",
+   "industrial"
+  ],
+  "focus": "Develops NIR and hyperspectral imaging and spectroscopy sensors for in-line quality measurement of fish, meat and food by-products in industry; hyperspectral measurement of fat, pigment, blood and melanin spots in salmon fillets went into commercial use in 2024.",
+  "current_work": [
+   {
+    "what": "Visible-NIR hyperspectral imaging with SVM to separate chicken breast myopathies (wooden breast, spaghetti meat) and track storage days (with IRTA, Spain)",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.saa.2025.125954"
+   },
+   {
+    "what": "DigiFoods annual report 2025 on in-line NIR and hyperspectral sensing for seafood and meat",
+    "year": 2026,
+    "evidence_url": "https://www.digifoods.no/"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.digifoods.no/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Visible near-infrared hyperspectral imaging as a tool to characterise chicken breasts with myopathies and their durability",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.saa.2025.125954"
+  },
+  "idea_for_vis_nir_camera": "Image chicken breasts or fish fillets over several days of cold storage and test whether myoglobin-related bands in the 750-1000 nm range of the snapshot camera track storage time."
+ },
+ {
+  "name": "Nondestructive Biosensing Laboratory",
+  "institution": "Chungnam National University",
+  "department": "Department of Smart Agriculture Systems Machinery Engineering (Biosystems Machinery Engineering), College of Agriculture and Life Sciences",
+  "country": "KR",
+  "country_name": "South Korea",
+  "city": "Daejeon",
+  "lat": 36.37,
+  "lng": 127.36,
+  "pis": [
+   "Byoung-Kwan Cho"
+  ],
+  "areas": [
+   "fruit-veg",
+   "meat-fish",
+   "grain-seeds",
+   "food-fraud",
+   "phenotyping",
+   "unmixing"
+  ],
+  "focus": "Develops hyperspectral and multispectral (reflectance, fluorescence, transmission) imaging and spectroscopy for non-destructive quality and safety inspection of food and agricultural products, seed sorting and crop stress phenotyping; the lab page also lists development of small multispectral imaging systems.",
+  "current_work": [
+   {
+    "what": "Fusion of VIS-NIR and SWIR hyperspectral images to identify drought stress in strawberry plants",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2025.110702"
+   },
+   {
+    "what": "SWIR hyperspectral imaging with spectral unmixing to map pesticide residues on perilla leaves",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.3390/foods14162864"
+   },
+   {
+    "what": "Hyperspectral classification of external defects on citrus fruit with wavelength selection",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.3390/app16062989"
+   }
+  ],
+  "hardware": [
+   "line-scan VIS-NIR and SWIR hyperspectral imaging systems"
+  ],
+  "close_range": true,
+  "url": "https://bme.cnu.ac.kr/bme/lab/lab01.do",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hyperspectral imaging VIS-NIR and SWIR fusion for improved drought-stress identification of strawberry plants",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.compag.2025.110702"
+  },
+  "idea_for_vis_nir_camera": "Repeat the citrus defect test with only the snapshot camera's bands: image oranges or mandarins with scars, rot and insect damage and check which few bands a classifier needs."
+ },
+ {
+  "name": "Digital Agriculture and Rural Research Center (He Yong group)",
+  "institution": "Zhejiang University",
+  "department": "College of Biosystems Engineering and Food Science",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Hangzhou",
+  "lat": 30.3,
+  "lng": 120.09,
+  "pis": [
+   "Yong He"
+  ],
+  "areas": [
+   "agri-crops",
+   "food-fraud",
+   "fruit-veg",
+   "uav",
+   "dl-classification"
+  ],
+  "focus": "Works on digital agriculture, agricultural aviation and intelligent equipment, including hyperspectral imaging of crops and processed plant products such as tea and tobacco.",
+  "current_work": [
+   {
+    "what": "Hyperspectral imaging of pigment distribution in stacked matcha tea during processing",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.3390/agriculture14112033"
+   },
+   {
+    "what": "Quantifying tobacco blending proportions with hyperspectral imaging and data fusion",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.3389/fpls.2025.1736546"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://person.zju.edu.cn/yhe",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Quantitative analysis of tobacco blending proportions based on hyperspectral imaging and data fusion",
+   "year": 2026,
+   "url": "https://doi.org/10.3389/fpls.2025.1736546"
+  },
+  "idea_for_vis_nir_camera": "Mix two tea grades (or two spices) in known proportions, image the blends and test whether a regression on the snapshot bands predicts the mixing ratio."
+ },
+ {
+  "name": "Crop Phenomics Group (Yang Wanneng lab)",
+  "institution": "Huazhong Agricultural University",
+  "department": "College of Plant Science & Technology; National Key Laboratory of Crop Genetic Improvement",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Wuhan",
+  "lat": 30.47,
+  "lng": 114.36,
+  "pis": [
+   "Wanneng Yang"
+  ],
+  "areas": [
+   "phenotyping",
+   "grain-seeds",
+   "agri-crops"
+  ],
+  "focus": "Builds high-throughput phenotyping systems and optical imaging methods for rice, wheat and rapeseed, including hyperspectral imaging of seeds, grains and plants linked to genetics.",
+  "current_work": [
+   {
+    "what": "Hyperspectral imaging of wheat grains to map the genetic architecture of nitrogen response",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1007/s11032-025-01609-6"
+   },
+   {
+    "what": "DEA software for high-throughput extraction and analysis of hyperspectral data",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.atech.2025.100800"
+   },
+   {
+    "what": "Maturity classification of rapeseed with hyperspectral images and machine learning",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.34133/plantphenomics.0139"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://cpst.hzau.edu.cn/info/1077/7928.htm",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Hyperspectral imaging of grains uncovers the genetic architecture of nitrogen response of development in bread wheat",
+   "year": 2025,
+   "url": "https://doi.org/10.1007/s11032-025-01609-6"
+  },
+  "idea_for_vis_nir_camera": "Image trays of seeds or pods harvested at several ripening stages and test whether the snapshot bands classify maturity stage per seed."
+ },
+ {
+  "name": "Laboratory of Field Phenomics",
+  "institution": "The University of Tokyo",
+  "department": "Graduate School of Agricultural and Life Sciences, Institute for Sustainable Agro-ecosystem Services",
+  "country": "JP",
+  "country_name": "Japan",
+  "city": "Nishitokyo, Tokyo",
+  "lat": 35.73,
+  "lng": 139.54,
+  "pis": [
+   "Wei Guo"
+  ],
+  "areas": [
+   "phenotyping",
+   "uav",
+   "agri-crops",
+   "dl-classification"
+  ],
+  "focus": "Develops drone and robot field sensing with image processing and machine learning for high-throughput crop phenotyping, including RGB and multispectral drone imaging.",
+  "current_work": [
+   {
+    "what": "Drone RGB and multispectral time series combined with a growth model to forecast underground potato yield before harvest (with Kubota)",
+    "year": 2026,
+    "evidence_url": "https://dronelife.com/2026/07/02/university-of-tokyo-and-kubota-develop-drone-potato-yield-prediction-method/"
+   }
+  ],
+  "hardware": [
+   "drone-mounted RGB and multispectral cameras"
+  ],
+  "close_range": false,
+  "url": "https://www.a.u-tokyo.ac.jp/english/researchers_e/profile_e/?id=prof-guo_wei",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Unmanned aerial vehicle-based spatiotemporal phenotyping and growth modeling for forecasting potato yield",
+   "year": 2026,
+   "url": "https://doi.org/10.1002/ppj2.70078"
+  },
+  "idea_for_vis_nir_camera": "Capture the same crop plots weekly and test whether the time series of a red-edge or NIR index predicts final yield better than a single-date image."
+ },
+ {
+  "name": "Yuzhen Lu Lab, Biosystems and Agricultural Engineering",
+  "institution": "Michigan State University",
+  "department": "Department of Biosystems and Agricultural Engineering",
+  "country": "US",
+  "country_name": "United States",
+  "city": "East Lansing, Michigan",
+  "lat": 42.73,
+  "lng": -84.48,
+  "pis": [
+   "Yuzhen Lu"
+  ],
+  "areas": [
+   "fruit-veg",
+   "meat-fish",
+   "datasets",
+   "industrial"
+  ],
+  "focus": "Develops optical sensing and machine vision for specialty crops and food, including hyperspectral reflectance, scattering and transmission imaging for fruit defects and pests, structured-illumination imaging of poultry meat, and multispectral grading of sweetpotatoes.",
+  "current_work": [
+   {
+    "what": "Hyperspectral imaging to detect spotted wing Drosophila larvae inside blueberries",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.agrcom.2025.100096"
+   },
+   {
+    "what": "Multispectral vision-based sweetpotato grading and sorting system",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.atech.2026.102204"
+   },
+   {
+    "what": "Shortwave-infrared hyperspectral transmission imaging to detect pits in cherries",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.fbio.2025.108201"
+   },
+   {
+    "what": "Public structured-illumination reflectance imaging dataset for woody breast in broiler meat",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.dib.2025.111612"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://engineering.msu.edu/faculty/Yuzhen-Lu",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Development and systematic evaluation of an innovative multispectral vision-based sweetpotato grading and sorting system",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.atech.2026.102204"
+  },
+  "idea_for_vis_nir_camera": "Image blueberries or cherries with backlight (transmission) as well as front light and test whether NIR transmission bands reveal internal larvae or pits that reflectance misses."
+ },
+ {
+  "name": "Gold Lab: Grape Sensing, Pathology, and Extension (GrapeSPEC)",
+  "institution": "Cornell University (Cornell AgriTech)",
+  "department": "School of Integrative Plant Science, Plant Pathology and Plant-Microbe Biology Section",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Geneva, New York",
+  "lat": 42.88,
+  "lng": -77.03,
+  "pis": [
+   "Kaitlin M. Gold"
+  ],
+  "areas": [
+   "plant-disease",
+   "uav",
+   "phenotyping"
+  ],
+  "focus": "Studies how grape diseases change leaves and tests which changes sensors can detect, using leaf, drone, airborne (NASA AVIRIS) and satellite imaging spectroscopy for early detection of downy mildew and leafroll virus.",
+  "current_work": [
+   {
+    "what": "Automated high-throughput hyperspectral imaging for early detection of grapevine downy mildew and spray program monitoring",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1094/pdis-03-26-0540-sr"
+   },
+   {
+    "what": "Drone hyperspectral detection when grapevine leafroll virus and downy mildew occur together",
+    "year": 2026,
+    "evidence_url": "https://blogs.cornell.edu/goldlab/research"
+   },
+   {
+    "what": "HyperBird hyperspectral microscopic imaging robot for leaf-disc phenotyping (with Yu Jiang)",
+    "year": 2026,
+    "evidence_url": "https://blogs.cornell.edu/goldlab/research"
+   },
+   {
+    "what": "High-resolution commercial satellite imagery for grape downy mildew surveillance in New York",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1094/phyto-11-23-0432-r"
+   }
+  ],
+  "hardware": [
+   "HyperBird hyperspectral microscopic imaging robot",
+   "drone hyperspectral imager",
+   "NASA AVIRIS airborne data"
+  ],
+  "close_range": true,
+  "url": "https://blogs.cornell.edu/goldlab/research",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Understanding the impact of co-occurring diseases on aerial hyperspectral detection: A UAS case study with grapevine leafroll virus and downy mildew",
+   "year": 2026,
+   "url": "https://doi.org/10.1094/pdis-06-26-1163-sr"
+  },
+  "idea_for_vis_nir_camera": "Inoculate grape leaf discs with downy mildew and image them daily from day 0 to test how early the snapshot bands separate infected from mock-inoculated discs."
+ },
+ {
+  "name": "MeBioS Biophotonics Group",
+  "institution": "KU Leuven",
+  "department": "Department of Biosystems, Division of Mechatronics, Biostatistics and Sensors (MeBioS)",
+  "country": "BE",
+  "country_name": "Belgium",
+  "city": "Leuven",
+  "lat": 50.86,
+  "lng": 4.68,
+  "pis": [
+   "Wouter Saeys"
+  ],
+  "areas": [
+   "grain-seeds",
+   "fruit-veg",
+   "agri-crops",
+   "dl-classification",
+   "industrial"
+  ],
+  "focus": "Studies the interaction of light with biological tissue to build fast non-destructive sensors, using Vis/NIR spectroscopy and hyperspectral imaging for grain, forage, fruit and plant stress.",
+  "current_work": [
+   {
+    "what": "Hyperspectral deep learning to detect contaminating grains in bulk oats, with fluorescent tagging to cut labelling cost",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.saa.2025.125856"
+   },
+   {
+    "what": "Hyperspectral detection of maize kernels in forage",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2024.109336"
+   },
+   {
+    "what": "Early monitoring of drought stress in safflower with hyperspectral imaging and machine learning",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.stress.2024.100653"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.biw.kuleuven.be/biosyst/mebios/biophotonics-group",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Cost-efficient training of hyperspectral deep learning models for the detection of contaminating grains in bulk oats by fluorescent tagging",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.saa.2025.125856"
+  },
+  "idea_for_vis_nir_camera": "Spread oat or wheat kernels with a few percent of barley or other foreign grains on a tray and test per-kernel classification with the snapshot bands, using a stained subset to generate labels quickly."
+ },
+ {
+  "name": "Institute of Sugar Beet Research (IfZ), Sensors & Data Analysis",
+  "institution": "Institut für Zuckerrübenforschung (IfZ), affiliated institute of the University of Göttingen",
+  "department": "Head of Institute; Sensors & Data Analysis",
+  "country": "DE",
+  "country_name": "Germany",
+  "city": "Göttingen",
+  "lat": 51.54,
+  "lng": 9.93,
+  "pis": [
+   "Anne-Katrin Mahlein"
+  ],
+  "areas": [
+   "plant-disease",
+   "phenotyping",
+   "uav",
+   "calibration"
+  ],
+  "focus": "Plant pathology group that uses hyperspectral, multispectral and multisensor imaging from the lab to UAVs to detect and score sugar beet diseases such as Cercospora leaf spot and Rhizoctonia root rot.",
+  "current_work": [
+   {
+    "what": "Multisensor phenotyping platform configured for Cercospora leaf spot detection in sugar beet",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.atech.2024.100740"
+   },
+   {
+    "what": "SugarViT: vision transformer on UAV images for disease severity scoring in sugar beet",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1371/journal.pone.0318097"
+   },
+   {
+    "what": "Quality assurance procedures for hyperspectral imaging systems used with neural networks in plant phenotyping",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1186/s13007-024-01315-y"
+   },
+   {
+    "what": "Sun-induced fluorescence responses to Cercospora leaf spot in sugar beet (with FZ Juelich)",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1093/jxb/erag144"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.ifz-goettingen.de/en/institute/head-of-institute",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Configuration of a multisensor platform for advanced plant phenotyping and disease detection: Case study on Cercospora leaf spot in sugar beet",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.atech.2024.100740"
+  },
+  "idea_for_vis_nir_camera": "Follow the IfZ quality-assurance idea: image a reflectance standard and a fixed leaf sample every session to log camera drift, then score Cercospora-type leaf spots on inoculated leaves with the snapshot bands."
+ },
+ {
+  "name": "Institute of Bio- and Geosciences, Plant Sciences (IBG-2), Rascher group",
+  "institution": "Forschungszentrum Jülich",
+  "department": "IBG-2: Plant Sciences",
+  "country": "DE",
+  "country_name": "Germany",
+  "city": "Jülich",
+  "lat": 50.91,
+  "lng": 6.41,
+  "pis": [
+   "Uwe Rascher"
+  ],
+  "areas": [
+   "agri-crops",
+   "phenotyping",
+   "calibration",
+   "uav"
+  ],
+  "focus": "Measures crop photosynthesis and stress with imaging spectroscopy and sun-induced chlorophyll fluorescence from close range, airborne and satellite platforms, and develops correction methods for close-range hyperspectral images.",
+  "current_work": [
+   {
+    "what": "Illumination correction for close-range hyperspectral images using spectral invariants and random forest regression",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.rse.2024.114467"
+   },
+   {
+    "what": "Downscaling full-spectrum sun-induced fluorescence of a mixed crop canopy to photosystem level",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.rse.2025.114739"
+   },
+   {
+    "what": "Sun-induced fluorescence response to Cercospora leaf spot in sugar beet (with IfZ Goettingen)",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1093/jxb/erag144"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.fz-juelich.de/profile/rascher_u",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Illumination correction for close-range hyperspectral images using spectral invariants and random forest regression",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.rse.2024.114467"
+  },
+  "idea_for_vis_nir_camera": "Image the same potted plants under sun, shade and changing cloud cover and test whether a band-ratio or invariant-based correction makes the snapshot camera's vegetation indices stable across illumination."
+ },
+ {
+  "name": "Hyperspectral, Drone Remote Sensing and Plant Phenomics Labs, Division of Agricultural Physics",
+  "institution": "ICAR-Indian Agricultural Research Institute (IARI)",
+  "department": "Division of Agricultural Physics",
+  "country": "IN",
+  "country_name": "India",
+  "city": "New Delhi",
+  "lat": 28.64,
+  "lng": 77.16,
+  "pis": [
+   "Rabi N. Sahoo"
+  ],
+  "areas": [
+   "agri-crops",
+   "plant-disease",
+   "uav",
+   "soil",
+   "phenotyping"
+  ],
+  "focus": "Uses proximal, drone and airborne hyperspectral data to estimate crop traits, nitrogen and water stress, pest damage and soil properties for Indian crops such as rice and wheat.",
+  "current_work": [
+   {
+    "what": "Hyperspectral detection of brown planthopper damage in rice",
+    "year": 2025,
+    "evidence_url": "https://www.iari.res.in/sci_db/sci_details.php?scid=UEk0b1dTUHZTMUJxV3NqQlI1b0luQT09"
+   },
+   {
+    "what": "Scaling plant chlorophyll retrieval from proximal to UAV hyperspectral data with a Gaussian process hybrid model (with IRRI and Univ. of Valencia)",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1080/01431161.2025.2546152"
+   },
+   {
+    "what": "Wheat biophysical variables from UAV hyperspectral data with machine learning and radiative transfer models",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2024.108942"
+   },
+   {
+    "what": "Digital mapping of DTPA-extractable soil micronutrients from AVIRIS-NG hyperspectral, Sentinel-2 and SRTM data",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2025.110905"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.iari.res.in/sci_db/sci_details.php?scid=UEk0b1dTUHZTMUJxV3NqQlI1b0luQT09",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Detecting Brown Planthopper, Nilaparvata lugens (Stal) Damage in Rice Using Hyperspectral Remote Sensing",
+   "year": 2025,
+   "url": "https://doi.org/10.1002/arch.70024"
+  },
+  "idea_for_vis_nir_camera": "Image rice or wheat plants with graded insect damage in pots and check whether the snapshot bands rank damage levels before visible yellowing."
+ },
+ {
+  "name": "Airborne Sensing Lab, QUT Centre for Robotics",
+  "institution": "Queensland University of Technology (QUT)",
+  "department": "Faculty of Engineering, School of Electrical Engineering & Robotics",
+  "country": "AU",
+  "country_name": "Australia",
+  "city": "Brisbane",
+  "lat": -27.48,
+  "lng": 153.03,
+  "pis": [
+   "Felipe Gonzalez"
+  ],
+  "areas": [
+   "weeds",
+   "uav",
+   "plant-disease",
+   "livestock",
+   "dl-classification"
+  ],
+  "focus": "Builds UAV platforms with multispectral, hyperspectral and other sensors and AI methods for precision agriculture, biosecurity, invasive weed mapping and wildlife monitoring.",
+  "current_work": [
+   {
+    "what": "Detection and mapping of invasive bitou bush with UAV multispectral and hyperspectral imagery and AI",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.rsase.2024.101151"
+   },
+   {
+    "what": "UAV search strategies for high-recall aerial detection (altitude versus coverage trade-off)",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.3390/rs18183129"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://www.qut.edu.au/about/our-people/academic-profiles/felipe.gonzalez",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Bitou bush detection and mapping using UAV-based multispectral and hyperspectral imagery and artificial intelligence",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.rsase.2024.101151"
+  },
+  "idea_for_vis_nir_camera": "Fly the snapshot camera over a weed-infested pasture at two heights and compare per-pixel weed versus grass classification accuracy against ground-truth quadrats."
+ },
+ {
+  "name": "Crop Science Group (Field Phenotyping Platform FIP)",
+  "institution": "ETH Zurich",
+  "department": "Institute of Agricultural Sciences, Department of Environmental Systems Science (D-USYS)",
+  "country": "CH",
+  "country_name": "Switzerland",
+  "city": "Zurich",
+  "lat": 47.38,
+  "lng": 8.55,
+  "pis": [
+   "Achim Walter"
+  ],
+  "areas": [
+   "phenotyping",
+   "uav",
+   "plant-disease",
+   "agri-crops",
+   "dl-classification"
+  ],
+  "focus": "Crop phenotyping group that runs the field phenotyping platform FIP and uses UAV multispectral, thermal and RGB imaging to follow senescence, stay-green and foliar disease in wheat and other crops.",
+  "current_work": [
+   {
+    "what": "UAV monitoring of cereal senescence showing that more frequent flights matter more than more spectral bands",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1186/s13007-024-01308-x"
+   },
+   {
+    "what": "High-throughput in-field detection and quantification of wheat foliar diseases with deep learning",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2024.109854"
+   }
+  ],
+  "hardware": [
+   "Field phenotyping platform FIP (Eschikon)"
+  ],
+  "close_range": false,
+  "url": "https://kp.ethz.ch/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Temporal resolution trumps spectral resolution in UAV-based monitoring of cereal senescence dynamics",
+   "year": 2024,
+   "url": "https://doi.org/10.1186/s13007-024-01308-x"
+  },
+  "idea_for_vis_nir_camera": "Image wheat or barley plots two to three times a week during grain filling and fit senescence curves from a few snapshot bands, testing the ETH finding that frequent low-band data beats rare hyperspectral flights."
+ },
+ {
+  "name": "Remote Sensing of Crops and Vegetation (SARChI Chair in Land Use Planning and Management)",
+  "institution": "University of KwaZulu-Natal (UKZN)",
+  "department": "Discipline of Geography",
+  "country": "ZA",
+  "country_name": "South Africa",
+  "city": "Pietermaritzburg",
+  "lat": -29.62,
+  "lng": 30.4,
+  "pis": [
+   "Onisimo Mutanga"
+  ],
+  "areas": [
+   "agri-crops",
+   "uav",
+   "water"
+  ],
+  "focus": "Uses UAV multispectral and thermal imaging and machine learning to estimate water stress and leaf water content in smallholder crops such as taro and maize, and remote sensing of vegetation, pests and invasive species more broadly.",
+  "current_work": [
+   {
+    "what": "Multi-temporal thermal and multispectral proximal sensing of taro water stress for smallholder farmers",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.atech.2025.101337"
+   },
+   {
+    "what": "Taro crop water status from UAV thermal-multispectral data and physiological indicators",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1007/s11119-025-10289-3"
+   },
+   {
+    "what": "Machine learning for crop water stress in smallholder farms from UAV multispectral imagery (with T. Mabhaudhi)",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.agwat.2026.110142"
+   }
+  ],
+  "hardware": [
+   "UAV multispectral and thermal cameras"
+  ],
+  "close_range": false,
+  "url": "https://agriculture-science.ukzn.ac.za/staff-profile/prof-onisimo-mutanga/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Multi-temporal analysis of taro crop water stress using high-resolution thermal and multispectral proximal sensing for improved resilience of smallholder farming",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.atech.2025.101337"
+  },
+  "idea_for_vis_nir_camera": "Grow a leafy crop in pots under three watering levels and test whether NIR and red-edge band indices from the snapshot camera track leaf water content measured by weighing leaf discs."
+ },
+ {
+  "name": "Sensing for Precision Agriculture, Institute of Agricultural and Biosystems Engineering",
+  "institution": "Agricultural Research Organization (ARO) - Volcani Institute",
+  "department": "Institute of Agricultural and Biosystems Engineering; Department of Growth Production and Environmental Systems Engineering",
+  "country": "IL",
+  "country_name": "Israel",
+  "city": "Rishon LeZion",
+  "lat": 31.99,
+  "lng": 34.82,
+  "pis": [
+   "Victor Alchanatis"
+  ],
+  "areas": [
+   "agri-crops",
+   "uav",
+   "phenotyping",
+   "fruit-veg",
+   "fusion"
+  ],
+  "focus": "Develops hyperspectral, thermal and multispectral imaging and computer vision for precision farming in field crops, orchards and greenhouses, and for non-destructive testing of fruit and vegetables after harvest.",
+  "current_work": [
+   {
+    "what": "UAV hyperspectral and thermal imagery to genetically dissect wheat stomatal conductance",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2025.110411"
+   },
+   {
+    "what": "Ensemble of UAV hyperspectral, thermal and RGB imagery to identify combined nitrogen and water deficiency in sesame (with Hebrew University)",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.isprsjprs.2025.02.011"
+   }
+  ],
+  "hardware": [
+   "UAV-borne hyperspectral, thermal and RGB cameras"
+  ],
+  "close_range": false,
+  "url": "https://www.agri.gov.il/en/author/victor/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Multimodal ensemble of UAV-borne hyperspectral, thermal, and RGB imagery to identify combined nitrogen and water deficiencies in field-grown sesame",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.isprsjprs.2025.02.011"
+  },
+  "idea_for_vis_nir_camera": "Set up a 2 x 2 pot trial (nitrogen and water, each high or low) and test whether snapshot band features can separate all four groups, not just stressed from unstressed."
+ },
+ {
+  "name": "Hydrology, Agriculture and Land Observation (HALO) Lab",
+  "institution": "King Abdullah University of Science and Technology (KAUST)",
+  "department": "",
+  "country": "SA",
+  "country_name": "Saudi Arabia",
+  "city": "Thuwal",
+  "lat": 22.31,
+  "lng": 39.1,
+  "pis": [
+   "Matthew F. McCabe"
+  ],
+  "areas": [
+   "agri-crops",
+   "uav",
+   "water",
+   "unmixing"
+  ],
+  "focus": "Uses UAVs, CubeSats and satellite data to estimate crop water use and plant health in desert agriculture, including drone multispectral and hyperspectral imaging and a hyperspectral CubeSat mission.",
+  "current_work": [
+   {
+    "what": "Framework for crop water productivity estimation from UAV observations of summer maize",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.agwat.2025.109621"
+   },
+   {
+    "what": "KAUSTSat: Saudi Arabia's first hyperspectral CubeSat mission for Earth observation",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1029/2025ea004729"
+   },
+   {
+    "what": "Review of UAV-satellite synergies for crop monitoring",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.isprsjprs.2026.06.038"
+   },
+   {
+    "what": "S3ViT: self-supervised spectral vision transformer for hyperspectral unmixing",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.3389/frsen.2026.1812755"
+   }
+  ],
+  "hardware": [
+   "KAUSTSat hyperspectral CubeSat",
+   "UAVs"
+  ],
+  "close_range": false,
+  "url": "https://halo.kaust.edu.sa/people",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "UAV-satellite synergies for crop monitoring: current landscape, challenges, and future directions",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.isprsjprs.2026.06.038"
+  },
+  "idea_for_vis_nir_camera": "Fly the snapshot camera over a field on the same day as a Sentinel-2 overpass and test how well its band indices, averaged to 10 m pixels, match the satellite values."
+ },
+ {
+  "name": "Food Nondestructive Detection group (Ouyang Qin)",
+  "institution": "Jiangsu University",
+  "department": "School of Food and Biological Engineering",
+  "country": "CN",
+  "country_name": "China",
+  "city": "Zhenjiang",
+  "lat": 32.2,
+  "lng": 119.51,
+  "pis": [
+   "Qin Ouyang"
+  ],
+  "areas": [
+   "meat-fish",
+   "food-fraud",
+   "microscopy",
+   "dl-classification"
+  ],
+  "focus": "Uses hyperspectral imaging and hyperspectral microscope imaging with deep learning to measure quality of tea, seafood and other foods and to classify foodborne bacteria.",
+  "current_work": [
+   {
+    "what": "Hyperspectral imaging of chemical changes during shrimp flesh deterioration (with Quansheng Chen)",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.foodchem.2025.143997"
+   },
+   {
+    "what": "SIFNet spectrum-image fusion network for hyperspectral quality grading of crude tea",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2026.111441"
+   },
+   {
+    "what": "Hyperspectral microscope imaging to predict matcha colour indicators",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.foodcont.2024.110531"
+   },
+   {
+    "what": "3D-GhostNet for foodborne bacteria classification with hyperspectral microscopic imaging",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.snb.2024.135706"
+   }
+  ],
+  "hardware": [
+   "hyperspectral microscope imaging system"
+  ],
+  "close_range": true,
+  "url": "https://faculty.ujs.edu.cn/ouyangqin/zh_CN/index.htm",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "SIFNet: A spectrum-image fusion neural network in hyperspectral imaging for intelligent quality assessment of crude tea to ensure tea product availability",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.compag.2026.111441"
+  },
+  "idea_for_vis_nir_camera": "Image peeled shrimp or fish fillets daily in cold storage and test whether combining band values with simple texture features predicts storage day better than either alone."
+ },
+ {
+  "name": "Centro de Agroingeniería (Agricultural Engineering Centre), computer vision and spectroscopy",
+  "institution": "Instituto Valenciano de Investigaciones Agrarias (IVIA)",
+  "department": "Centro de Agroingeniería",
+  "country": "ES",
+  "country_name": "Spain",
+  "city": "Moncada, Valencia",
+  "lat": 39.59,
+  "lng": -0.4,
+  "pis": [
+   "José Blasco Ivars",
+   "Sergio Cubero García"
+  ],
+  "areas": [
+   "fruit-veg",
+   "agri-crops",
+   "plant-disease",
+   "dl-classification"
+  ],
+  "focus": "Builds computer vision and hyperspectral and Vis/NIR systems for in-line inspection of fruit quality and safety, early detection of postharvest disease, and nutrient diagnosis in citrus.",
+  "current_work": [
+   {
+    "what": "SPEC-IA project: automated in-line inspection of internal fruit quality and safety with Vis/NIR spectroscopy and AI (PID2023-150192OR-C31)",
+    "year": 2025,
+    "evidence_url": "https://ivia.gva.es/es/centro-de-agroingenieria"
+   },
+   {
+    "what": "Foliar nutrient estimation in 'Clementina de Nules' mandarin through hyperspectral imaging with leaf-age discrimination",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1007/s11104-025-08122-x"
+   },
+   {
+    "what": "Comparison of spectral analysis and hyperspectral imaging with CNNs for nutrient diagnosis in citrus",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.eswa.2025.130517"
+   },
+   {
+    "what": "Early-stage anthracnose detection in mango with hyperspectral imaging and machine learning",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.postharvbio.2023.112732"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://ivia.gva.es/es/centro-de-agroingenieria",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Machine learning for non-destructive nutrient diagnosis in citrus: comparing spectral analysis and hyperspectral imaging with CNNs",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.eswa.2025.130517"
+  },
+  "idea_for_vis_nir_camera": "Inoculate mangoes or citrus with a fungal pathogen, image them twice a day after inoculation and measure how many hours before visible lesions the snapshot bands separate infected from control fruit."
+ },
+ {
+  "name": "Food process analytical technologies group (Barbin), Laboratório de Refrigeração",
+  "institution": "Universidade Estadual de Campinas (UNICAMP)",
+  "department": "Faculdade de Engenharia de Alimentos (FEA), Departamento de Engenharia e Tecnologia de Alimentos",
+  "country": "BR",
+  "country_name": "Brazil",
+  "city": "Campinas",
+  "lat": -22.82,
+  "lng": -47.07,
+  "pis": [
+   "Douglas Fernandes Barbin"
+  ],
+  "areas": [
+   "food-fraud",
+   "fruit-veg",
+   "meat-fish",
+   "dl-classification"
+  ],
+  "focus": "Uses computer vision, NIR hyperspectral imaging and NIR spectroscopy to measure composition, detect adulteration and classify food products such as cheese, fruit, cocoa and poultry.",
+  "current_work": [
+   {
+    "what": "NIR hyperspectral imaging to determine cheese chemical composition",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.jfca.2024.105994"
+   },
+   {
+    "what": "NIR hyperspectral imaging to predict physicochemical properties of cape gooseberry",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.jfoodeng.2024.111991"
+   },
+   {
+    "what": "Hyperspectral imaging and portable NIR for biodegradable cassava starch films",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.saa.2025.125857"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://portal.dados.unicamp.br/perfil?docente=308197&nome_programa=&nome_unidade=FACULDADE+DE+ENGENHARIA+DE+ALIMENTOS&origem=&sigla_unidade=FEA",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Application of near-infrared hyperspectral imaging for determination of cheese chemical composition",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.jfca.2024.105994"
+  },
+  "idea_for_vis_nir_camera": "Image slices of cheese (or cocoa beans) with known moisture and fat and test how far the 700-1000 nm bands of the snapshot camera can go compared with the published NIR-HSI results."
+ },
+ {
+  "name": "Agricultural machinery and proximal optical sensing group (Beghi)",
+  "institution": "Università degli Studi di Milano",
+  "department": "Department of Agricultural and Environmental Sciences - Production, Landscape, Agroenergy (DiSAA)",
+  "country": "IT",
+  "country_name": "Italy",
+  "city": "Milan",
+  "lat": 45.47,
+  "lng": 9.23,
+  "pis": [
+   "Roberto Beghi"
+  ],
+  "areas": [
+   "agri-crops",
+   "plant-disease",
+   "fruit-veg",
+   "lowcost",
+   "uav",
+   "food-fraud"
+  ],
+  "focus": "Develops low-cost and miniaturised optical sensors, including a cost-effective hyperspectral prototype, compact multispectral imaging and stand-alone LED sensors, for vineyard monitoring, grape ripeness and food quality.",
+  "current_work": [
+   {
+    "what": "Cost-effective IoT hyperspectral prototype for distributed agri-food product monitoring",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.4081/jae.2025.1664"
+   },
+   {
+    "what": "Compact multispectral imaging platform for vine water status and grape quality (O4A project)",
+    "year": 2026,
+    "evidence_url": "https://air.unimi.it/cris/rp/rp05603"
+   },
+   {
+    "what": "Miniaturised spectral systems on autonomous UAVs for detecting grapevine downy mildew (Plasmopara viticola)",
+    "year": 2026,
+    "evidence_url": "https://air.unimi.it/cris/rp/rp05603"
+   },
+   {
+    "what": "Autonomous IoT spectral sensing with chemometrics to predict grape ripening parameters",
+    "year": 2025,
+    "evidence_url": "https://air.unimi.it/cris/rp/rp05603"
+   }
+  ],
+  "hardware": [
+   "cost-effective IoT hyperspectral prototype",
+   "compact multispectral imaging platform",
+   "stand-alone LED sensors"
+  ],
+  "close_range": true,
+  "url": "https://air.unimi.it/cris/rp/rp05603",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Cost-effective IoT hyperspectral prototype for distributed agri-food product monitoring",
+   "year": 2025,
+   "url": "https://doi.org/10.4081/jae.2025.1664"
+  },
+  "idea_for_vis_nir_camera": "Mount the snapshot camera at a fixed spot in a vineyard row and log grape cluster images every day through veraison to test whether band ratios track sugar content measured on sampled berries."
+ },
+ {
+  "name": "NaPPI - National Plant Phenotyping Infrastructure",
+  "institution": "University of Helsinki, with the University of Eastern Finland (UEF) spectromics node",
+  "department": "Department of Agricultural Sciences / Department of Biosciences (Helsinki); UEF spectromics laboratory (Kuopio)",
+  "country": "FI",
+  "country_name": "Finland",
+  "city": "Helsinki",
+  "lat": 60.23,
+  "lng": 25.02,
+  "pis": [
+   "Kristiina Himanen",
+   "Markku Keinänen"
+  ],
+  "areas": [
+   "phenotyping",
+   "agri-crops",
+   "datasets"
+  ],
+  "focus": "National plant phenotyping facility: high-throughput RGB, thermal and chlorophyll fluorescence imaging of plants at the Viikki greenhouses, and a UEF spectral imaging laboratory covering 250-5000 nm for reflectance, transmittance and fluorescence imaging of plants.",
+  "current_work": [
+   {
+    "what": "Pipeline for macro- and microscale hyperspectral imaging and classification of root systems (UEF node with UiT Tromso)",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1186/s13007-024-01297-x"
+   },
+   {
+    "what": "Image-based phenotyping of Nordic faba bean genetic resources for water deficit responses",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1007/s10722-026-02832-6"
+   }
+  ],
+  "hardware": [
+   "high-throughput phenotyping units with RGB, infrared thermal and PAM chlorophyll fluorescence imaging",
+   "UEF spectral imaging instruments covering 250-5000 nm"
+  ],
+  "close_range": true,
+  "url": "https://www.helsinki.fi/en/infrastructures/national-plant-phenotyping/contact",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Advancing hyperspectral imaging techniques for root systems: a new pipeline for macro- and microscale image acquisition and classification",
+   "year": 2024,
+   "url": "https://doi.org/10.1186/s13007-024-01297-x"
+  },
+  "idea_for_vis_nir_camera": "Offer the snapshot camera as an add-on sensor in a phenotyping greenhouse and compare its band indices with the facility's chlorophyll fluorescence readings on the same drought-stressed plants."
+ },
+ {
+  "name": "Environmental Microbial and Food Safety Laboratory (EMFSL), sensing technologies team",
+  "institution": "USDA Agricultural Research Service, Beltsville Agricultural Research Center",
+  "department": "Environmental Microbial & Food Safety Laboratory",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Beltsville, Maryland",
+  "lat": 39.03,
+  "lng": -76.93,
+  "pis": [
+   "Moon S. Kim"
+  ],
+  "areas": [
+   "fruit-veg",
+   "grain-seeds",
+   "food-fraud",
+   "meat-fish"
+  ],
+  "focus": "Develops hyperspectral, multispectral fluorescence and Raman imaging for food safety: contamination and disease on fresh produce, bruises, aflatoxin in grain, allergens in nut products, and with NASA, spectral imaging to monitor crops grown in space-mission growth chambers.",
+  "current_work": [
+   {
+    "what": "Deep learning on fluorescence hyperspectral images to classify bruised mandarin oranges",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.postharvbio.2025.113724"
+   },
+   {
+    "what": "Multispectral fluorescence imaging to detect, and UV-C to disinfect, bacterial biofilms on surfaces",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1364/oe.581002"
+   },
+   {
+    "what": "Raman hyperspectral imaging to identify aflatoxin contamination in corn kernels",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.jfp.2024.100335"
+   },
+   {
+    "what": "Spectral imaging with NASA to monitor fresh crops for contamination and disease in space growth chambers",
+    "year": 2026,
+    "evidence_url": "https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/emfsl/"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/emfsl/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Deep learning approaches for bruised mandarin orange classification by fluorescence hyperspectral imaging",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.postharvbio.2025.113724"
+  },
+  "idea_for_vis_nir_camera": "Add a UV-A LED ring to the snapshot camera and test whether fluorescence images reveal fresh bruises on citrus or apples that are hard to see under white light."
+ },
+ {
+  "name": "Plant Phenomics and Advanced Sensing Systems (Ge lab)",
+  "institution": "University of Nebraska-Lincoln",
+  "department": "Department of Biological Systems Engineering",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Lincoln, Nebraska",
+  "lat": 40.83,
+  "lng": -96.66,
+  "pis": [
+   "Yufeng Ge"
+  ],
+  "areas": [
+   "phenotyping",
+   "agri-crops",
+   "uav",
+   "dl-classification"
+  ],
+  "focus": "Sensor-based plant phenotyping with leaf and canopy VIS/NIR reflectance, UAV hyperspectral imaging and high-throughput field and greenhouse systems, mainly for maize nitrogen status and genetics.",
+  "current_work": [
+   {
+    "what": "Optimised maize nitrogen stress indices from UAV hyperspectral imagery in complex field conditions",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1007/s11119-024-10205-1"
+   },
+   {
+    "what": "Heritability, heterosis and hybrid/inbred classification from maize leaf hyperspectral signals under changing soil nitrogen",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1002/csc2.70073"
+   },
+   {
+    "what": "DeepSpecN: PROSPECT-PRO radiative transfer combined with a Conv-Transformer to estimate leaf nitrogen from reflectance",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.plaphe.2025.100125"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://bse.unl.edu/person/yufeng-ge/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Heritability, heterosis, and hybrid/inbred classification ability of maize leaf hyperspectral signals under changing soil nitrogen",
+   "year": 2025,
+   "url": "https://doi.org/10.1002/csc2.70073"
+  },
+  "idea_for_vis_nir_camera": "Image maize or wheat plots under several nitrogen rates and test which pairs of snapshot bands give the most robust nitrogen index across growth stages and sun angles."
+ },
+ {
+  "name": "CITRA - Centro de Investigación y Transferencia en Riego y Agroclimatología",
+  "institution": "Universidad de Talca",
+  "department": "",
+  "country": "CL",
+  "country_name": "Chile",
+  "city": "Talca",
+  "lat": -35.4,
+  "lng": -71.63,
+  "pis": [
+   "Samuel Ortega-Farías"
+  ],
+  "areas": [
+   "agri-crops",
+   "uav",
+   "water",
+   "fruit-veg"
+  ],
+  "focus": "Irrigation and agroclimatology centre that uses drones with multispectral and thermal cameras, canopy reflectance indices and machine learning to detect water stress and manage irrigation in vineyards, olive and cherry orchards.",
+  "current_work": [
+   {
+    "what": "Olive tree water status from canopy spectral reflectance indices",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1007/s00271-024-00967-x"
+   },
+   {
+    "what": "Review of recent advances in water management with UAV-based technologies",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1007/s00271-025-01002-3"
+   },
+   {
+    "what": "Thermal physiological indicators for water-stress thresholds in drip-irrigated cherry trees",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1007/s00271-024-00916-8"
+   }
+  ],
+  "hardware": [
+   "drones with multispectral and thermal cameras"
+  ],
+  "close_range": false,
+  "url": "https://citra.utalca.cl/investigacion/uso-de-drones-en-agricultura/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Assessing olive tree water status using canopy spectral reflectance indices",
+   "year": 2024,
+   "url": "https://doi.org/10.1007/s00271-024-00967-x"
+  },
+  "idea_for_vis_nir_camera": "Image orchard or vine canopies at midday on irrigated and deficit-irrigated rows and compare snapshot band indices with stem water potential measured with a pressure chamber."
+ },
+ {
+  "name": "Seed science and seed imaging, Department of Agroecology (Flakkebjerg)",
+  "institution": "Aarhus University",
+  "department": "Department of Agroecology (Crop Genetics and Biotechnology; Crop Health)",
+  "country": "DK",
+  "country_name": "Denmark",
+  "city": "Slagelse (Flakkebjerg)",
+  "lat": 55.32,
+  "lng": 11.39,
+  "pis": [
+   "Fiona R. Hay",
+   "René Gislum"
+  ],
+  "areas": [
+   "grain-seeds",
+   "phenotyping",
+   "dl-classification"
+  ],
+  "focus": "Seed research group that uses multispectral imaging (VideometerLab, 19 wavelengths), NIR spectroscopy and machine vision to characterise, identify and test seeds for genebanks and seed production.",
+  "current_work": [
+   {
+    "what": "Automated scoring of 11 morphological descriptors in 950 rice genebank accessions with 19-band multispectral imaging (with AfricaRice and Videometer)",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.15258/sst.2026.54.3.14"
+   },
+   {
+    "what": "Seed identification with machine vision: comparison of machine learning features and models",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2024.109884"
+   }
+  ],
+  "hardware": [
+   "VideometerLab multispectral imaging instrument (19 wavelengths)"
+  ],
+  "close_range": true,
+  "url": "https://pure.au.dk/portal/en/persons/fiona-hay",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Automated seed characterisation of rice genebank accessions through multispectral image analysis",
+   "year": 2026,
+   "url": "https://doi.org/10.15258/sst.2026.54.3.14"
+  },
+  "idea_for_vis_nir_camera": "Image single seeds of several varieties on a dark tray under diffuse LED light and test whether the snapshot camera's bands classify variety, seed coat colour and damaged seeds as well as the published 19-band results."
+ },
+ {
+  "name": "Stored-grain and agri-food imaging research (Jayas)",
+  "institution": "University of Manitoba",
+  "department": "Department of Biosystems Engineering, Price Faculty of Engineering",
+  "country": "CA",
+  "country_name": "Canada",
+  "city": "Winnipeg",
+  "lat": 49.81,
+  "lng": -97.13,
+  "pis": [
+   "Digvir S. Jayas"
+  ],
+  "areas": [
+   "grain-seeds",
+   "food-fraud"
+  ],
+  "focus": "Works on grain storage and on digital, X-ray and hyperspectral imaging for grading grain, flour and grain-based foods.",
+  "current_work": [
+   {
+    "what": "Classification of wheat flour types with hyperspectral imaging and machine learning (with Ilam University, Iran)",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.infrared.2024.105520"
+   },
+   {
+    "what": "Hyperspectral imaging to characterise quality of fava bean-fortified bread",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.3390/foods13020231"
+   },
+   {
+    "what": "Review of AI-driven grain storage technologies",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.jspr.2025.102588"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://www.umanitoba.ca/engineering/faculty-staff/biosystems-engineering/digvir-jayas",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Classification of different wheat flour types using hyperspectral imaging and machine learning techniques",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.infrared.2024.105520"
+  },
+  "idea_for_vis_nir_camera": "Image flour samples with increasing amounts of a cheaper flour mixed in and test whether the snapshot bands detect adulteration levels of a few percent."
+ },
+ {
+  "name": "Precision Agricultural Engineering Program (Ampatzidis), SWFREC",
+  "institution": "University of Florida, IFAS",
+  "department": "Agricultural and Biological Engineering; Southwest Florida Research and Education Center",
+  "country": "US",
+  "country_name": "United States",
+  "city": "Immokalee, Florida",
+  "lat": 26.46,
+  "lng": -81.44,
+  "pis": [
+   "Yiannis Ampatzidis"
+  ],
+  "areas": [
+   "plant-disease",
+   "agri-crops",
+   "uav",
+   "livestock",
+   "band-selection"
+  ],
+  "focus": "Uses UAV multispectral and thermal imaging, hyperspectral imaging and machine learning for early pest and disease detection in specialty crops and for nutrient monitoring of grazed pastures.",
+  "current_work": [
+   {
+    "what": "Early detection of spider mite stress in hibiscus with hyperspectral imaging, aimed at designing application-oriented multispectral sensors",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2025.111369"
+   },
+   {
+    "what": "Early, stage-specific detection of rice blast (Magnaporthe oryzae) on leaves with hyperspectral imaging",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.compag.2026.111977"
+   },
+   {
+    "what": "Multinutrient and nitrogen monitoring in Bahiagrass pastures from UAV multispectral imagery",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.1016/j.atech.2026.102446"
+   },
+   {
+    "what": "AgriSenAI software for automated UAV thermal and multispectral image processing",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.softx.2025.102083"
+   }
+  ],
+  "hardware": [],
+  "close_range": false,
+  "url": "https://abe.ufl.edu/people/faculty/yiannis-ampatzidis/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Early detection of spider mite stress in hibiscus using hyperspectral imaging and machine learning framework: toward application-oriented multispectral sensing",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.compag.2025.111369"
+  },
+  "idea_for_vis_nir_camera": "Infest potted ornamentals or vegetables with spider mites, image daily, and check whether the bands the UF study selected from hyperspectral data are close to the snapshot camera's bands; if so, the camera could be a direct low-cost version."
+ },
+ {
+  "name": "Food authenticity spectroscopy and hyperspectral imaging (Institute for Global Food Security collaborators)",
+  "institution": "Queen's University Belfast",
+  "department": "School of Mathematics and Physics; School of Biological Sciences",
+  "country": "GB",
+  "country_name": "United Kingdom",
+  "city": "Belfast",
+  "lat": 54.58,
+  "lng": -5.93,
+  "pis": [
+   "Mike Hardy",
+   "Simon A. Haughey"
+  ],
+  "areas": [
+   "food-fraud",
+   "meat-fish",
+   "dl-classification"
+  ],
+  "focus": "Uses NIR spectroscopy, hyperspectral imaging, Raman and chemometrics to check food freshness and authenticity, such as fish freshness and the animal species of origin in cheese, working with Christopher Elliott's food fraud group.",
+  "current_work": [
+   {
+    "what": "Hyperspectral imaging and machine learning to assess fish freshness, comparing head and body regions",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.1016/j.chemolab.2023.105059"
+   },
+   {
+    "what": "Pre-trial study identifying species of origin in halloumi cheese with NIR and hyperspectral imaging",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.3390/analytica5010002"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://pure.qub.ac.uk/en/persons/mike-hardy-2/",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Does the fish rot from the head? Hyperspectral imaging and machine learning for the evaluation of fish freshness",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.chemolab.2023.105059"
+  },
+  "idea_for_vis_nir_camera": "Image whole fish on ice every day and compare the eye, gill and skin regions to find which body region gives the clearest freshness signal in the snapshot bands."
+ },
+ {
+  "name": "Hyperspectral mycotoxin detection group (Sang-Heon Lee)",
+  "institution": "Adelaide University (formerly University of South Australia)",
+  "department": "UniSA STEM (Mawson Lakes campus)",
+  "country": "AU",
+  "country_name": "Australia",
+  "city": "Adelaide (Mawson Lakes)",
+  "lat": -34.81,
+  "lng": 138.62,
+  "pis": [
+   "Sang-Heon Lee",
+   "Ivan Lee"
+  ],
+  "areas": [
+   "grain-seeds",
+   "band-selection",
+   "dl-classification"
+  ],
+  "focus": "Develops hyperspectral imaging with band selection and 3D deep learning to detect and grade aflatoxin B1 contamination in almonds, maize and other nuts and grains, with Lethbridge College (Canada) and IIT Kharagpur (India).",
+  "current_work": [
+   {
+    "what": "3D Inception-ResNet deep learning to detect aflatoxin B1 in almonds from hyperspectral images",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.3390/toxins17040156"
+   },
+   {
+    "what": "Aflatoxin B1 contamination levels in almond kernels from short-wave infrared hyperspectral images",
+    "year": 2025,
+    "evidence_url": "https://doi.org/10.1016/j.aac.2025.03.006"
+   },
+   {
+    "what": "Hybrid spectral band selection for aflatoxin B1 detection with hyperspectral imaging",
+    "year": 2024,
+    "evidence_url": "https://doi.org/10.3390/app14209313"
+   },
+   {
+    "what": "Attention-guided 3D network for aflatoxin B1 classification in almonds",
+    "year": 2026,
+    "evidence_url": "https://doi.org/10.3390/toxins18020076"
+   }
+  ],
+  "hardware": [],
+  "close_range": true,
+  "url": "https://adelaide.edu.au/people/sang-heon.lee",
+  "url_checked": true,
+  "recent_paper": {
+   "title": "Squeeze-Excitation Attention-Guided 3D Inception ResNet for Aflatoxin B1 Classification in Almonds Using Hyperspectral Imaging",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/toxins18020076"
+  },
+  "idea_for_vis_nir_camera": "Image almonds or maize kernels under UV-A and white light and test whether the snapshot bands flag kernels with the bright-greenish-yellow fluorescence linked to aflatoxin-producing moulds, confirmed with a lab test on a subset."
+ }
+]
