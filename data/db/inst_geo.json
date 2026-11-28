@@ -17998,5 +17998,104 @@
   "lat": -36.71131,
   "lng": 142.19981,
   "home": "https://wcma.vic.gov.au"
+ },
+ "I1334415907": {
+  "name": "University Medical Center Groningen",
+  "cc": "NL",
+  "type": "healthcare",
+  "city": "Groningen",
+  "lat": 53.21917,
+  "lng": 6.56667,
+  "home": "https://www.umcg.nl"
+ },
+ "I165390105": {
+  "name": "University of South Africa",
+  "cc": "ZA",
+  "type": "education",
+  "city": "Pretoria",
+  "lat": -25.74486,
+  "lng": 28.18783,
+  "home": "https://www.unisa.ac.za/"
+ },
+ "I11983389": {
+  "name": "Manchester Metropolitan University",
+  "cc": "GB",
+  "type": "education",
+  "city": "Manchester",
+  "lat": 53.48094940185547,
+  "lng": -2.2374300956726074,
+  "home": "https://www.mmu.ac.uk"
+ },
+ "I58918642": {
+  "name": "Sofia University \"St. Kliment Ohridski\"",
+  "cc": "BG",
+  "type": "education",
+  "city": "Sofia",
+  "lat": 42.69751,
+  "lng": 23.32415,
+  "home": "https://www.uni-sofia.bg/"
+ },
+ "I68986083": {
+  "name": "Northwest Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Lanzhou",
+  "lat": 36.057010650634766,
+  "lng": 103.8398666381836,
+  "home": "https://www.nwnu.edu.cn"
+ },
+ "I66513531": {
+  "name": "Fayoum University",
+  "cc": "EG",
+  "type": "education",
+  "city": "Al Fayyum",
+  "lat": 29.30994987487793,
+  "lng": 30.841800689697266,
+  "home": "https://www.fayoum.edu.eg"
+ },
+ "I4210099699": {
+  "name": "University of Jeddah",
+  "cc": "SA",
+  "type": "education",
+  "city": "Jeddah",
+  "lat": 21.49012,
+  "lng": 39.18624,
+  "home": "https://uj.edu.sa"
+ },
+ "I16566446": {
+  "name": "National Pingtung University of Science and Technology",
+  "cc": "TW",
+  "type": "education",
+  "city": "Pingtung City",
+  "lat": 22.671350479125977,
+  "lng": 120.4881362915039,
+  "home": "http://www.npust.edu.tw/index_en.aspx"
+ },
+ "I146071755": {
+  "name": "Kunming University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Kunming",
+  "lat": 24.977222442626953,
+  "lng": 102.79444122314453,
+  "home": "http://en.kmu.edu.cn/"
+ },
+ "I4387152698": {
+  "name": "Atlantic Technological University",
+  "cc": "IE",
+  "type": "education",
+  "city": "Ireland",
+  "lat": 53.0,
+  "lng": -8.0,
+  "home": "https://www.atu.ie"
+ },
+ "I4402554118": {
+  "name": "Taylor Geospatial Institute",
+  "cc": "US",
+  "type": "facility",
+  "city": "St Louis",
+  "lat": 38.62727,
+  "lng": -90.19789,
+  "home": "https://taylorgeospatial.org"
  }
 }

@@ -4,14 +4,14 @@
    "from": "1960-01-01",
    "to": "1993-06-02",
    "n": 7162,
-   "next": 1,
-   "done": false
+   "next": 37,
+   "done": true
   },
   {
    "from": "1993-06-03",
    "to": "2001-10-10",
    "n": 8622,
-   "next": 1,
+   "next": 26,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.0
+ "progress": 0.047
 }
