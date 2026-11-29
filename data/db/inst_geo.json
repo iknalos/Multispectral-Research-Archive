@@ -18097,5 +18097,41 @@
   "lat": 38.62727,
   "lng": -90.19789,
   "home": "https://taylorgeospatial.org"
+ },
+ "I23632641": {
+  "name": "Shanghai University of Electric Power",
+  "cc": "CN",
+  "type": "education",
+  "city": "Yangpu",
+  "lat": 31.26193,
+  "lng": 121.51904,
+  "home": "http://www.shiep.edu.cn/"
+ },
+ "I4210156189": {
+  "name": "Shanghai Dianji University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "https://www.sdju.edu.cn"
+ },
+ "I4210158774": {
+  "name": "Zhejiang Taizhou Hospital",
+  "cc": "CN",
+  "type": "healthcare",
+  "city": "Linhai",
+  "lat": 28.85535,
+  "lng": 121.1447,
+  "home": "http://www.tzhospital.com/ywb/index.html"
+ },
+ "I4387156168": {
+  "name": "Institute for Agricultural and Forest Systems in the Mediterranean",
+  "cc": "IT",
+  "type": "government",
+  "city": "Portici",
+  "lat": 40.81563,
+  "lng": 14.33716,
+  "home": "https://isafom.cnr.it"
  }
 }
