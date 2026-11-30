@@ -18133,5 +18133,32 @@
   "lat": 40.81563,
   "lng": 14.33716,
   "home": "https://isafom.cnr.it"
+ },
+ "I2800006345": {
+  "name": "Leiden University Medical Center",
+  "cc": "NL",
+  "type": "healthcare",
+  "city": "Leiden",
+  "lat": 52.158329010009766,
+  "lng": 4.493060111999512,
+  "home": "https://www.lumc.nl"
+ },
+ "I74872605": {
+  "name": "China Southern Power Grid (China)",
+  "cc": "CN",
+  "type": "company",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "http://eng.csg.cn/"
+ },
+ "I4405272762": {
+  "name": "Guangdong Power Grid Company (China)",
+  "cc": "CN",
+  "type": "company",
+  "city": "Guangzhou",
+  "lat": 23.11667,
+  "lng": 113.25,
+  "home": "https://www.gd.csg.cn"
  }
 }

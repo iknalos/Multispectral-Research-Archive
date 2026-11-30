@@ -25,14 +25,14 @@
    "from": "2003-11-13",
    "to": "2005-12-14",
    "n": 6756,
-   "next": 18,
-   "done": false
+   "next": 35,
+   "done": true
   },
   {
    "from": "2005-12-15",
    "to": "2008-01-16",
    "n": 9584,
-   "next": 1,
+   "next": 45,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.096
+ "progress": 0.143
 }
