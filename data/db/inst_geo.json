@@ -18160,5 +18160,32 @@
   "lat": 23.11667,
   "lng": 113.25,
   "home": "https://www.gd.csg.cn"
+ },
+ "I152304114": {
+  "name": "Lamont-Doherty Earth Observatory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Sparkill",
+  "lat": 41.03121,
+  "lng": -73.92708,
+  "home": "http://www.ldeo.columbia.edu/"
+ },
+ "I4387155229": {
+  "name": "Centro de Estudos do Ambiente e do Mar",
+  "cc": "PT",
+  "type": "facility",
+  "city": "Aveiro",
+  "lat": 40.64575,
+  "lng": -8.64643,
+  "home": "https://www.cesam-la.pt"
+ },
+ "I4400009046": {
+  "name": "SRKR Engineering College",
+  "cc": "IN",
+  "type": "education",
+  "city": "Bhimavaram",
+  "lat": 16.54077911376953,
+  "lng": 81.5232162475586,
+  "home": "https://srkrec.edu.in"
  }
 }

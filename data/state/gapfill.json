@@ -32,28 +32,28 @@
    "from": "2005-12-15",
    "to": "2008-01-16",
    "n": 9584,
-   "next": 45,
-   "done": false
+   "next": 49,
+   "done": true
   },
   {
    "from": "2008-01-17",
    "to": "2009-02-01",
    "n": 4593,
-   "next": 1,
-   "done": false
+   "next": 25,
+   "done": true
   },
   {
    "from": "2009-02-02",
    "to": "2010-02-17",
    "n": 5281,
-   "next": 1,
-   "done": false
+   "next": 28,
+   "done": true
   },
   {
    "from": "2010-02-18",
    "to": "2011-03-06",
    "n": 5735,
-   "next": 1,
+   "next": 9,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.143
+ "progress": 0.19
 }
