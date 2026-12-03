@@ -53,21 +53,21 @@
    "from": "2010-02-18",
    "to": "2011-03-06",
    "n": 5735,
-   "next": 9,
-   "done": false
+   "next": 30,
+   "done": true
   },
   {
    "from": "2011-03-07",
    "to": "2012-03-21",
    "n": 6513,
-   "next": 1,
-   "done": false
+   "next": 34,
+   "done": true
   },
   {
    "from": "2012-03-22",
    "to": "2013-04-07",
    "n": 7464,
-   "next": 1,
+   "next": 9,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.19
+ "progress": 0.238
 }

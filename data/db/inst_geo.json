@@ -18187,5 +18187,50 @@
   "lat": 16.54077911376953,
   "lng": 81.5232162475586,
   "home": "https://srkrec.edu.in"
+ },
+ "I200763008": {
+  "name": "Justus-Liebig-Universität Gießen",
+  "cc": "DE",
+  "type": "education",
+  "city": "Giessen",
+  "lat": 50.58727,
+  "lng": 8.67554,
+  "home": "https://www.uni-giessen.de"
+ },
+ "I98461037": {
+  "name": "Tecnológico de Monterrey",
+  "cc": "MX",
+  "type": "education",
+  "city": "Monterrey",
+  "lat": 25.68435,
+  "lng": -100.31721,
+  "home": "https://tec.mx/"
+ },
+ "I133437993": {
+  "name": "Korea Institute of Ocean Science and Technology",
+  "cc": "KR",
+  "type": "facility",
+  "city": "Busan",
+  "lat": 35.10168,
+  "lng": 129.03004,
+  "home": "https://www.kiost.ac.kr/"
+ },
+ "I4210124748": {
+  "name": "Institute of Mountain Hazards and Environment",
+  "cc": "CN",
+  "type": "nonprofit",
+  "city": "Chengdu",
+  "lat": 30.66667,
+  "lng": 104.06667,
+  "home": "http://english.imde.cas.cn/"
+ },
+ "I89381930": {
+  "name": "Shangqiu Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shangqiu",
+  "lat": 34.45000076293945,
+  "lng": 115.6500015258789,
+  "home": "http://www.sqnc.edu.cn/"
  }
 }
