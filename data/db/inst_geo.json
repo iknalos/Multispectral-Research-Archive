@@ -18232,5 +18232,23 @@
   "lat": 34.45000076293945,
   "lng": 115.6500015258789,
   "home": "http://www.sqnc.edu.cn/"
+ },
+ "I27895137": {
+  "name": "Gembloux Agro-Bio Tech",
+  "cc": "BE",
+  "type": "education",
+  "city": "Gembloux",
+  "lat": 50.563377380371094,
+  "lng": 4.698999881744385,
+  "home": "http://www.gembloux.ulg.ac.be/"
+ },
+ "I344703621": {
+  "name": "Iğdır Üniversitesi",
+  "cc": "TR",
+  "type": "education",
+  "city": "Iğdır",
+  "lat": 39.92371,
+  "lng": 44.045,
+  "home": "https://www.igdir.edu.tr"
  }
 }

@@ -67,14 +67,14 @@
    "from": "2012-03-22",
    "to": "2013-04-07",
    "n": 7464,
-   "next": 9,
-   "done": false
+   "next": 39,
+   "done": true
   },
   {
    "from": "2013-04-08",
    "to": "2014-04-23",
    "n": 7386,
-   "next": 1,
+   "next": 33,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.238
+ "progress": 0.285
 }
