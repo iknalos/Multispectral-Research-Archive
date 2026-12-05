@@ -18250,5 +18250,77 @@
   "lat": 39.92371,
   "lng": 44.045,
   "home": "https://www.igdir.edu.tr"
+ },
+ "I40347166": {
+  "name": "University of Chicago",
+  "cc": "US",
+  "type": "education",
+  "city": "Chicago",
+  "lat": 41.85003,
+  "lng": -87.65005,
+  "home": "https://www.uchicago.edu"
+ },
+ "I63596082": {
+  "name": "Tunis El Manar University",
+  "cc": "TN",
+  "type": "education",
+  "city": "Tunis",
+  "lat": 36.81897,
+  "lng": 10.16579,
+  "home": "https://utm.rnu.tn/utm/fr/"
+ },
+ "I110120368": {
+  "name": "National Agency for New Technologies, Energy and Sustainable Economic Development",
+  "cc": "IT",
+  "type": "government",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "http://www.enea.it"
+ },
+ "I4391768241": {
+  "name": "State Key Laboratory For Conservation and Utilization of Subtropical Agro-Bioresources",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Nanning",
+  "lat": 22.81667,
+  "lng": 108.31667,
+  "home": "https://sklcusa.gxu.edu.cn"
+ },
+ "I4210153931": {
+  "name": "DY Patil Deemed to be University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Navi Mumbai",
+  "lat": 19.03681,
+  "lng": 73.01582,
+  "home": "https://dypatil.edu/"
+ },
+ "I15196421": {
+  "name": "University of Applied Sciences and Arts of Southern Switzerland",
+  "cc": "CH",
+  "type": "education",
+  "city": "Manno",
+  "lat": 46.02885,
+  "lng": 8.91824,
+  "home": "https://www.supsi.ch"
+ },
+ "I4210089050": {
+  "name": "NOAA National Environmental Satellite Data and Information Service",
+  "cc": "US",
+  "type": "government",
+  "city": "Silver Spring",
+  "lat": 38.99067,
+  "lng": -77.02609,
+  "home": "http://www.nesdis.noaa.gov/"
+ },
+ "I4210161772": {
+  "name": "Research Institute of Subtropical Foresty",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Hangzhou",
+  "lat": 30.052949905395508,
+  "lng": 119.9262924194336,
+  "home": "http://risfcaf.caf.ac.cn/"
  }
 }
