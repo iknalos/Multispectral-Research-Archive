@@ -18322,5 +18322,14 @@
   "lat": 30.052949905395508,
   "lng": 119.9262924194336,
   "home": "http://risfcaf.caf.ac.cn/"
+ },
+ "I51452335": {
+  "name": "Panjab University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chandigarh",
+  "lat": 30.73629,
+  "lng": 76.7884,
+  "home": "https://puchd.ac.in/"
  }
 }

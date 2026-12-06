@@ -88,14 +88,14 @@
    "from": "2015-05-11",
    "to": "2016-05-25",
    "n": 8885,
-   "next": 13,
-   "done": false
+   "next": 46,
+   "done": true
   },
   {
    "from": "2016-05-26",
    "to": "2017-06-11",
    "n": 9671,
-   "next": 1,
+   "next": 28,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.331
+ "progress": 0.377
 }
