@@ -95,21 +95,21 @@
    "from": "2016-05-26",
    "to": "2017-06-11",
    "n": 9671,
-   "next": 28,
-   "done": false
+   "next": 50,
+   "done": true
   },
   {
    "from": "2017-06-12",
    "to": "2017-12-19",
    "n": 4436,
-   "next": 1,
-   "done": false
+   "next": 24,
+   "done": true
   },
   {
    "from": "2017-12-20",
    "to": "2018-06-27",
    "n": 5999,
-   "next": 1,
+   "next": 16,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.377
+ "progress": 0.423
 }

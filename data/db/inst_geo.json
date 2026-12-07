@@ -18331,5 +18331,50 @@
   "lat": 30.73629,
   "lng": 76.7884,
   "home": "https://puchd.ac.in/"
+ },
+ "I163151358": {
+  "name": "Cyprus University of Technology",
+  "cc": "CY",
+  "type": "education",
+  "city": "Limassol",
+  "lat": 34.684059143066406,
+  "lng": 33.037940979003906,
+  "home": "https://www.cut.ac.cy"
+ },
+ "I133270356": {
+  "name": "Tianjin University of Technology and Education",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "https://www.tute.edu.cn"
+ },
+ "I17120543": {
+  "name": "National University of Modern Languages",
+  "cc": "PK",
+  "type": "education",
+  "city": "Islamabad",
+  "lat": 33.72148,
+  "lng": 73.04329,
+  "home": "https://www.numl.edu.pk/"
+ },
+ "I4210160522": {
+  "name": "China National Rice Research Institute",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Hangzhou",
+  "lat": 30.293649673461914,
+  "lng": 120.16142272949219,
+  "home": "http://www.chinariceinfo.com/english/"
+ },
+ "I4405260248": {
+  "name": "ERATOSTHENES Centre of Excellence",
+  "cc": "CY",
+  "type": "nonprofit",
+  "city": "Limassol",
+  "lat": 34.68406,
+  "lng": 33.03794,
+  "home": "https://eratosthenes.org.cy"
  }
 }
