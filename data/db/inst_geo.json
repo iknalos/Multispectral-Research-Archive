@@ -18376,5 +18376,59 @@
   "lat": 34.68406,
   "lng": 33.03794,
   "home": "https://eratosthenes.org.cy"
+ },
+ "I90267481": {
+  "name": "Umeå University",
+  "cc": "SE",
+  "type": "education",
+  "city": "Umeå",
+  "lat": 63.82842,
+  "lng": 20.25972,
+  "home": "https://www.umu.se"
+ },
+ "I83519826": {
+  "name": "Nanjing Medical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "https://www.njmu.edu.cn"
+ },
+ "I52354020": {
+  "name": "University of Almería",
+  "cc": "ES",
+  "type": "education",
+  "city": "Almería",
+  "lat": 36.83814,
+  "lng": -2.45974,
+  "home": "https://www.ual.es"
+ },
+ "I2799303410": {
+  "name": "Yozgat Bozok Üniversitesi",
+  "cc": "TR",
+  "type": "education",
+  "city": "Yozgat",
+  "lat": 39.82,
+  "lng": 34.80444,
+  "home": "https://www.bozok.edu.tr"
+ },
+ "I192341844": {
+  "name": "Universidade Politécnica de Viana do Castelo",
+  "cc": "PT",
+  "type": "education",
+  "city": "Viana do Castelo",
+  "lat": 41.69323,
+  "lng": -8.83287,
+  "home": "https://www.ipvc.pt"
+ },
+ "I4210109543": {
+  "name": "National Medical Research Center of Surgery named after A. Vishnevsky",
+  "cc": "RU",
+  "type": "healthcare",
+  "city": "Moscow",
+  "lat": 55.75222,
+  "lng": 37.61556,
+  "home": "https://www.vishnevskogo.ru"
  }
 }
