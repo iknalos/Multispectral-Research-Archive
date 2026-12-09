@@ -18430,5 +18430,23 @@
   "lat": 55.75222,
   "lng": 37.61556,
   "home": "https://www.vishnevskogo.ru"
+ },
+ "I83328450": {
+  "name": "Miami University",
+  "cc": "US",
+  "type": "education",
+  "city": "Oxford",
+  "lat": 39.50699996948242,
+  "lng": -84.74523162841797,
+  "home": "https://miamioh.edu"
+ },
+ "I155028946": {
+  "name": "Tribhuvan University",
+  "cc": "NP",
+  "type": "education",
+  "city": "Kathmandu",
+  "lat": 27.70169,
+  "lng": 85.3206,
+  "home": "https://tu.edu.np/"
  }
 }

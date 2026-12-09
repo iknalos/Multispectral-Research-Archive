@@ -109,21 +109,21 @@
    "from": "2017-12-20",
    "to": "2018-06-27",
    "n": 5999,
-   "next": 16,
-   "done": false
+   "next": 32,
+   "done": true
   },
   {
    "from": "2018-06-28",
    "to": "2019-01-04",
    "n": 6709,
-   "next": 1,
-   "done": false
+   "next": 35,
+   "done": true
   },
   {
    "from": "2019-01-05",
    "to": "2019-07-14",
    "n": 5276,
-   "next": 1,
+   "next": 10,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.423
+ "progress": 0.467
 }
