@@ -123,21 +123,21 @@
    "from": "2019-01-05",
    "to": "2019-07-14",
    "n": 5276,
-   "next": 10,
-   "done": false
+   "next": 28,
+   "done": true
   },
   {
    "from": "2019-07-15",
    "to": "2020-01-21",
    "n": 6851,
-   "next": 1,
-   "done": false
+   "next": 36,
+   "done": true
   },
   {
    "from": "2020-01-22",
    "to": "2020-07-29",
    "n": 5010,
-   "next": 1,
+   "next": 7,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.467
+ "progress": 0.512
 }

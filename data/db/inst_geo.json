@@ -18448,5 +18448,32 @@
   "lat": 27.70169,
   "lng": 85.3206,
   "home": "https://tu.edu.np/"
+ },
+ "I2801228662": {
+  "name": "Peking Union Medical College Hospital",
+  "cc": "CN",
+  "type": "healthcare",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.pumch.cn/index.html"
+ },
+ "I17721919": {
+  "name": "Shanxi Medical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Taiyuan",
+  "lat": 37.86944,
+  "lng": 112.56028,
+  "home": "https://www.sxmu.edu.cn"
+ },
+ "I4210117164": {
+  "name": "Luoyang Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Luoyang",
+  "lat": 34.67345,
+  "lng": 112.43684,
+  "home": "http://www.lynu.edu.cn/"
  }
 }
