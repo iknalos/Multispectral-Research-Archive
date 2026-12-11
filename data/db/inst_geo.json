@@ -18475,5 +18475,32 @@
   "lat": 34.67345,
   "lng": 112.43684,
   "home": "http://www.lynu.edu.cn/"
+ },
+ "I89015989": {
+  "name": "Dankook University",
+  "cc": "KR",
+  "type": "education",
+  "city": "Jukjeon-dong",
+  "lat": 37.32787,
+  "lng": 127.10648,
+  "home": "https://www.dankook.ac.kr/web/kor"
+ },
+ "I149521062": {
+  "name": "University of Maryland Center for Environmental Science",
+  "cc": "US",
+  "type": "education",
+  "city": "Cambridge",
+  "lat": 38.56317,
+  "lng": -76.07883,
+  "home": "https://www.umces.edu"
+ },
+ "I4210129656": {
+  "name": "Centre for Research on Ecology and Forestry Applications",
+  "cc": "ES",
+  "type": "facility",
+  "city": "Cerdanyola del Vallès",
+  "lat": 41.49109,
+  "lng": 2.14079,
+  "home": "https://www.creaf.cat"
  }
 }
