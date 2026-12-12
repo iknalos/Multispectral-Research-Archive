@@ -18502,5 +18502,86 @@
   "lat": 41.49109,
   "lng": 2.14079,
   "home": "https://www.creaf.cat"
+ },
+ "I203951103": {
+  "name": "Keio University",
+  "cc": "JP",
+  "type": "education",
+  "city": "Tokyo",
+  "lat": 35.6895,
+  "lng": 139.69171,
+  "home": "https://www.keio.ac.jp"
+ },
+ "I13955877": {
+  "name": "Bar-Ilan University",
+  "cc": "IL",
+  "type": "education",
+  "city": "Ramat Gan",
+  "lat": 32.08227,
+  "lng": 34.81065,
+  "home": "http://www1.biu.ac.il/indexE.php"
+ },
+ "I4210138650": {
+  "name": "Universiti Teknologi MARA System",
+  "cc": "MY",
+  "type": "education",
+  "city": "Shah Alam",
+  "lat": 3.08507,
+  "lng": 101.53281,
+  "home": "https://www.uitm.edu.my"
+ },
+ "I47164929": {
+  "name": "Najran University",
+  "cc": "SA",
+  "type": "education",
+  "city": "Najrān",
+  "lat": 17.49325942993164,
+  "lng": 44.12765884399414,
+  "home": "https://www.nu.edu.sa"
+ },
+ "I4210144776": {
+  "name": "Earth System Science Interdisciplinary Center",
+  "cc": "US",
+  "type": "facility",
+  "city": "College Park",
+  "lat": 38.98067,
+  "lng": -76.93692,
+  "home": "http://essic.umd.edu/"
+ },
+ "I302410947": {
+  "name": "M S Ramaiah University of Applied Sciences",
+  "cc": "IN",
+  "type": "education",
+  "city": "Bengaluru",
+  "lat": 12.97194,
+  "lng": 77.59369,
+  "home": "http://www.msruas.ac.in/"
+ },
+ "I4210120238": {
+  "name": "PowerChina (China)",
+  "cc": "CN",
+  "type": "company",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://en.powerchina.cn/"
+ },
+ "I2800358194": {
+  "name": "Iranian National Institute for Oceanography and Atmospheric Science",
+  "cc": "IR",
+  "type": "facility",
+  "city": "Tehran",
+  "lat": 35.69439,
+  "lng": 51.42151,
+  "home": "http://inio.ac.ir"
+ },
+ "I4392021190": {
+  "name": "State Key Laboratory of Pulsed Power Laser Technology",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Hefei",
+  "lat": 31.863889694213867,
+  "lng": 117.28083038330078,
+  "home": null
  }
 }
