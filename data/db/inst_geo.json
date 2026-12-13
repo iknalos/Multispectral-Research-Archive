@@ -18583,5 +18583,23 @@
   "lat": 31.863889694213867,
   "lng": 117.28083038330078,
   "home": null
+ },
+ "I90340485": {
+  "name": "Sher-e-Bangla Agricultural University",
+  "cc": "BD",
+  "type": "education",
+  "city": "Dhaka",
+  "lat": 23.7104,
+  "lng": 90.40744,
+  "home": "http://www.sau.edu.bd/"
+ },
+ "I260446899": {
+  "name": "Pabna University of Science and Technology",
+  "cc": "BD",
+  "type": "education",
+  "city": "Pābna",
+  "lat": 24.006439208984375,
+  "lng": 89.23719787597656,
+  "home": "https://www.pust.ac.bd"
  }
 }
