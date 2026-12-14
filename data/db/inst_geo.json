@@ -18601,5 +18601,14 @@
   "lat": 24.006439208984375,
   "lng": 89.23719787597656,
   "home": "https://www.pust.ac.bd"
+ },
+ "I4210110009": {
+  "name": "Biologie des Organismes et Écosystèmes Aquatiques",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://borea.mnhn.fr"
  }
 }
