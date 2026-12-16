@@ -18610,5 +18610,50 @@
   "lat": 48.85341,
   "lng": 2.3488,
   "home": "https://borea.mnhn.fr"
+ },
+ "I1330342723": {
+  "name": "Mayo Clinic",
+  "cc": "US",
+  "type": "healthcare",
+  "city": "Rochester",
+  "lat": 44.02163,
+  "lng": -92.4699,
+  "home": "https://www.mayoclinic.org"
+ },
+ "I94234084": {
+  "name": "Indian Institute of Technology Kanpur",
+  "cc": "IN",
+  "type": "education",
+  "city": "Kanpur",
+  "lat": 26.46523,
+  "lng": 80.34975,
+  "home": "https://www.iitk.ac.in"
+ },
+ "I4210153400": {
+  "name": "King's College Hospital",
+  "cc": "GB",
+  "type": "healthcare",
+  "city": "London",
+  "lat": 51.50852966308594,
+  "lng": -0.12574000656604767,
+  "home": "https://www.kch.nhs.uk/patientsvisitors/getting-to-kings"
+ },
+ "I46176106": {
+  "name": "Universidad de Burgos",
+  "cc": "ES",
+  "type": "education",
+  "city": "Burgos",
+  "lat": 42.34106,
+  "lng": -3.70184,
+  "home": "https://www.ubu.es"
+ },
+ "I288749910": {
+  "name": "Indian Institute of Science Education and Research, Bhopal",
+  "cc": "IN",
+  "type": "education",
+  "city": "Bhopal",
+  "lat": 23.254690170288086,
+  "lng": 77.40289306640625,
+  "home": "https://www.iiserb.ac.in"
  }
 }
