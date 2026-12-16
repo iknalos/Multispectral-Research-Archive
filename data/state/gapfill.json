@@ -193,15 +193,15 @@
    "from": "2024-03-27",
    "to": "2024-10-02",
    "n": 7657,
-   "next": 21,
-   "done": false
+   "next": 40,
+   "done": true
   },
   {
    "from": "2024-10-03",
    "to": "2025-01-06",
    "n": 7954,
-   "next": 1,
-   "done": false
+   "next": 41,
+   "done": true
   },
   {
    "from": "2025-01-07",
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.739
+ "progress": 0.784
 }

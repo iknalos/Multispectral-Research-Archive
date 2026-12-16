@@ -18655,5 +18655,311 @@
   "lat": 23.254690170288086,
   "lng": 77.40289306640625,
   "home": "https://www.iiserb.ac.in"
+ },
+ "I122140584": {
+  "name": "Universidade Federal do Rio de Janeiro",
+  "cc": "BR",
+  "type": "education",
+  "city": "Rio de Janeiro",
+  "lat": -22.90642,
+  "lng": -43.18223,
+  "home": "https://ufrj.br"
+ },
+ "I1282105669": {
+  "name": "Argonne National Laboratory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Lemont",
+  "lat": 41.673641204833984,
+  "lng": -88.0017318725586,
+  "home": "https://www.anl.gov"
+ },
+ "I15766117": {
+  "name": "University of Graz",
+  "cc": "AT",
+  "type": "education",
+  "city": "Graz",
+  "lat": 47.06733,
+  "lng": 15.44197,
+  "home": "https://www.uni-graz.at/en/"
+ },
+ "I143593769": {
+  "name": "East China University of Science and Technology",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "https://www2.ecust.edu.cn/_t41/main.htm"
+ },
+ "I34250744": {
+  "name": "University of Łódź",
+  "cc": "PL",
+  "type": "education",
+  "city": "Lodz",
+  "lat": 51.77058,
+  "lng": 19.47395,
+  "home": "https://www.uni.lodz.pl"
+ },
+ "I31944674": {
+  "name": "Universidad de Costa Rica",
+  "cc": "CR",
+  "type": "education",
+  "city": "San José",
+  "lat": 9.93388,
+  "lng": -84.08489,
+  "home": "https://www.ucr.ac.cr/"
+ },
+ "I1336856363": {
+  "name": "Natural History Museum",
+  "cc": "GB",
+  "type": "archive",
+  "city": "London",
+  "lat": 51.50852966308594,
+  "lng": -0.12574000656604767,
+  "home": "https://www.nhm.ac.uk"
+ },
+ "I4210149382": {
+  "name": "Johnson Space Center",
+  "cc": "US",
+  "type": "facility",
+  "city": "Houston",
+  "lat": 29.763280868530273,
+  "lng": -95.36327362060547,
+  "home": "http://www.nasa.gov/centers/johnson/home/index.html"
+ },
+ "I4210111013": {
+  "name": "Nanjing Drum Tower Hospital",
+  "cc": "CN",
+  "type": "healthcare",
+  "city": "Nanjing",
+  "lat": 32.061668395996094,
+  "lng": 118.77777862548828,
+  "home": "http://www.njglyy.com/en/"
+ },
+ "I83809506": {
+  "name": "University of South Alabama",
+  "cc": "US",
+  "type": "education",
+  "city": "Mobile",
+  "lat": 30.694360733032227,
+  "lng": -88.04305267333984,
+  "home": "https://www.southalabama.edu"
+ },
+ "I206597221": {
+  "name": "Kongju National University",
+  "cc": "KR",
+  "type": "education",
+  "city": "Gongju",
+  "lat": 36.45556,
+  "lng": 127.12472,
+  "home": "https://english.kongju.ac.kr"
+ },
+ "I71824836": {
+  "name": "Empa",
+  "cc": "CH",
+  "type": "facility",
+  "city": "Dübendorf",
+  "lat": 47.39724,
+  "lng": 8.61872,
+  "home": "https://www.empa.ch"
+ },
+ "I200202764": {
+  "name": "National Institute for Environmental Studies",
+  "cc": "JP",
+  "type": "education",
+  "city": "Tsukuba",
+  "lat": 36.08333,
+  "lng": 140.11667,
+  "home": "https://www.nies.go.jp/"
+ },
+ "I75059550": {
+  "name": "Zhejiang Gongshang University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Hangzhou",
+  "lat": 30.293649673461914,
+  "lng": 120.16142272949219,
+  "home": "http://www.zjgsu.edu.cn"
+ },
+ "I2800710378": {
+  "name": "Naval University of Engineering",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "http://www.hjgcdx.cn/"
+ },
+ "I86767153": {
+  "name": "Université Jean Monnet",
+  "cc": "FR",
+  "type": "education",
+  "city": "Saint-Etienne",
+  "lat": 45.43389,
+  "lng": 4.39,
+  "home": "http://portail.univ-st-etienne.fr/"
+ },
+ "I4210139239": {
+  "name": "Helmholtz-Zentrum Hereon",
+  "cc": "DE",
+  "type": "government",
+  "city": "Geesthacht",
+  "lat": 53.4366,
+  "lng": 10.37339,
+  "home": "https://www.hereon.de/"
+ },
+ "I5996616": {
+  "name": "De La Salle University",
+  "cc": "PH",
+  "type": "education",
+  "city": "Manila",
+  "lat": 14.6042,
+  "lng": 120.9822,
+  "home": "https://www.dlsu.edu.ph/"
+ },
+ "I1280367701": {
+  "name": "Canadian Forest Service",
+  "cc": "CA",
+  "type": "government",
+  "city": "Ottawa",
+  "lat": 45.41117,
+  "lng": -75.69812,
+  "home": "http://www.nrcan.gc.ca/forests"
+ },
+ "I60138030": {
+  "name": "Desert Research Institute",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Reno",
+  "lat": 39.52963,
+  "lng": -119.8138,
+  "home": "https://www.dri.edu/"
+ },
+ "I4210092024": {
+  "name": "Institut d'Estudis Espacials de Catalunya",
+  "cc": "ES",
+  "type": "facility",
+  "city": "Castelldefels",
+  "lat": 41.27794,
+  "lng": 1.97033,
+  "home": "https://www.ieec.cat"
+ },
+ "I4391767927": {
+  "name": "State Key Laboratory of Severe Weather",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": null
+ },
+ "I4391768029": {
+  "name": "State Key Laboratory of Integrated Service Network Theory and Key Technology",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Xi'an",
+  "lat": 34.25833,
+  "lng": 108.92861,
+  "home": null
+ },
+ "I1318233029": {
+  "name": "International Potato Center",
+  "cc": "PE",
+  "type": "facility",
+  "city": "Lima",
+  "lat": -12.043180465698242,
+  "lng": -77.02823638916016,
+  "home": "http://cipotato.org/"
+ },
+ "I4210086630": {
+  "name": "International Potato Center",
+  "cc": "KE",
+  "type": "facility",
+  "city": "Nairobi",
+  "lat": -1.269320011138916,
+  "lng": 36.72106170654297,
+  "home": "https://cipotato.org/"
+ },
+ "I2799389969": {
+  "name": "Lowell Observatory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Flagstaff",
+  "lat": 35.19807,
+  "lng": -111.65127,
+  "home": "https://lowell.edu/"
+ },
+ "I4210133019": {
+  "name": "NOAA Center for Satellite Applications and Research",
+  "cc": "US",
+  "type": "government",
+  "city": "College Park",
+  "lat": 38.98067,
+  "lng": -76.93692,
+  "home": "http://www.star.nesdis.noaa.gov/star/index.php"
+ },
+ "I4387156115": {
+  "name": "National Marine Environmental Monitoring Center",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Dalian",
+  "lat": 38.9122200012207,
+  "lng": 121.60221862792969,
+  "home": "https://www.nmemc.org.cn"
+ },
+ "I2802841028": {
+  "name": "Tartu Observatory",
+  "cc": "EE",
+  "type": "archive",
+  "city": "Tartu",
+  "lat": 58.38062,
+  "lng": 26.72509,
+  "home": "https://kosmos.ut.ee"
+ },
+ "I4210128561": {
+  "name": "International Potato Center",
+  "cc": "UG",
+  "type": "facility",
+  "city": "Kampala",
+  "lat": 0.3329409956932068,
+  "lng": 32.594303131103516,
+  "home": "https://cipotato.org/"
+ },
+ "I4210128742": {
+  "name": "National Satellite Ocean Application Service",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Qingdao",
+  "lat": 39.952396392822266,
+  "lng": 116.32785034179688,
+  "home": "http://www.nsoas.gov.cn/NSOAS_En/index.html"
+ },
+ "I2802553946": {
+  "name": "Palace Museum",
+  "cc": "CN",
+  "type": "archive",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "http://en.dpm.org.cn/"
+ },
+ "I4210164500": {
+  "name": "Magellium (France)",
+  "cc": "FR",
+  "type": "company",
+  "city": "Ramonville-Saint-Agne",
+  "lat": 43.539241790771484,
+  "lng": 1.4811650514602661,
+  "home": "http://www.magellium.com/"
+ },
+ "I4210157944": {
+  "name": "Xinjiang Uygur Autonomous Region Education Department",
+  "cc": "CN",
+  "type": "government",
+  "city": "Xinjiang",
+  "lat": 40.91904,
+  "lng": 110.38311,
+  "home": "http://www.xjedu.gov.cn/"
  }
 }
