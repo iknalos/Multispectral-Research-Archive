@@ -18961,5 +18961,932 @@
   "lat": 40.91904,
   "lng": 110.38311,
   "home": "http://www.xjedu.gov.cn/"
+ },
+ "I123387679": {
+  "name": "Uppsala University",
+  "cc": "SE",
+  "type": "education",
+  "city": "Uppsala",
+  "lat": 59.85882,
+  "lng": 17.63889,
+  "home": "https://www.uu.se/en/"
+ },
+ "I79619799": {
+  "name": "University of Birmingham",
+  "cc": "GB",
+  "type": "education",
+  "city": "Birmingham",
+  "lat": 52.48142,
+  "lng": -1.89983,
+  "home": "http://www.birmingham.ac.uk/index.aspx"
+ },
+ "I114090438": {
+  "name": "Goethe University Frankfurt",
+  "cc": "DE",
+  "type": "education",
+  "city": "Frankfurt am Main",
+  "lat": 50.11552,
+  "lng": 8.68417,
+  "home": "https://www.uni-frankfurt.de"
+ },
+ "I161593684": {
+  "name": "Stockholm University",
+  "cc": "SE",
+  "type": "education",
+  "city": "Stockholm",
+  "lat": 59.32938,
+  "lng": 18.06871,
+  "home": "https://www.su.se"
+ },
+ "I190082696": {
+  "name": "Durham University",
+  "cc": "GB",
+  "type": "education",
+  "city": "Durham",
+  "lat": 54.77676,
+  "lng": -1.57566,
+  "home": "https://www.dur.ac.uk/"
+ },
+ "I88273585": {
+  "name": "Universidade Federal de São Paulo",
+  "cc": "BR",
+  "type": "education",
+  "city": "São Paulo",
+  "lat": -23.5475,
+  "lng": -46.63611,
+  "home": "https://portal.unifesp.br/"
+ },
+ "I62318514": {
+  "name": "University of Duisburg-Essen",
+  "cc": "DE",
+  "type": "education",
+  "city": "Essen",
+  "lat": 51.45657,
+  "lng": 7.01228,
+  "home": "https://www.uni-due.de"
+ },
+ "I66514158": {
+  "name": "Hacettepe University",
+  "cc": "TR",
+  "type": "education",
+  "city": "Ankara",
+  "lat": 39.91986846923828,
+  "lng": 32.854270935058594,
+  "home": "https://www.hacettepe.edu.tr"
+ },
+ "I4210117453": {
+  "name": "Dana-Farber Cancer Institute",
+  "cc": "US",
+  "type": "facility",
+  "city": "Boston",
+  "lat": 42.358428955078125,
+  "lng": -71.05976867675781,
+  "home": "http://www.dana-farber.org/"
+ },
+ "I110166357": {
+  "name": "University of Delhi",
+  "cc": "IN",
+  "type": "education",
+  "city": "New Delhi",
+  "lat": 28.62137,
+  "lng": 77.2148,
+  "home": "http://www.du.ac.in"
+ },
+ "I162608824": {
+  "name": "University of Sussex",
+  "cc": "GB",
+  "type": "education",
+  "city": "Brighton",
+  "lat": 50.8283805847168,
+  "lng": -0.13946999609470367,
+  "home": "https://www.sussex.ac.uk"
+ },
+ "I4210086933": {
+  "name": "NYU Langone Health",
+  "cc": "US",
+  "type": "healthcare",
+  "city": "New York",
+  "lat": 40.71427,
+  "lng": -74.00597,
+  "home": "https://nyulangone.org"
+ },
+ "I205401836": {
+  "name": "National Institute for Materials Science",
+  "cc": "JP",
+  "type": "facility",
+  "city": "Tsukuba",
+  "lat": 36.08333,
+  "lng": 140.11667,
+  "home": "http://www.nims.go.jp/eng/"
+ },
+ "I59361560": {
+  "name": "Instituto Politécnico Nacional",
+  "cc": "MX",
+  "type": "education",
+  "city": "Mexico City",
+  "lat": 19.42847,
+  "lng": -99.12766,
+  "home": "https://www.ipn.mx/"
+ },
+ "I1325899441": {
+  "name": "University Health Network",
+  "cc": "CA",
+  "type": "healthcare",
+  "city": "Toronto",
+  "lat": 43.70643,
+  "lng": -79.39864,
+  "home": "https://www.uhn.ca"
+ },
+ "I2801357902": {
+  "name": "Instituto de Salud Carlos III",
+  "cc": "ES",
+  "type": "nonprofit",
+  "city": "Madrid",
+  "lat": 40.4165,
+  "lng": -3.70256,
+  "home": "https://www.isciii.es"
+ },
+ "I182083151": {
+  "name": "Universidad Rey Juan Carlos",
+  "cc": "ES",
+  "type": "education",
+  "city": "Madrid",
+  "lat": 40.416500091552734,
+  "lng": -3.7025599479675293,
+  "home": "https://www.urjc.es/"
+ },
+ "I4210089486": {
+  "name": "Fred Hutch Cancer Center",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Seattle",
+  "lat": 47.60621,
+  "lng": -122.33207,
+  "home": "https://www.fredhutch.org/"
+ },
+ "I172446870": {
+  "name": "University of Cagliari",
+  "cc": "IT",
+  "type": "education",
+  "city": "Cagliari",
+  "lat": 39.23054,
+  "lng": 9.11917,
+  "home": "https://www.unica.it/"
+ },
+ "I107606265": {
+  "name": "Broad Institute",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Cambridge",
+  "lat": 42.3751,
+  "lng": -71.10561,
+  "home": "http://www.broadinstitute.org/"
+ },
+ "I189268942": {
+  "name": "Universidad de Alcalá",
+  "cc": "ES",
+  "type": "education",
+  "city": "Alcalá de Henares",
+  "lat": 40.482051849365234,
+  "lng": -3.3599600791931152,
+  "home": "https://uah.es"
+ },
+ "I4405260337": {
+  "name": "Université de Nantes",
+  "cc": "FR",
+  "type": "education",
+  "city": "Nantes",
+  "lat": 47.21725,
+  "lng": -1.55336,
+  "home": null
+ },
+ "I54009628": {
+  "name": "University of Bayreuth",
+  "cc": "DE",
+  "type": "education",
+  "city": "Bayreuth",
+  "lat": 49.94782,
+  "lng": 11.57893,
+  "home": "https://www.uni-bayreuth.de"
+ },
+ "I21203515": {
+  "name": "Kazan Federal University",
+  "cc": "RU",
+  "type": "education",
+  "city": "Kazan’",
+  "lat": 55.78873825073242,
+  "lng": 49.12213897705078,
+  "home": "https://kpfu.ru"
+ },
+ "I45438204": {
+  "name": "The University of Texas at San Antonio",
+  "cc": "US",
+  "type": "education",
+  "city": "San Antonio",
+  "lat": 29.42412,
+  "lng": -98.49363,
+  "home": "https://www.utsa.edu/"
+ },
+ "I33585257": {
+  "name": "Anna University, Chennai",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chennai",
+  "lat": 13.08784,
+  "lng": 80.27847,
+  "home": "https://www.annauniv.edu/"
+ },
+ "I63601056": {
+  "name": "Menoufia University",
+  "cc": "EG",
+  "type": "education",
+  "city": "Shibīn al Kawm",
+  "lat": 30.55258,
+  "lng": 31.00904,
+  "home": "http://www.menofia.edu.eg/"
+ },
+ "I39387349": {
+  "name": "University of Chieti-Pescara",
+  "cc": "IT",
+  "type": "education",
+  "city": "Chieti",
+  "lat": 42.348270416259766,
+  "lng": 14.164939880371094,
+  "home": "https://www.unich.it"
+ },
+ "I150209017": {
+  "name": "Scripps Institution of Oceanography",
+  "cc": "US",
+  "type": "facility",
+  "city": "La Jolla",
+  "lat": 32.84727,
+  "lng": -117.2742,
+  "home": "https://scripps.ucsd.edu/"
+ },
+ "I170013655": {
+  "name": "Isfahan University of Technology",
+  "cc": "IR",
+  "type": "education",
+  "city": "Isfahan",
+  "lat": 32.65246,
+  "lng": 51.67462,
+  "home": "https://english.iut.ac.ir/"
+ },
+ "I110757952": {
+  "name": "Slovak University of Technology in Bratislava",
+  "cc": "SK",
+  "type": "education",
+  "city": "Bratislava",
+  "lat": 48.14815902709961,
+  "lng": 17.106740951538086,
+  "home": "https://www.stuba.sk"
+ },
+ "I114493937": {
+  "name": "Creighton University",
+  "cc": "US",
+  "type": "education",
+  "city": "Omaha",
+  "lat": 41.25625991821289,
+  "lng": -95.9404296875,
+  "home": "https://www.creighton.edu"
+ },
+ "I96226040": {
+  "name": "Université de Reims Champagne-Ardenne",
+  "cc": "FR",
+  "type": "education",
+  "city": "Reims",
+  "lat": 49.26526,
+  "lng": 4.02853,
+  "home": "https://www.univ-reims.fr"
+ },
+ "I71503853": {
+  "name": "University of Algarve",
+  "cc": "PT",
+  "type": "education",
+  "city": "Faro",
+  "lat": 37.01869,
+  "lng": -7.92716,
+  "home": "https://www.ualg.pt"
+ },
+ "I81605866": {
+  "name": "Sidi Mohamed Ben Abdellah University",
+  "cc": "MA",
+  "type": "education",
+  "city": "Fes",
+  "lat": 34.03313,
+  "lng": -5.00028,
+  "home": "https://www.usmba.ac.ma/"
+ },
+ "I153975220": {
+  "name": "Kenyatta University",
+  "cc": "KE",
+  "type": "education",
+  "city": "Nairobi",
+  "lat": -1.283329963684082,
+  "lng": 36.81666946411133,
+  "home": "http://www.ku.ac.ke/"
+ },
+ "I4210152758": {
+  "name": "Institute of Atmospheric Physics",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "http://english.iap.cas.cn/au"
+ },
+ "I89864525": {
+  "name": "Universität Trier",
+  "cc": "DE",
+  "type": "education",
+  "city": "Trier",
+  "lat": 49.75565,
+  "lng": 6.63935,
+  "home": "https://www.uni-trier.de/"
+ },
+ "I47229656": {
+  "name": "University of Kufa",
+  "cc": "IQ",
+  "type": "education",
+  "city": "Najaf",
+  "lat": 32.02594,
+  "lng": 44.34625,
+  "home": "https://uokufa.edu.iq/"
+ },
+ "I1290463931": {
+  "name": "Southwest Research Institute",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "San Antonio",
+  "lat": 29.42411994934082,
+  "lng": -98.4936294555664,
+  "home": "http://www.swri.org/"
+ },
+ "I137724175": {
+  "name": "University of Antananarivo",
+  "cc": "MG",
+  "type": "education",
+  "city": "Antananarivo",
+  "lat": -18.91368,
+  "lng": 47.53613,
+  "home": "http://www.univ-antananarivo.mg/"
+ },
+ "I430192": {
+  "name": "Appalachian State University",
+  "cc": "US",
+  "type": "education",
+  "city": "Boone",
+  "lat": 36.21679,
+  "lng": -81.67455,
+  "home": "https://www.appstate.edu"
+ },
+ "I143002897": {
+  "name": "Université de Toulon",
+  "cc": "FR",
+  "type": "education",
+  "city": "La Garde",
+  "lat": 43.12468,
+  "lng": 6.01033,
+  "home": "https://www.univ-tln.fr/"
+ },
+ "I55383850": {
+  "name": "Tashkent State University of Economics",
+  "cc": "UZ",
+  "type": "education",
+  "city": "Tashkent",
+  "lat": 41.26465,
+  "lng": 69.21627,
+  "home": "https://tsue.uz"
+ },
+ "I17866349": {
+  "name": "Université Fédérale de Toulouse Midi-Pyrénées",
+  "cc": "FR",
+  "type": "education",
+  "city": "Toulouse",
+  "lat": 43.60426,
+  "lng": 1.44367,
+  "home": "https://www.univ-toulouse.fr"
+ },
+ "I4210154111": {
+  "name": "Université Gustave Eiffel",
+  "cc": "FR",
+  "type": "education",
+  "city": "Champs-sur-Marne",
+  "lat": 48.85,
+  "lng": 2.6,
+  "home": "https://www.univ-gustave-eiffel.fr/"
+ },
+ "I189575948": {
+  "name": "Qena University",
+  "cc": "EG",
+  "type": "education",
+  "city": "Qina",
+  "lat": 26.16418,
+  "lng": 32.72671,
+  "home": "http://www.svu.edu.eg/"
+ },
+ "I79516672": {
+  "name": "University of Louisiana at Lafayette",
+  "cc": "US",
+  "type": "education",
+  "city": "Lafayette",
+  "lat": 30.22409,
+  "lng": -92.01984,
+  "home": "https://louisiana.edu/"
+ },
+ "I4210091773": {
+  "name": "Taichung Veterans General Hospital",
+  "cc": "TW",
+  "type": "healthcare",
+  "city": "Taichung",
+  "lat": 24.146900177001953,
+  "lng": 120.68389892578125,
+  "home": "http://www.vghtc.gov.tw/GipOpenWeb/wSite/mp?mp=8"
+ },
+ "I1319328641": {
+  "name": "British Antarctic Survey",
+  "cc": "GB",
+  "type": "government",
+  "city": "Cambridge",
+  "lat": 52.2,
+  "lng": 0.11667,
+  "home": "https://www.bas.ac.uk/"
+ },
+ "I4210126779": {
+  "name": "Observatoire de la Côte d’Azur",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Nice",
+  "lat": 43.70313,
+  "lng": 7.26608,
+  "home": "https://www.oca.eu"
+ },
+ "I177733328": {
+  "name": "Can Tho University",
+  "cc": "VN",
+  "type": "education",
+  "city": "Can Tho",
+  "lat": 10.03711,
+  "lng": 105.78825,
+  "home": "https://www.ctu.edu.vn/"
+ },
+ "I4210125507": {
+  "name": "Chouaib Doukkali University",
+  "cc": "MA",
+  "type": "education",
+  "city": "El Jadida",
+  "lat": 33.25682067871094,
+  "lng": -8.508819580078125,
+  "home": "https://www.ucd.ac.ma"
+ },
+ "I4391767659": {
+  "name": "State Key Laboratory of Electronic Thin Films and Integrated Devices",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Chengdu",
+  "lat": 30.666669845581055,
+  "lng": 104.0666732788086,
+  "home": null
+ },
+ "I4210157089": {
+  "name": "Laboratoire de l'Intégration du Matériau au Système",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Talence",
+  "lat": 44.80849,
+  "lng": -0.58915,
+  "home": "https://www.ims-bordeaux.fr"
+ },
+ "I87303767": {
+  "name": "U.S. Army Engineer Research and Development Center",
+  "cc": "US",
+  "type": "facility",
+  "city": "Vicksburg",
+  "lat": 32.3526496887207,
+  "lng": -90.87787628173828,
+  "home": "https://www.erdc.usace.army.mil"
+ },
+ "I2802711169": {
+  "name": "Diamond Light Source",
+  "cc": "GB",
+  "type": "facility",
+  "city": "Didcot",
+  "lat": 51.60928,
+  "lng": -1.24214,
+  "home": "http://www.diamond.ac.uk/Home.html"
+ },
+ "I2801148539": {
+  "name": "Synchrotron SOLEIL",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Saint-Aubin",
+  "lat": 48.71328,
+  "lng": 2.14122,
+  "home": "https://www.synchrotron-soleil.fr"
+ },
+ "I88814501": {
+  "name": "Institut National des Sciences Appliquées Rouen Normandie",
+  "cc": "FR",
+  "type": "education",
+  "city": "Saint-Étienne-du-Rouvray",
+  "lat": 49.37794,
+  "lng": 1.10467,
+  "home": "https://www.insa-rouen.fr"
+ },
+ "I4210114008": {
+  "name": "Laboratory for Atmospheric and Space Physics",
+  "cc": "US",
+  "type": "facility",
+  "city": "Boulder",
+  "lat": 40.01499,
+  "lng": -105.27055,
+  "home": "http://lasp.colorado.edu/home/"
+ },
+ "I110109458": {
+  "name": "Tianjin University of Commerce",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "https://www.tjcu.edu.cn"
+ },
+ "I4390039289": {
+  "name": "Centro de Investigação em Biodiversidade e Recursos Genéticos",
+  "cc": "PT",
+  "type": "facility",
+  "city": "Porto",
+  "lat": 41.14961,
+  "lng": -8.61099,
+  "home": "https://cibio.up.pt"
+ },
+ "I1309140791": {
+  "name": "Royal Netherlands Meteorological Institute",
+  "cc": "NL",
+  "type": "government",
+  "city": "De Bilt",
+  "lat": 52.11,
+  "lng": 5.18056,
+  "home": "https://www.knmi.nl"
+ },
+ "I49835588": {
+  "name": "Macao Polytechnic University",
+  "cc": "MO",
+  "type": "education",
+  "city": "Macao",
+  "lat": 22.20056,
+  "lng": 113.54611,
+  "home": "https://www.mpu.edu.mo"
+ },
+ "I1314251682": {
+  "name": "Institut National de la Recherche Agronomique",
+  "cc": "MA",
+  "type": "facility",
+  "city": "Rabat",
+  "lat": 34.01325,
+  "lng": -6.83255,
+  "home": "http://www.inra.org.ma/accueil1.asp?codelangue=23&po=2"
+ },
+ "I1319360392": {
+  "name": "Eurac Research",
+  "cc": "IT",
+  "type": "nonprofit",
+  "city": "Bolzano",
+  "lat": 46.49067,
+  "lng": 11.33982,
+  "home": "https://www.eurac.edu"
+ },
+ "I98834328": {
+  "name": "Wuyi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuyishan",
+  "lat": 27.75995,
+  "lng": 118.03066,
+  "home": "https://www.wuyiu.edu.cn"
+ },
+ "I4210151799": {
+  "name": "Siemens Healthineers (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Malvern",
+  "lat": 40.03622,
+  "lng": -75.51381,
+  "home": "https://www.siemens-healthineers.com"
+ },
+ "I4210096500": {
+  "name": "Institute of Atmospheric Sciences and Climate",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Bologna",
+  "lat": 44.522239685058594,
+  "lng": 11.338353157043457,
+  "home": "http://www.isac.cnr.it/"
+ },
+ "I1302918504": {
+  "name": "Planetary Science Institute",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Tucson",
+  "lat": 32.22174,
+  "lng": -110.92648,
+  "home": "https://www.psi.edu/"
+ },
+ "I95946905": {
+  "name": "Hebei GEO University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Shijiazhuang",
+  "lat": 38.04139,
+  "lng": 114.47861,
+  "home": "https://www.hgu.edu.cn"
+ },
+ "I4210099513": {
+  "name": "Institute of Geosciences and Earth Resources",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Pisa",
+  "lat": 43.70853,
+  "lng": 10.4036,
+  "home": "http://www.igg.cnr.it/en/"
+ },
+ "I4210100761": {
+  "name": "Laboratoire de Tribologie et Dynamique des Systèmes",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Écully",
+  "lat": 45.77437,
+  "lng": 4.77758,
+  "home": "https://ltds.ec-lyon.fr"
+ },
+ "I2799502024": {
+  "name": "Royal Observatory of Belgium",
+  "cc": "BE",
+  "type": "facility",
+  "city": "Brussels",
+  "lat": 50.85045,
+  "lng": 4.34878,
+  "home": "https://www.astro.oma.be/"
+ },
+ "I139858224": {
+  "name": "M.J.P. Rohilkhand University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Bareilly",
+  "lat": 28.36678,
+  "lng": 79.43167,
+  "home": "https://www.mjpru.ac.in"
+ },
+ "I4210090941": {
+  "name": "Institute for Biomedical Engineering",
+  "cc": "CH",
+  "type": "facility",
+  "city": "Zurich",
+  "lat": 47.37746047973633,
+  "lng": 8.55285930633545,
+  "home": "http://www.biomed.ee.ethz.ch/"
+ },
+ "I4210118596": {
+  "name": "Water Research Institute",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Monterotondo",
+  "lat": 42.05159,
+  "lng": 12.61969,
+  "home": "https://www.irsa.cnr.it"
+ },
+ "I4210125817": {
+  "name": "Instituto Pirenaico de Ecología",
+  "cc": "ES",
+  "type": "facility",
+  "city": "Zaragoza",
+  "lat": 41.65605926513672,
+  "lng": -0.8773400187492371,
+  "home": "http://www.ipe.csic.es/institute"
+ },
+ "I4210158228": {
+  "name": "Laboratoire d’Océanographie de Villefranche",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Villefranche-sur-Mer",
+  "lat": 43.70392,
+  "lng": 7.31088,
+  "home": "https://lov.imev-mer.fr"
+ },
+ "I4210162439": {
+  "name": "MIT Art, Design and Technology University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Pune",
+  "lat": 18.51957,
+  "lng": 73.85535,
+  "home": "https://mituniversity.ac.in"
+ },
+ "I4210143625": {
+  "name": "Chandra Shekhar Azad University of Agriculture and Technology",
+  "cc": "IN",
+  "type": "education",
+  "city": "Kanpur",
+  "lat": 26.46523,
+  "lng": 80.34975,
+  "home": "http://csauk.ac.in/"
+ },
+ "I4387152869": {
+  "name": "National Institute of Forestry Science",
+  "cc": "KR",
+  "type": "government",
+  "city": "Seoul",
+  "lat": 37.566,
+  "lng": 126.9784,
+  "home": "https://eng-nifos.forest.go.kr/kfsweb/kfs/subIdx/Index.do?mn=UEFR"
+ },
+ "I15089104": {
+  "name": "China Aerospace Science and Industry Corporation (China)",
+  "cc": "CN",
+  "type": "company",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://www.casic.com.cn/"
+ },
+ "I2802536511": {
+  "name": "Italian Aerospace Research Centre",
+  "cc": "IT",
+  "type": "other",
+  "city": "Capua",
+  "lat": 41.121437072753906,
+  "lng": 14.180028915405273,
+  "home": "http://www.cira.it/en"
+ },
+ "I2801244131": {
+  "name": "Queensland Government",
+  "cc": "AU",
+  "type": "government",
+  "city": "Brisbane",
+  "lat": -27.46794,
+  "lng": 153.02809,
+  "home": "https://www.qld.gov.au"
+ },
+ "I4387152827": {
+  "name": "INGV Osservatorio Etneo",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Catania",
+  "lat": 37.49222946166992,
+  "lng": 15.070409774780273,
+  "home": "https://www.ct.ingv.it"
+ },
+ "I4210117222": {
+  "name": "BAE Systems (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Arlington",
+  "lat": 38.88100814819336,
+  "lng": -77.10427856445312,
+  "home": "https://www.baesystems.com/en-us/home"
+ },
+ "I153156064": {
+  "name": "KBR (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Houston",
+  "lat": 29.79693031311035,
+  "lng": -95.38496398925781,
+  "home": "https://kbr.com/"
+ },
+ "I4210109616": {
+  "name": "Bay Area Environmental Research Institute",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Petaluma",
+  "lat": 38.232421875,
+  "lng": -122.63665008544922,
+  "home": "http://baeri.org/"
+ },
+ "I4210116558": {
+  "name": "Interaction Sol Plante Atmosphère",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Villenave-d'Ornon",
+  "lat": 44.77935,
+  "lng": -0.56707,
+  "home": "https://ispa.hub.inrae.fr"
+ },
+ "I4403928382": {
+  "name": "Istituto di Scienze e Tecnologie Chimiche \"Giulio Natta\"",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Milan",
+  "lat": 45.46427,
+  "lng": 9.18951,
+  "home": "https://www.scitec.cnr.it"
+ },
+ "I4210123210": {
+  "name": "Laboratoire d'Optique Atmosphérique",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Lille",
+  "lat": 50.63297,
+  "lng": 3.05858,
+  "home": "https://www.loa.univ-lille.fr"
+ },
+ "I16264642": {
+  "name": "Koblenz University of Applied Sciences",
+  "cc": "DE",
+  "type": "education",
+  "city": "Koblenz",
+  "lat": 50.35357,
+  "lng": 7.57883,
+  "home": "https://www.hs-koblenz.de/"
+ },
+ "I41466953": {
+  "name": "European Organisation for the Exploitation of Meteorological Satellites",
+  "cc": "DE",
+  "type": "nonprofit",
+  "city": "Darmstadt",
+  "lat": 49.87166976928711,
+  "lng": 8.650270462036133,
+  "home": "https://www.eumetsat.int"
+ },
+ "I4391767937": {
+  "name": "Earth Resources Observation and Science Center",
+  "cc": "US",
+  "type": "government",
+  "city": "Sioux Falls",
+  "lat": 43.54996871948242,
+  "lng": -96.70033264160156,
+  "home": "https://www.usgs.gov/centers/eros"
+ },
+ "I4210135225": {
+  "name": "Taiwan Agricultural Research Institute Council of Agriculture, Executive Yuan",
+  "cc": "TW",
+  "type": "government",
+  "city": "Taichung",
+  "lat": 24.146900177001953,
+  "lng": 120.68389892578125,
+  "home": "https://www.tari.gov.tw"
+ },
+ "I4405264324": {
+  "name": "Cooperative Institute for Meteorological Satellite Studies",
+  "cc": "US",
+  "type": "other",
+  "city": "Madison",
+  "lat": 43.07305,
+  "lng": -89.40123,
+  "home": "https://cimss.ssec.wisc.edu"
+ },
+ "I2802798279": {
+  "name": "Leonardo (Italy)",
+  "cc": "IT",
+  "type": "company",
+  "city": "Rome",
+  "lat": 41.891929626464844,
+  "lng": 12.511329650878906,
+  "home": "https://www.leonardo.com"
+ },
+ "I4392021124": {
+  "name": "Western Geographic Science Center",
+  "cc": "US",
+  "type": "government",
+  "city": "Moffett Federal Airfield",
+  "lat": 37.41352081298828,
+  "lng": -122.05403900146484,
+  "home": "https://www.usgs.gov/centers/western-geographic-science-center"
+ },
+ "I4210100639": {
+  "name": "European Centre for Space Applications and Telecommunications",
+  "cc": "GB",
+  "type": "facility",
+  "city": "Didcot",
+  "lat": 51.60927963256836,
+  "lng": -1.2421400547027588,
+  "home": "http://www.esa.int/ESA_in_your_country/United_Kingdom"
+ },
+ "I143804889": {
+  "name": "Loughborough University",
+  "cc": "GB",
+  "type": "education",
+  "city": "Loughborough",
+  "lat": 52.76667,
+  "lng": -1.2,
+  "home": "https://www.lboro.ac.uk"
+ },
+ "I5740404": {
+  "name": "Tianjin Medical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "https://www.tmu.edu.cn"
+ },
+ "I4210093964": {
+  "name": "Peking University Cancer Hospital",
+  "cc": "CN",
+  "type": "healthcare",
+  "city": "Beijing",
+  "lat": 39.92726516723633,
+  "lng": 116.28932189941406,
+  "home": "http://www.bjcancer.org/_English/Service.html"
  }
 }
