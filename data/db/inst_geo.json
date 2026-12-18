@@ -19888,5 +19888,491 @@
   "lat": 39.92726516723633,
   "lng": 116.28932189941406,
   "home": "http://www.bjcancer.org/_English/Service.html"
+ },
+ "I145608581": {
+  "name": "University of Miami",
+  "cc": "US",
+  "type": "education",
+  "city": "Coral Gables",
+  "lat": 25.72149,
+  "lng": -80.26838,
+  "home": "https://welcome.miami.edu"
+ },
+ "I1850255": {
+  "name": "University of Basel",
+  "cc": "CH",
+  "type": "education",
+  "city": "Basel",
+  "lat": 47.55839,
+  "lng": 7.57327,
+  "home": "https://www.unibas.ch"
+ },
+ "I31512782": {
+  "name": "Technische Universität Darmstadt",
+  "cc": "DE",
+  "type": "education",
+  "city": "Darmstadt",
+  "lat": 49.87167,
+  "lng": 8.65027,
+  "home": "https://www.tu-darmstadt.de"
+ },
+ "I52099693": {
+  "name": "University of York",
+  "cc": "GB",
+  "type": "education",
+  "city": "York",
+  "lat": 53.95763,
+  "lng": -1.08271,
+  "home": "https://www.york.ac.uk"
+ },
+ "I67031392": {
+  "name": "Carleton University",
+  "cc": "CA",
+  "type": "education",
+  "city": "Ottawa",
+  "lat": 45.41117,
+  "lng": -75.69812,
+  "home": "https://carleton.ca"
+ },
+ "I25399158": {
+  "name": "Mahidol University",
+  "cc": "TH",
+  "type": "education",
+  "city": "Bangkok",
+  "lat": 13.75398,
+  "lng": 100.50144,
+  "home": "http://www.mahidol.ac.th/en/"
+ },
+ "I67581229": {
+  "name": "Istanbul University",
+  "cc": "TR",
+  "type": "education",
+  "city": "Istanbul",
+  "lat": 41.01384,
+  "lng": 28.94966,
+  "home": "https://www.istanbul.edu.tr"
+ },
+ "I200870766": {
+  "name": "Brookhaven National Laboratory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Upton",
+  "lat": 40.86954,
+  "lng": -72.88677,
+  "home": "https://www.bnl.gov/"
+ },
+ "I158248296": {
+  "name": "Amirkabir University of Technology",
+  "cc": "IR",
+  "type": "education",
+  "city": "Tehran",
+  "lat": 35.69439,
+  "lng": 51.42151,
+  "home": "http://aut.ac.ir/www/aut/main/?l=3"
+ },
+ "I173212132": {
+  "name": "Vilnius University",
+  "cc": "LT",
+  "type": "education",
+  "city": "Vilnius",
+  "lat": 54.68916,
+  "lng": 25.2798,
+  "home": "https://vu.lt"
+ },
+ "I103187081": {
+  "name": "Smithsonian Institution",
+  "cc": "US",
+  "type": "government",
+  "city": "Washington",
+  "lat": 38.89511,
+  "lng": -77.03637,
+  "home": "https://www.si.edu"
+ },
+ "I160013858": {
+  "name": "Istituto Nazionale di Fisica Nucleare",
+  "cc": "IT",
+  "type": "government",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "https://www.infn.it/"
+ },
+ "I75421653": {
+  "name": "University of Missouri–Kansas City",
+  "cc": "US",
+  "type": "education",
+  "city": "Kansas City",
+  "lat": 39.09973,
+  "lng": -94.57857,
+  "home": "https://www.umkc.edu/"
+ },
+ "I55931168": {
+  "name": "Cukurova University",
+  "cc": "TR",
+  "type": "education",
+  "city": "Adana",
+  "lat": 36.986148834228516,
+  "lng": 35.32530975341797,
+  "home": "https://cu.edu.tr"
+ },
+ "I36522303": {
+  "name": "Universität Greifswald",
+  "cc": "DE",
+  "type": "education",
+  "city": "Greifswald",
+  "lat": 54.08905,
+  "lng": 13.40244,
+  "home": "https://www.uni-greifswald.de"
+ },
+ "I54459138": {
+  "name": "University of Salford",
+  "cc": "GB",
+  "type": "education",
+  "city": "Salford",
+  "lat": 53.487709045410156,
+  "lng": -2.2904200553894043,
+  "home": "https://www.salford.ac.uk"
+ },
+ "I161929037": {
+  "name": "Université de Bretagne Occidentale",
+  "cc": "FR",
+  "type": "education",
+  "city": "Brest",
+  "lat": 48.39029,
+  "lng": -4.48628,
+  "home": "https://www.univ-brest.fr"
+ },
+ "I39854758": {
+  "name": "Auckland University of Technology",
+  "cc": "NZ",
+  "type": "education",
+  "city": "Auckland",
+  "lat": -36.84853,
+  "lng": 174.76349,
+  "home": "http://www.aut.ac.nz/"
+ },
+ "I29891158": {
+  "name": "University of Sharjah",
+  "cc": "AE",
+  "type": "education",
+  "city": "Sharjah",
+  "lat": 25.337369918823242,
+  "lng": 55.41205978393555,
+  "home": "https://www.sharjah.ac.ae"
+ },
+ "I1331070479": {
+  "name": "Université de Yaoundé I",
+  "cc": "CM",
+  "type": "education",
+  "city": "Yaoundé",
+  "lat": 3.86667,
+  "lng": 11.51667,
+  "home": "https://uy1.uninet.cm/"
+ },
+ "I48615539": {
+  "name": "Université Félix Houphouët-Boigny",
+  "cc": "CI",
+  "type": "education",
+  "city": "Abidjan",
+  "lat": 5.35444,
+  "lng": -4.00167,
+  "home": "https://univ-fhb.edu.ci/"
+ },
+ "I82495205": {
+  "name": "University of Alabama in Huntsville",
+  "cc": "US",
+  "type": "education",
+  "city": "Huntsville",
+  "lat": 34.73040008544922,
+  "lng": -86.5859375,
+  "home": "https://www.uah.edu"
+ },
+ "I1351752": {
+  "name": "Koç University",
+  "cc": "TR",
+  "type": "education",
+  "city": "Istanbul",
+  "lat": 41.01384,
+  "lng": 28.94966,
+  "home": "https://www.ku.edu.tr"
+ },
+ "I4210153482": {
+  "name": "Changzhou University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Changzhou",
+  "lat": 31.77359,
+  "lng": 119.95401,
+  "home": "http://eng.cczu.edu.cn/"
+ },
+ "I100887729": {
+  "name": "Andhra University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Visakhapatnam",
+  "lat": 17.68009,
+  "lng": 83.20161,
+  "home": "https://www.andhrauniversity.edu.in"
+ },
+ "I70764802": {
+  "name": "National Polytechnic School",
+  "cc": "EC",
+  "type": "education",
+  "city": "Quito",
+  "lat": -0.22985,
+  "lng": -78.52495,
+  "home": "https://www.epn.edu.ec/"
+ },
+ "I15823474": {
+  "name": "Linyi University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Linyi",
+  "lat": 35.06306076049805,
+  "lng": 118.34278106689453,
+  "home": "https://www.lyu.edu.cn"
+ },
+ "I2800895607": {
+  "name": "Space Research Institute",
+  "cc": "RU",
+  "type": "government",
+  "city": "Moscow",
+  "lat": 55.75204,
+  "lng": 37.61781,
+  "home": "https://iki.cosmos.ru"
+ },
+ "I4387152477": {
+  "name": "Laboratoire Environnements, Dynamiques et Territoires de Montagne",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Le Bourget-du-Lac",
+  "lat": 45.65362,
+  "lng": 5.8549,
+  "home": "https://edytem.osug.fr"
+ },
+ "I4210097422": {
+  "name": "Laboratoire d’Astrophysique de Marseille",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Marseille",
+  "lat": 43.29695,
+  "lng": 5.38107,
+  "home": "https://www.lam.fr/"
+ },
+ "I4210151560": {
+  "name": "Institut de Ciències del Mar",
+  "cc": "ES",
+  "type": "facility",
+  "city": "Barcelona",
+  "lat": 41.388790130615234,
+  "lng": 2.158989906311035,
+  "home": "https://www.icm.csic.es"
+ },
+ "I165859042": {
+  "name": "Huaibei Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Huaibei",
+  "lat": 33.97444,
+  "lng": 116.79167,
+  "home": "http://www.chnu.edu.cn/"
+ },
+ "I20616075": {
+  "name": "Qinghai Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xining",
+  "lat": 36.62554168701172,
+  "lng": 101.75739288330078,
+  "home": "https://www.qhnu.edu.cn"
+ },
+ "I4210087412": {
+  "name": "Center for Physical Sciences and Technology",
+  "cc": "LT",
+  "type": "facility",
+  "city": "Vilnius",
+  "lat": 54.68916,
+  "lng": 25.2798,
+  "home": "https://www.ftmc.lt"
+ },
+ "I4405269321": {
+  "name": "Graduate University of Science and Technology",
+  "cc": "VN",
+  "type": "education",
+  "city": "Hanoi",
+  "lat": 21.0245,
+  "lng": 105.84117,
+  "home": "https://gust.edu.vn"
+ },
+ "I154986956": {
+  "name": "European Centre for Medium-Range Weather Forecasts",
+  "cc": "GB",
+  "type": "other",
+  "city": "Reading",
+  "lat": 51.45624923706055,
+  "lng": -0.9711300134658813,
+  "home": "http://www.ecmwf.int/"
+ },
+ "I75821886": {
+  "name": "University of South Florida St. Petersburg",
+  "cc": "US",
+  "type": "education",
+  "city": "St. Petersburg",
+  "lat": 27.763193130493164,
+  "lng": -82.63544464111328,
+  "home": "http://www.usfsp.edu/home/"
+ },
+ "I131359167": {
+  "name": "Le Quy Don Technical University",
+  "cc": "VN",
+  "type": "education",
+  "city": "Hanoi",
+  "lat": 21.0245,
+  "lng": 105.84117,
+  "home": "https://lqdtu.edu.vn/"
+ },
+ "I4210116113": {
+  "name": "Istituto Superiore per la Protezione e la Ricerca Ambientale",
+  "cc": "IT",
+  "type": "government",
+  "city": "Rome",
+  "lat": 41.89193,
+  "lng": 12.51133,
+  "home": "https://www.isprambiente.gov.it/"
+ },
+ "I64389444": {
+  "name": "Geological Survey of India",
+  "cc": "IN",
+  "type": "government",
+  "city": "Kolkata",
+  "lat": 22.56263,
+  "lng": 88.36304,
+  "home": "https://www.gsi.gov.in"
+ },
+ "I4392738276": {
+  "name": "State Key Laboratory of Virtual Reality Technology and Systems",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "https://vrlab.buaa.edu.cn"
+ },
+ "I4210108708": {
+  "name": "Écologie Fonctionnelle et Écotoxicologie des Agroécosystèmes",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Palaiseau",
+  "lat": 48.71828,
+  "lng": 2.2498,
+  "home": "https://ecosys.versailles-saclay.hub.inrae.fr"
+ },
+ "I4210111616": {
+  "name": "Wuhan Business University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://www.wbu.edu.cn"
+ },
+ "I4210091933": {
+  "name": "Nuclear Materials Authority",
+  "cc": "EG",
+  "type": "government",
+  "city": "Cairo",
+  "lat": 30.06263,
+  "lng": 31.24967,
+  "home": "http://www.moee.gov.eg/test_new/comp8.aspx"
+ },
+ "I4210133819": {
+  "name": "Beckman Laser Institute and Medical Clinic",
+  "cc": "US",
+  "type": "healthcare",
+  "city": "Irvine",
+  "lat": 33.64469528198242,
+  "lng": -117.85000610351562,
+  "home": "http://www.bli.uci.edu/"
+ },
+ "I4210135705": {
+  "name": "Instituto Nacional de Investigación Agropecuaria",
+  "cc": "UY",
+  "type": "government",
+  "city": "Tacuarembó",
+  "lat": -31.71882,
+  "lng": -55.97925,
+  "home": "https://www.inia.uy/"
+ },
+ "I4400009052": {
+  "name": "Thales Alenia Space (France)",
+  "cc": "FR",
+  "type": "company",
+  "city": "Cannes",
+  "lat": 43.55134963989258,
+  "lng": 7.012750148773193,
+  "home": "https://www.thalesaleniaspace.com"
+ },
+ "I4405266766": {
+  "name": "Cooperative Institute for Research in the Atmosphere",
+  "cc": "US",
+  "type": "facility",
+  "city": "Fort Collins",
+  "lat": 40.58526,
+  "lng": -105.08442,
+  "home": "https://www.cira.colostate.edu"
+ },
+ "I2801097182": {
+  "name": "Parc Científic de la Universitat de València",
+  "cc": "ES",
+  "type": "education",
+  "city": "Paterna",
+  "lat": 39.50263,
+  "lng": -0.44079,
+  "home": "https://www.pcuv.es"
+ },
+ "I4391767685": {
+  "name": "State Key Laboratory of Complex Electromagnetic Environment Effects on Electronics and Information System",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Henan",
+  "lat": 34.0,
+  "lng": 113.66667175292969,
+  "home": "http://kjtj.hnkjt.gov.cn/web/science_content.xid=771"
+ },
+ "I4388446411": {
+  "name": "Université Virtuelle de Côte d'Ivoire",
+  "cc": "CI",
+  "type": "education",
+  "city": "Abidjan",
+  "lat": 5.35444,
+  "lng": -4.00167,
+  "home": "https://www.uvci.edu.ci"
+ },
+ "I4210155862": {
+  "name": "OHB (Germany)",
+  "cc": "DE",
+  "type": "company",
+  "city": "Bremen",
+  "lat": 53.07582,
+  "lng": 8.80717,
+  "home": "https://www.ohb-system.de/main-company.html"
+ },
+ "I4210162028": {
+  "name": "Ionosphere Institute",
+  "cc": "KZ",
+  "type": "facility",
+  "city": "Almaty",
+  "lat": 43.25,
+  "lng": 76.91667,
+  "home": "https://ionos.kz"
+ },
+ "I4405273697": {
+  "name": "Marine Works Japan Ltd. (Japan)",
+  "cc": "JP",
+  "type": "company",
+  "city": "Yokosuka",
+  "lat": 35.28361,
+  "lng": 139.66722,
+  "home": "https://www.mwj.co.jp"
  }
 }
