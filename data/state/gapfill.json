@@ -235,14 +235,14 @@
    "from": "2025-12-06",
    "to": "2026-01-22",
    "n": 8636,
-   "next": 19,
-   "done": false
+   "next": 45,
+   "done": true
   },
   {
    "from": "2026-01-23",
    "to": "2026-04-27",
    "n": 8285,
-   "next": 1,
+   "next": 33,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.872
+ "progress": 0.916
 }

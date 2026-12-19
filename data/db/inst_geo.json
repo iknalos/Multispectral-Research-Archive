@@ -20374,5 +20374,437 @@
   "lat": 35.28361,
   "lng": 139.66722,
   "home": "https://www.mwj.co.jp"
+ },
+ "I865915315": {
+  "name": "Vrije Universiteit Amsterdam",
+  "cc": "NL",
+  "type": "education",
+  "city": "Amsterdam",
+  "lat": 52.37403,
+  "lng": 4.88969,
+  "home": "https://vu.nl/"
+ },
+ "I149851306": {
+  "name": "National Academy of Sciences of Ukraine",
+  "cc": "UA",
+  "type": "government",
+  "city": "Kyiv",
+  "lat": 50.45466,
+  "lng": 30.5238,
+  "home": "http://www.nas.gov.ua/en/"
+ },
+ "I243754102": {
+  "name": "Universidade Federal do Ceará",
+  "cc": "BR",
+  "type": "education",
+  "city": "Fortaleza",
+  "lat": -3.71722,
+  "lng": -38.54306,
+  "home": "https://www.ufc.br"
+ },
+ "I16835326": {
+  "name": "University of St Andrews",
+  "cc": "GB",
+  "type": "education",
+  "city": "St Andrews",
+  "lat": 56.33871,
+  "lng": -2.79902,
+  "home": "https://www.st-andrews.ac.uk/"
+ },
+ "I58200834": {
+  "name": "Southern Medical University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Guangzhou",
+  "lat": 23.116670608520508,
+  "lng": 113.25,
+  "home": "https://www.smu.edu.cn"
+ },
+ "I70983195": {
+  "name": "Syracuse University",
+  "cc": "US",
+  "type": "education",
+  "city": "Syracuse",
+  "lat": 43.04812,
+  "lng": -76.14742,
+  "home": "https://www.syracuse.edu"
+ },
+ "I130438778": {
+  "name": "Memorial University of Newfoundland",
+  "cc": "CA",
+  "type": "education",
+  "city": "St. John's",
+  "lat": 47.56494,
+  "lng": -52.70931,
+  "home": "https://mun.ca"
+ },
+ "I21449261": {
+  "name": "Masaryk University",
+  "cc": "CZ",
+  "type": "education",
+  "city": "Brno",
+  "lat": 49.19522,
+  "lng": 16.60796,
+  "home": "https://www.muni.cz"
+ },
+ "I64134780": {
+  "name": "Atatürk University",
+  "cc": "TR",
+  "type": "education",
+  "city": "Erzurum",
+  "lat": 39.90861,
+  "lng": 41.27694,
+  "home": "https://atauni.edu.tr"
+ },
+ "I197681013": {
+  "name": "Université Paris-Est Créteil",
+  "cc": "FR",
+  "type": "education",
+  "city": "Créteil",
+  "lat": 48.79266,
+  "lng": 2.46569,
+  "home": "https://www.u-pec.fr"
+ },
+ "I1290206253": {
+  "name": "Microsoft (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Redmond",
+  "lat": 47.67399,
+  "lng": -122.12151,
+  "home": "https://www.microsoft.com/en-us"
+ },
+ "I32725510": {
+  "name": "Universidade Federal de Mato Grosso",
+  "cc": "BR",
+  "type": "education",
+  "city": "Cuiabá",
+  "lat": -15.59611,
+  "lng": -56.09667,
+  "home": "http://www.ufmt.br/ufmt/site/"
+ },
+ "I107766831": {
+  "name": "NSF National Center for Atmospheric Research",
+  "cc": "US",
+  "type": "facility",
+  "city": "Boulder",
+  "lat": 40.01499,
+  "lng": -105.27055,
+  "home": "https://ncar.ucar.edu/"
+ },
+ "I47151758": {
+  "name": "National University of Uzbekistan",
+  "cc": "UZ",
+  "type": "education",
+  "city": "Tashkent",
+  "lat": 41.26465,
+  "lng": 69.21627,
+  "home": "https://nuu.uz/"
+ },
+ "I107949126": {
+  "name": "University of Lethbridge",
+  "cc": "CA",
+  "type": "education",
+  "city": "Lethbridge",
+  "lat": 49.69999,
+  "lng": -112.81856,
+  "home": "https://www.ulethbridge.ca"
+ },
+ "I150406212": {
+  "name": "University of Khartoum",
+  "cc": "SD",
+  "type": "education",
+  "city": "Khartoum",
+  "lat": 15.55177,
+  "lng": 32.53241,
+  "home": "https://www.uofk.edu"
+ },
+ "I2800795503": {
+  "name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Berlin",
+  "lat": 52.52437,
+  "lng": 13.41053,
+  "home": "https://www.helmholtz-berlin.de/"
+ },
+ "I1443707": {
+  "name": "Jimma University",
+  "cc": "ET",
+  "type": "education",
+  "city": "Jimma",
+  "lat": 7.67344,
+  "lng": 36.83441,
+  "home": "https://ju.edu.et/"
+ },
+ "I4210116419": {
+  "name": "Max Planck Institute for Solar System Research",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Göttingen",
+  "lat": 51.56121826171875,
+  "lng": 9.948860168457031,
+  "home": "http://www.mps.mpg.de/en"
+ },
+ "I129628643": {
+  "name": "Université Joseph Ki-Zerbo",
+  "cc": "BF",
+  "type": "education",
+  "city": "Ouagadougou",
+  "lat": 12.365659713745117,
+  "lng": -1.5338799953460693,
+  "home": "https://www.ujkz.bf"
+ },
+ "I105056648": {
+  "name": "Perm State University",
+  "cc": "RU",
+  "type": "education",
+  "city": "Perm",
+  "lat": 58.01046,
+  "lng": 56.25017,
+  "home": "http://en.psu.ru/"
+ },
+ "I4391767817": {
+  "name": "State Key Laboratory of Geological Processes and Mineral Resources",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Wuhan",
+  "lat": 30.583330154418945,
+  "lng": 114.26667022705078,
+  "home": "https://gpmr.cug.edu.cn"
+ },
+ "I4210088553": {
+  "name": "Centre National de Recherches Météorologiques",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Toulouse",
+  "lat": 43.60426,
+  "lng": 1.44367,
+  "home": "http://www.cnrm.meteo.fr/?lang=fr"
+ },
+ "I4210113030": {
+  "name": "Leibniz Centre for Agricultural Landscape Research",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Müncheberg",
+  "lat": 52.50704,
+  "lng": 14.13716,
+  "home": "https://www.zalf.de/"
+ },
+ "I4210120396": {
+  "name": "Sumatera Institute of Technology",
+  "cc": "ID",
+  "type": "education",
+  "city": "Bandar Lampung",
+  "lat": -5.42917,
+  "lng": 105.26111,
+  "home": "https://www.itera.ac.id/"
+ },
+ "I85920734": {
+  "name": "University of Life Sciences \"King Mihai I\" from Timisoara",
+  "cc": "RO",
+  "type": "education",
+  "city": "Timișoara",
+  "lat": 45.75372,
+  "lng": 21.22571,
+  "home": "https://usvt.ro"
+ },
+ "I9356336": {
+  "name": "Minnan Normal University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhangzhou",
+  "lat": 24.51333,
+  "lng": 117.65556,
+  "home": "https://www.mnnu.edu.cn"
+ },
+ "I102782458": {
+  "name": "Chittagong University of Engineering & Technology",
+  "cc": "BD",
+  "type": "education",
+  "city": "Chittagong",
+  "lat": 22.3384,
+  "lng": 91.83168,
+  "home": "https://www.cuet.ac.bd"
+ },
+ "I127336678": {
+  "name": "Ecole Mohammadia d'Ingénieurs",
+  "cc": "MA",
+  "type": "education",
+  "city": "Rabat",
+  "lat": 34.01325,
+  "lng": -6.83255,
+  "home": "https://www.emi.ac.ma"
+ },
+ "I4210112630": {
+  "name": "Laboratoire d’Études en Géophysique et Océanographie Spatiales",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Toulouse",
+  "lat": 43.60426,
+  "lng": 1.44367,
+  "home": "https://www.legos.omp.eu"
+ },
+ "I4210117062": {
+  "name": "Leibniz Institute for Tropospheric Research",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Leipzig",
+  "lat": 51.33962,
+  "lng": 12.37129,
+  "home": "https://www.tropos.de/en/"
+ },
+ "I4401200309": {
+  "name": "Laoshan Laboratory",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Qingdao",
+  "lat": 36.06488,
+  "lng": 120.38042,
+  "home": "https://lslab.ac.cn"
+ },
+ "I4210130959": {
+  "name": "Mineral Resources",
+  "cc": "AU",
+  "type": "facility",
+  "city": "Canberra",
+  "lat": -35.28346,
+  "lng": 149.12807,
+  "home": "https://www.csiro.au/en/about/people/research-units/Mineral-Resources"
+ },
+ "I4210135273": {
+  "name": "Laboratoire Interuniversitaire des Systèmes Atmosphériques",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Créteil",
+  "lat": 48.79266,
+  "lng": 2.46569,
+  "home": "http://www.lisa.u-pec.fr"
+ },
+ "I4210102522": {
+  "name": "Vietnam National University of Agriculture",
+  "cc": "VN",
+  "type": "education",
+  "city": "Hanoi",
+  "lat": 21.006601333618164,
+  "lng": 105.93367004394531,
+  "home": "http://www.vnua.edu.vn/"
+ },
+ "I34628043": {
+  "name": "AMET University",
+  "cc": "IN",
+  "type": "education",
+  "city": "Chennai",
+  "lat": 13.08784008026123,
+  "lng": 80.27847290039062,
+  "home": "https://www.ametuniv.ac.in/"
+ },
+ "I2799749373": {
+  "name": "Ferdinand-Braun-Institut",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Berlin",
+  "lat": 52.52437,
+  "lng": 13.41053,
+  "home": "https://www.fbh-berlin.de/"
+ },
+ "I4210129675": {
+  "name": "Pacific Southwest Research Station",
+  "cc": "US",
+  "type": "government",
+  "city": "Albany",
+  "lat": 37.886871337890625,
+  "lng": -122.2977523803711,
+  "home": "https://www.fs.usda.gov/psw/"
+ },
+ "I2800421839": {
+  "name": "Government of the United States of America",
+  "cc": "US",
+  "type": "government",
+  "city": "Washington",
+  "lat": 38.89511,
+  "lng": -77.03637,
+  "home": "https://www.usa.gov/"
+ },
+ "I4396570579": {
+  "name": "DTU Space",
+  "cc": "DK",
+  "type": "facility",
+  "city": "Kongens Lyngby",
+  "lat": 55.77043914794922,
+  "lng": 12.503780364990234,
+  "home": "https://www.space.dtu.dk"
+ },
+ "I4210107141": {
+  "name": "Boys Town National Research Hospital",
+  "cc": "US",
+  "type": "healthcare",
+  "city": "Omaha",
+  "lat": 41.25626,
+  "lng": -95.94043,
+  "home": "https://www.boystownhospital.org/Pages/default.aspx"
+ },
+ "I83041830": {
+  "name": "Deggendorf Institute of Technology",
+  "cc": "DE",
+  "type": "education",
+  "city": "Deggendorf",
+  "lat": 48.840850830078125,
+  "lng": 12.96068000793457,
+  "home": "https://www.th-deg.de"
+ },
+ "I4405271931": {
+  "name": "State Key Laboratory of Tea Plant Biology and Utilization",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Hefei",
+  "lat": 31.86389,
+  "lng": 117.28083,
+  "home": "https://tealab.ahau.edu.cn"
+ },
+ "I4210145912": {
+  "name": "Instituto de Ciencias Marinas de Andalucía",
+  "cc": "ES",
+  "type": "facility",
+  "city": "Puerto Real",
+  "lat": 36.52819061279297,
+  "lng": -6.190110206604004,
+  "home": "https://www.icman.csic.es"
+ },
+ "I4391768102": {
+  "name": "ARC Centre for Nanoscale BioPhotonics",
+  "cc": "AU",
+  "type": "facility",
+  "city": "Adelaide",
+  "lat": -34.92866134643555,
+  "lng": 138.5986328125,
+  "home": "https://cnbplegacy.org.au"
+ },
+ "I4401727010": {
+  "name": "Berlin Institute for the Foundations of Learning and Data",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Berlin",
+  "lat": 52.52437,
+  "lng": 13.41053,
+  "home": "https://www.bifold.berlin"
+ },
+ "I4390039256": {
+  "name": "Institut photonique d'analyse non-destructive européen des matériaux anciens",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Gif-sur-Yvette",
+  "lat": 48.68333,
+  "lng": 2.13333,
+  "home": "https://www.uvsq.fr/institut-photonique-danalyse-non-destructive-europeen-des-materiaux-anciens-ipanema-usr-3461-cnrs-min-cult-uvsq-mnhn"
+ },
+ "I4387156161": {
+  "name": "b.geos",
+  "cc": "AT",
+  "type": "company",
+  "city": "Korneuburg",
+  "lat": 48.349998474121094,
+  "lng": 16.333330154418945,
+  "home": "https://www.bgeos.at"
  }
 }
