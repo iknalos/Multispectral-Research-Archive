@@ -20806,5 +20806,347 @@
   "lat": 48.349998474121094,
   "lng": 16.333330154418945,
   "home": "https://www.bgeos.at"
+ },
+ "I161127581": {
+  "name": "Universidade Federal Fluminense",
+  "cc": "BR",
+  "type": "education",
+  "city": "Niterói",
+  "lat": -22.88333,
+  "lng": -43.10361,
+  "home": "https://www.uff.br"
+ },
+ "I60158472": {
+  "name": "Concordia University",
+  "cc": "CA",
+  "type": "education",
+  "city": "Montreal",
+  "lat": 45.50884,
+  "lng": -73.58781,
+  "home": "https://www.concordia.ca/"
+ },
+ "I133529467": {
+  "name": "Sharif University of Technology",
+  "cc": "IR",
+  "type": "education",
+  "city": "Tehran",
+  "lat": 35.69439,
+  "lng": 51.42151,
+  "home": "https://www.sharif.ir"
+ },
+ "I78988378": {
+  "name": "Renmin University of China",
+  "cc": "CN",
+  "type": "education",
+  "city": "Beijing",
+  "lat": 39.907501220703125,
+  "lng": 116.39723205566406,
+  "home": "https://www.ruc.edu.cn"
+ },
+ "I254887060": {
+  "name": "Universitas Sumatera Utara",
+  "cc": "ID",
+  "type": "education",
+  "city": "Medan",
+  "lat": 3.58333,
+  "lng": 98.66667,
+  "home": "https://usu.ac.id"
+ },
+ "I98702875": {
+  "name": "Université de Caen Normandie",
+  "cc": "FR",
+  "type": "education",
+  "city": "Caen",
+  "lat": 49.18585,
+  "lng": -0.35912,
+  "home": "https://www.unicaen.fr"
+ },
+ "I4210159876": {
+  "name": "Institute of Physics",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Beijing",
+  "lat": 39.9075,
+  "lng": 116.39723,
+  "home": "http://english.iop.cas.cn"
+ },
+ "I11892038": {
+  "name": "University of Nigeria",
+  "cc": "NG",
+  "type": "education",
+  "city": "Nsukka",
+  "lat": 6.85783,
+  "lng": 7.39577,
+  "home": "https://www.unn.edu.ng/"
+ },
+ "I8765205": {
+  "name": "V. N. Karazin Kharkiv National University",
+  "cc": "UA",
+  "type": "education",
+  "city": "Kharkiv",
+  "lat": 49.98177,
+  "lng": 36.25475,
+  "home": "https://karazin.ua"
+ },
+ "I1294504835": {
+  "name": "Marshall Space Flight Center",
+  "cc": "US",
+  "type": "facility",
+  "city": "Redstone Arsenal",
+  "lat": 34.683868408203125,
+  "lng": -86.64763641357422,
+  "home": "http://www.nasa.gov/centers/marshall/home/index.html"
+ },
+ "I182212641": {
+  "name": "University of Salzburg",
+  "cc": "AT",
+  "type": "education",
+  "city": "Salzburg",
+  "lat": 47.79941,
+  "lng": 13.04399,
+  "home": "https://www.plus.ac.at/"
+ },
+ "I130309236": {
+  "name": "Kafrelsheikh University",
+  "cc": "EG",
+  "type": "education",
+  "city": "Kafr ash Shaykh",
+  "lat": 31.11174,
+  "lng": 30.93991,
+  "home": "https://kfs.edu.eg"
+ },
+ "I183697816": {
+  "name": "Bangladesh University of Engineering and Technology",
+  "cc": "BD",
+  "type": "education",
+  "city": "Dhaka",
+  "lat": 23.7104,
+  "lng": 90.40744,
+  "home": "https://www.buet.ac.bd"
+ },
+ "I52669646": {
+  "name": "Western Washington University",
+  "cc": "US",
+  "type": "education",
+  "city": "Bellingham",
+  "lat": 48.75955,
+  "lng": -122.48822,
+  "home": "https://www.wwu.edu"
+ },
+ "I4210122954": {
+  "name": "MIT Lincoln Laboratory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Lexington",
+  "lat": 42.458980560302734,
+  "lng": -71.26749420166016,
+  "home": "https://www.ll.mit.edu/"
+ },
+ "I127908078": {
+  "name": "Shahrekord University",
+  "cc": "IR",
+  "type": "education",
+  "city": "Shahr-e Kord",
+  "lat": 32.32612,
+  "lng": 50.8572,
+  "home": "https://www.sku.ac.ir/"
+ },
+ "I158338959": {
+  "name": "University of Kerala",
+  "cc": "IN",
+  "type": "education",
+  "city": "Thiruvananthapuram",
+  "lat": 8.4855,
+  "lng": 76.94924,
+  "home": "https://keralauniversity.ac.in"
+ },
+ "I4405286814": {
+  "name": "Research Center for Materials Nanoarchitectonics",
+  "cc": "JP",
+  "type": "facility",
+  "city": "Tsukuba",
+  "lat": 36.08333,
+  "lng": 140.11667,
+  "home": "https://www.nims.go.jp/mana/"
+ },
+ "I2802561039": {
+  "name": "Elettra-Sincrotrone Trieste S.C.p.A.",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Trieste",
+  "lat": 45.64953,
+  "lng": 13.77678,
+  "home": "https://www.elettra.eu"
+ },
+ "I4210113730": {
+  "name": "Météo-France",
+  "cc": "FR",
+  "type": "other",
+  "city": "Toulouse",
+  "lat": 43.60426,
+  "lng": 1.44367,
+  "home": "http://www.meteofrance.com/accueil"
+ },
+ "I198068145": {
+  "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+  "cc": "TR",
+  "type": "government",
+  "city": "Ankara",
+  "lat": 39.91987,
+  "lng": 32.85427,
+  "home": "https://tubitak.gov.tr"
+ },
+ "I4210140135": {
+  "name": "Rocky Mountain Research Station",
+  "cc": "US",
+  "type": "government",
+  "city": "Fort Collins",
+  "lat": 40.58525848388672,
+  "lng": -105.08441925048828,
+  "home": "https://www.fs.usda.gov/rmrs/"
+ },
+ "I64712228": {
+  "name": "Dnipro University of Technology",
+  "cc": "UA",
+  "type": "education",
+  "city": "Dnipro",
+  "lat": 48.46664,
+  "lng": 35.04066,
+  "home": "https://nmu.org.ua/"
+ },
+ "I4210100914": {
+  "name": "Ministry of Earth Sciences",
+  "cc": "IN",
+  "type": "government",
+  "city": "New Delhi",
+  "lat": 28.62137,
+  "lng": 77.2148,
+  "home": "http://moes.gov.in/"
+ },
+ "I4210116766": {
+  "name": "Institute of Geography",
+  "cc": "RU",
+  "type": "facility",
+  "city": "Moscow",
+  "lat": 55.75204,
+  "lng": 37.61781,
+  "home": "http://www.igras.ru/en"
+ },
+ "I172825728": {
+  "name": "Deutscher Wetterdienst",
+  "cc": "DE",
+  "type": "facility",
+  "city": "Offenbach",
+  "lat": 50.10061,
+  "lng": 8.76647,
+  "home": "https://www.dwd.de"
+ },
+ "I4391768061": {
+  "name": "State Key Laboratory of Estuarine and Coastal Research",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Shanghai",
+  "lat": 31.222219467163086,
+  "lng": 121.45806121826172,
+  "home": "http://www.sklec.ecnu.edu.cn"
+ },
+ "I4405294184": {
+  "name": "National Biodiversity Future Center",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Palermo",
+  "lat": 38.1166,
+  "lng": 13.3636,
+  "home": "https://www.nbfc.it/"
+ },
+ "I4210152696": {
+  "name": "Brazilian Center for Research in Energy and Materials",
+  "cc": "BR",
+  "type": "other",
+  "city": "Campinas",
+  "lat": -22.90556,
+  "lng": -47.06083,
+  "home": "https://cnpem.br/"
+ },
+ "I1298453700": {
+  "name": "Space Science Institute",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Boulder",
+  "lat": 40.01499,
+  "lng": -105.27055,
+  "home": "http://www.spacescience.org/"
+ },
+ "I4387154573": {
+  "name": "Laboratoire Morphodynamique Continentale et Côtière",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Caen",
+  "lat": 49.18585,
+  "lng": -0.35912,
+  "home": "https://m2c.cnrs.fr"
+ },
+ "I4405253368": {
+  "name": "Consiglio Nazionale delle Ricerche - Istituto di Ricerca sugli Ecosistemi Terrestri",
+  "cc": "IT",
+  "type": "nonprofit",
+  "city": "Porano",
+  "lat": 42.68099,
+  "lng": 12.10331,
+  "home": "https://www.iret.cnr.it"
+ },
+ "I13005920": {
+  "name": "World Vegetable Center",
+  "cc": "TW",
+  "type": "nonprofit",
+  "city": "Shanhua",
+  "lat": 23.131460189819336,
+  "lng": 120.29303741455078,
+  "home": "http://avrdc.org/"
+ },
+ "I4405263787": {
+  "name": "Space Science and Engineering Center",
+  "cc": "US",
+  "type": "other",
+  "city": "Madison",
+  "lat": 43.07305,
+  "lng": -89.40123,
+  "home": "https://www.ssec.wisc.edu"
+ },
+ "I4405277315": {
+  "name": "Fundación IVI",
+  "cc": "ES",
+  "type": "nonprofit",
+  "city": "Valencia",
+  "lat": 39.47391,
+  "lng": -0.37966,
+  "home": "https://iviglobaleducation.com"
+ },
+ "I4387155631": {
+  "name": "Institut Photovoltaïque d’Île-de-France",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Palaiseau",
+  "lat": 48.71828,
+  "lng": 2.2498,
+  "home": "https://www.ipvf.fr/UMR/umr-fr/umr-ipvf-2/"
+ },
+ "I4405253946": {
+  "name": "LIRA - Laboratoire d'instrumentation et de recherche en astrophysique",
+  "cc": "FR",
+  "type": "facility",
+  "city": "Meudon",
+  "lat": 48.81381,
+  "lng": 2.235,
+  "home": "https://lira.obspm.fr"
+ },
+ "I4210150903": {
+  "name": "International Research School of Planetary Sciences",
+  "cc": "IT",
+  "type": "nonprofit",
+  "city": "Pescara",
+  "lat": 42.45183563232422,
+  "lng": 14.225828170776367,
+  "home": "http://www.irsps.it/"
  }
 }

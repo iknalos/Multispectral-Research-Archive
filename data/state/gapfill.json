@@ -242,21 +242,21 @@
    "from": "2026-01-23",
    "to": "2026-04-27",
    "n": 8285,
-   "next": 33,
-   "done": false
+   "next": 43,
+   "done": true
   },
   {
    "from": "2026-04-28",
    "to": "2026-06-14",
    "n": 5052,
-   "next": 1,
-   "done": false
+   "next": 27,
+   "done": true
   },
   {
    "from": "2026-06-15",
    "to": "2026-07-31",
    "n": 4829,
-   "next": 1,
+   "next": 23,
    "done": false
   },
   {
@@ -275,5 +275,5 @@
   }
  ],
  "complete": false,
- "progress": 0.916
+ "progress": 0.96
 }
