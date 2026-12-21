@@ -256,24 +256,24 @@
    "from": "2026-06-15",
    "to": "2026-07-31",
    "n": 4829,
-   "next": 23,
-   "done": false
+   "next": 26,
+   "done": true
   },
   {
    "from": "2026-08-01",
    "to": "2026-09-17",
    "n": 5113,
-   "next": 1,
-   "done": false
+   "next": 28,
+   "done": true
   },
   {
    "from": "2026-09-18",
    "to": "2026-11-03",
    "n": 4747,
-   "next": 1,
-   "done": false
+   "next": 27,
+   "done": true
   }
  ],
- "complete": false,
- "progress": 0.96
+ "complete": true,
+ "progress": 1.0
 }

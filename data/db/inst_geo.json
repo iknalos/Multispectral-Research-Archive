@@ -21148,5 +21148,356 @@
   "lat": 42.45183563232422,
   "lng": 14.225828170776367,
   "home": "http://www.irsps.it/"
+ },
+ "I114457229": {
+  "name": "University of Geneva",
+  "cc": "CH",
+  "type": "education",
+  "city": "Geneva",
+  "lat": 46.20222,
+  "lng": 6.14569,
+  "home": "https://www.unige.ch/"
+ },
+ "I130218214": {
+  "name": "Indonesia University of Education",
+  "cc": "ID",
+  "type": "education",
+  "city": "Bandung",
+  "lat": -6.92222,
+  "lng": 107.60694,
+  "home": "http://www.upi.edu/en/"
+ },
+ "I2802236040": {
+  "name": "University of Colorado System",
+  "cc": "US",
+  "type": "education",
+  "city": "Boulder",
+  "lat": 40.01499,
+  "lng": -105.27055,
+  "home": "https://www.cu.edu/"
+ },
+ "I59130452": {
+  "name": "University of Nebraska Medical Center",
+  "cc": "US",
+  "type": "healthcare",
+  "city": "Omaha",
+  "lat": 41.25626,
+  "lng": -95.94043,
+  "home": "https://www.unmc.edu"
+ },
+ "I223464139": {
+  "name": "Linnaeus University",
+  "cc": "SE",
+  "type": "education",
+  "city": "Vaxjo",
+  "lat": 56.87767028808594,
+  "lng": 14.809060096740723,
+  "home": "https://lnu.se"
+ },
+ "I169046204": {
+  "name": "Universidad Autónoma de Nuevo León",
+  "cc": "MX",
+  "type": "education",
+  "city": "San Nicolás de los Garza",
+  "lat": 25.74167,
+  "lng": -100.30222,
+  "home": "https://www.uanl.mx/"
+ },
+ "I194019607": {
+  "name": "University of Ioannina",
+  "cc": "GR",
+  "type": "education",
+  "city": "Ioannina",
+  "lat": 39.664859771728516,
+  "lng": 20.851890563964844,
+  "home": "https://uoi.gr"
+ },
+ "I3125347698": {
+  "name": "Babeș-Bolyai University",
+  "cc": "RO",
+  "type": "education",
+  "city": "Cluj-Napoca",
+  "lat": 46.76667022705078,
+  "lng": 23.600000381469727,
+  "home": "https://www.ubbcluj.ro"
+ },
+ "I11932220": {
+  "name": "Institució Catalana de Recerca i Estudis Avançats",
+  "cc": "ES",
+  "type": "nonprofit",
+  "city": "Barcelona",
+  "lat": 41.38879,
+  "lng": 2.15899,
+  "home": "https://www.icrea.cat"
+ },
+ "I198244214": {
+  "name": "Université Clermont Auvergne",
+  "cc": "FR",
+  "type": "education",
+  "city": "Clermont-Ferrand",
+  "lat": 45.77969,
+  "lng": 3.08682,
+  "home": "https://www.uca.fr"
+ },
+ "I166073570": {
+  "name": "Binus University",
+  "cc": "ID",
+  "type": "education",
+  "city": "Jakarta",
+  "lat": -6.21462,
+  "lng": 106.84513,
+  "home": "http://binus.ac.id/"
+ },
+ "I89466785": {
+  "name": "Minia University",
+  "cc": "EG",
+  "type": "education",
+  "city": "Minya",
+  "lat": 28.09193,
+  "lng": 30.75813,
+  "home": "http://www.minia.edu.eg/"
+ },
+ "I118373667": {
+  "name": "Seoul National University of Science and Technology",
+  "cc": "KR",
+  "type": "education",
+  "city": "Seoul",
+  "lat": 37.566,
+  "lng": 126.9784,
+  "home": "https://www.seoultech.ac.kr/"
+ },
+ "I169877490": {
+  "name": "University of Mumbai",
+  "cc": "IN",
+  "type": "education",
+  "city": "Mumbai",
+  "lat": 19.07283,
+  "lng": 72.88261,
+  "home": "http://www.mu.ac.in/"
+ },
+ "I96576516": {
+  "name": "Rivers State University",
+  "cc": "NG",
+  "type": "education",
+  "city": "Port Harcourt",
+  "lat": 4.77742,
+  "lng": 7.0134,
+  "home": "https://rsu.edu.ng/"
+ },
+ "I4210144925": {
+  "name": "Technological University Dublin",
+  "cc": "IE",
+  "type": "education",
+  "city": "Dublin",
+  "lat": 53.33306,
+  "lng": -6.24889,
+  "home": "https://www.tudublin.ie/"
+ },
+ "I130701412": {
+  "name": "Yuriy Fedkovych Chernivtsi National University",
+  "cc": "UA",
+  "type": "education",
+  "city": "Chernivtsi",
+  "lat": 48.29045,
+  "lng": 25.93241,
+  "home": "https://www.chnu.edu.ua"
+ },
+ "I31847773": {
+  "name": "Zhejiang Ocean University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Zhoushan",
+  "lat": 29.988689422607422,
+  "lng": 122.20487976074219,
+  "home": "https://www.zjou.edu.cn"
+ },
+ "I880747138": {
+  "name": "Science Applications International Corporation (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "McLean",
+  "lat": 38.93428,
+  "lng": -77.17748,
+  "home": "https://www.saic.com/"
+ },
+ "I84248293": {
+  "name": "Babol Noshirvani University of Technology",
+  "cc": "IR",
+  "type": "education",
+  "city": "Babol",
+  "lat": 36.55102,
+  "lng": 52.6786,
+  "home": "https://www.nit.ac.ir/"
+ },
+ "I55061410": {
+  "name": "U.S. Air Force Institute of Technology",
+  "cc": "US",
+  "type": "education",
+  "city": "Dayton",
+  "lat": 39.75895,
+  "lng": -84.19161,
+  "home": "https://www.afit.edu"
+ },
+ "I27599042": {
+  "name": "Xi'an Polytechnic University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Xi'an",
+  "lat": 34.258331298828125,
+  "lng": 108.9286117553711,
+  "home": "https://www.xpu.edu.cn"
+ },
+ "I114662689": {
+  "name": "Leidos (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Reston",
+  "lat": 38.96872,
+  "lng": -77.3411,
+  "home": "https://www.leidos.com/"
+ },
+ "I200606013": {
+  "name": "Daffodil International University",
+  "cc": "BD",
+  "type": "education",
+  "city": "Dhaka",
+  "lat": 23.710399627685547,
+  "lng": 90.40744018554688,
+  "home": "https://www.daffodilvarsity.edu.bd"
+ },
+ "I84641585": {
+  "name": "Sokoine University of Agriculture",
+  "cc": "TZ",
+  "type": "education",
+  "city": "Morogoro",
+  "lat": -6.82102,
+  "lng": 37.66122,
+  "home": "https://www.sua.ac.tz"
+ },
+ "I4399657933": {
+  "name": "L'Institut Agro",
+  "cc": "FR",
+  "type": "education",
+  "city": "Paris",
+  "lat": 48.85341,
+  "lng": 2.3488,
+  "home": "https://www.institut-agro.fr/"
+ },
+ "I1305948331": {
+  "name": "Federal Institute for Geosciences and Natural Resources",
+  "cc": "DE",
+  "type": "government",
+  "city": "Hanover",
+  "lat": 52.37052,
+  "lng": 9.73322,
+  "home": "https://www.bgr.bund.de"
+ },
+ "I4210131924": {
+  "name": "Hellenic Centre for Marine Research",
+  "cc": "GR",
+  "type": "facility",
+  "city": "Anavyssos",
+  "lat": 37.73413848876953,
+  "lng": 23.943889617919922,
+  "home": "https://www.hcmr.gr"
+ },
+ "I4210108244": {
+  "name": "Yantai Institute of Coastal Zone Research",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Yantai",
+  "lat": 37.47649,
+  "lng": 121.44081,
+  "home": "http://www.yic.cas.cn"
+ },
+ "I2802939387": {
+  "name": "Norwegian Institute for Water Research",
+  "cc": "NO",
+  "type": "nonprofit",
+  "city": "Oslo",
+  "lat": 59.91273,
+  "lng": 10.74609,
+  "home": "https://www.niva.no/"
+ },
+ "I2800251061": {
+  "name": "Cold Regions Research and Engineering Laboratory",
+  "cc": "US",
+  "type": "facility",
+  "city": "Hanover",
+  "lat": 43.70228958129883,
+  "lng": -72.28954315185547,
+  "home": "http://www.erdc.usace.army.mil/Locations/CRREL/"
+ },
+ "I4210117727": {
+  "name": "D. Serikbayev East Kazakhstan State Technical University",
+  "cc": "KZ",
+  "type": "education",
+  "city": "Ust-Kamenogorsk",
+  "lat": 49.971431732177734,
+  "lng": 82.6058578491211,
+  "home": "https://www.ektu.kz"
+ },
+ "I4210159723": {
+  "name": "DHI",
+  "cc": "DK",
+  "type": "other",
+  "city": "Hørsholm",
+  "lat": 55.8809814453125,
+  "lng": 12.501110076904297,
+  "home": "https://www.dhigroup.com"
+ },
+ "I1298723799": {
+  "name": "Environmental Defense Fund",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "New York",
+  "lat": 40.714271545410156,
+  "lng": -74.00596618652344,
+  "home": "https://www.edf.org/"
+ },
+ "I4210158892": {
+  "name": "Institute of Atmospheric Pollution Research",
+  "cc": "IT",
+  "type": "facility",
+  "city": "Monterotondo",
+  "lat": 42.10232925415039,
+  "lng": 12.634846687316895,
+  "home": "http://www.iia.cnr.it/en/"
+ },
+ "I4210129203": {
+  "name": "Tehničko Veleučilište u Zagrebu",
+  "cc": "HR",
+  "type": "education",
+  "city": "Donji grad",
+  "lat": 45.81313,
+  "lng": 15.97753,
+  "home": "https://tvz.hr"
+ },
+ "I4210165854": {
+  "name": "Adnet Systems (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Bethesda",
+  "lat": 39.02928161621094,
+  "lng": -77.13702392578125,
+  "home": "https://www.adnet-sys.com/"
+ },
+ "I4405271036": {
+  "name": "Guangxi Key Laboratory of Embedded Technology and Intelligent System",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Guilin",
+  "lat": 25.28022,
+  "lng": 110.29639,
+  "home": "https://gxqrs.glut.edu.cn"
+ },
+ "I1305477107": {
+  "name": "Romanian Space Agency",
+  "cc": "RO",
+  "type": "government",
+  "city": "Bucharest",
+  "lat": 44.4322509765625,
+  "lng": 26.106260299682617,
+  "home": "http://www2.rosa.ro/index.php/en/"
  }
 }
