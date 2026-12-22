@@ -21499,5 +21499,14 @@
   "lat": 44.4322509765625,
   "lng": 26.106260299682617,
   "home": "http://www2.rosa.ro/index.php/en/"
+ },
+ "I168673124": {
+  "name": "Tianjin Chengjian University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Tianjin",
+  "lat": 39.14222,
+  "lng": 117.17667,
+  "home": "http://www.tcu.edu.cn/"
  }
 }
