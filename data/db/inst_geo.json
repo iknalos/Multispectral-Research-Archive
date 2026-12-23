@@ -21508,5 +21508,14 @@
   "lat": 39.14222,
   "lng": 117.17667,
   "home": "http://www.tcu.edu.cn/"
+ },
+ "I103225651": {
+  "name": "Fondazione Edmund Mach",
+  "cc": "IT",
+  "type": "other",
+  "city": "San Michele all'Adige",
+  "lat": 46.18967,
+  "lng": 11.13212,
+  "home": "https://fmach.it/"
  }
 }
