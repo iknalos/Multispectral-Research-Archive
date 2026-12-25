@@ -21517,5 +21517,14 @@
   "lat": 46.18967,
   "lng": 11.13212,
   "home": "https://fmach.it/"
+ },
+ "I32021983": {
+  "name": "Christian-Albrechts-Universität zu Kiel",
+  "cc": "DE",
+  "type": "education",
+  "city": "Kiel",
+  "lat": 54.32133,
+  "lng": 10.13489,
+  "home": "https://www.uni-kiel.de"
  }
 }

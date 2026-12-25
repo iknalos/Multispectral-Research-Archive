@@ -525,5 +525,22 @@
   "_gapfill_progress": 1.0,
   "_added_this_run": 58,
   "_run_secs": 91
+ },
+ {
+  "date": "2026-12-25",
+  "added": 61,
+  "total": 174174,
+  "openalex": 28,
+  "openalex_search": 16,
+  "arxiv": 0,
+  "europepmc": 0,
+  "crossref": 17,
+  "openalex_gapfill": 0,
+  "institutions": 1,
+  "_openalex_spent_usd": 0.0132,
+  "_openalex_remaining_usd": 0.0868,
+  "_gapfill_progress": 1.0,
+  "_added_this_run": 61,
+  "_run_secs": 117
  }
 ]
