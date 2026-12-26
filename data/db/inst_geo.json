@@ -21526,5 +21526,14 @@
   "lat": 54.32133,
   "lng": 10.13489,
   "home": "https://www.uni-kiel.de"
+ },
+ "I4210096473": {
+  "name": "Muhammad Nawaz Shareef University of Agriculture",
+  "cc": "PK",
+  "type": "education",
+  "city": "Multan",
+  "lat": 30.19679069519043,
+  "lng": 71.47824096679688,
+  "home": "https://www.mnsuam.edu.pk"
  }
 }
