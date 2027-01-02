@@ -21535,5 +21535,122 @@
   "lat": 30.19679069519043,
   "lng": 71.47824096679688,
   "home": "https://www.mnsuam.edu.pk"
+ },
+ "I63548447": {
+  "name": "Lappeenranta-Lahti University of Technology",
+  "cc": "FI",
+  "type": "education",
+  "city": "Lappeenranta",
+  "lat": 61.05871,
+  "lng": 28.18871,
+  "home": "https://www.lut.fi"
+ },
+ "I157169809": {
+  "name": "University of Sciences and Technology Houari Boumediene",
+  "cc": "DZ",
+  "type": "education",
+  "city": "Algiers",
+  "lat": 36.73225021362305,
+  "lng": 3.0874600410461426,
+  "home": "https://www.usthb.dz"
+ },
+ "I4405260628": {
+  "name": "University of British Columbia, Okanagan Campus",
+  "cc": "CA",
+  "type": "education",
+  "city": "Kelowna",
+  "lat": 49.88307,
+  "lng": -119.48568,
+  "home": "https://ok.ubc.ca"
+ },
+ "I193619901": {
+  "name": "Constructor University",
+  "cc": "DE",
+  "type": "education",
+  "city": "Bremen",
+  "lat": 53.07582,
+  "lng": 8.80717,
+  "home": "https://constructor.university"
+ },
+ "I70908550": {
+  "name": "Anhui Polytechnic University",
+  "cc": "CN",
+  "type": "education",
+  "city": "Wuhu",
+  "lat": 31.352590560913086,
+  "lng": 118.4294662475586,
+  "home": "https://www.ahpu.edu.cn"
+ },
+ "I146367977": {
+  "name": "Applied Science Private University",
+  "cc": "JO",
+  "type": "education",
+  "city": "Amman",
+  "lat": 31.95522,
+  "lng": 35.94503,
+  "home": "https://www.asu.edu.jo"
+ },
+ "I47881588": {
+  "name": "Kathmandu University",
+  "cc": "NP",
+  "type": "education",
+  "city": "Kathmandu",
+  "lat": 27.70169,
+  "lng": 85.3206,
+  "home": "https://ku.edu.np/"
+ },
+ "I2802340896": {
+  "name": "Purple Mountain Observatory",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Nanjing",
+  "lat": 32.06167,
+  "lng": 118.77778,
+  "home": "http://english.pmo.cas.cn/"
+ },
+ "I4405289565": {
+  "name": "Centre Énergie Matériaux Télécommunications",
+  "cc": "CA",
+  "type": "education",
+  "city": "Varennes",
+  "lat": 45.68338,
+  "lng": -73.43246,
+  "home": "https://inrs.ca/centres/linrs/centres-recherche/centre-energie-materiaux-telecommunications/"
+ },
+ "I872623138": {
+  "name": "Search for Extraterrestrial Intelligence",
+  "cc": "US",
+  "type": "nonprofit",
+  "city": "Mountain View",
+  "lat": 37.38605,
+  "lng": -122.08385,
+  "home": "https://www.seti.org/"
+ },
+ "I4387155973": {
+  "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection",
+  "cc": "CN",
+  "type": "facility",
+  "city": "Chengdu",
+  "lat": 30.666669845581055,
+  "lng": 104.0666732788086,
+  "home": "https://sklgp.cdut.edu.cn"
+ },
+ "I193184871": {
+  "name": "Polytechnic University of Tirana",
+  "cc": "AL",
+  "type": "education",
+  "city": "Tirana",
+  "lat": 41.32749938964844,
+  "lng": 19.818889617919922,
+  "home": "http://www.upt.al/index.php/en/"
+ },
+ "I4210159476": {
+  "name": "Science and Technology Corporation (United States)",
+  "cc": "US",
+  "type": "company",
+  "city": "Hampton",
+  "lat": 37.01726150512695,
+  "lng": -76.32218933105469,
+  "home": "http://stcnet.com/"
  }
 }
